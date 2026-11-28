@@ -1154,6 +1154,19 @@
         "tt_link": "https://tiktok.com/@salrio.organizado/video/7713237134919929096",
         "pin_link": "https://www.pinterest.com/pin/264727284344998143",
         "fb_link": "https://facebook.com/1446527975200486_122114995137533531"
+      },
+      "v2": {
+        "pasta": "v3-marmita-360",
+        "tema": "almoço fora R$ 30 x marmita R$ 12, 20 dias úteis = R$ 360/mês (pauta nova)",
+        "nota": "Fila vazia: pauta nova v3 criada pela rotina das 19h de 28/11/2026. Conta: 20x30=600; 20x12=240; 600-240=360; 360x12=4.320.",
+        "renderizado": "v3",
+        "publicado_em": "2026-11-28T19:20-03:00",
+        "tt_status": "BUFFER_SENT",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7713350419946179846",
+          "yt_link": "https://youtube.com/shorts/L79UOQWLn0o",
+          "pin_link": "https://www.pinterest.com/pin/264727284345007851"
+        }
       }
     },
     {
