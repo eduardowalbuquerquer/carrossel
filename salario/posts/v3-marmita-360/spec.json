@@ -1,0 +1,67 @@
+{
+ "id": "v3-marmita-360",
+ "formato": "v3",
+ "pilar": "gastos",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "notif": {
+    "app": "Cartão de débito",
+    "title": "Compra aprovada: Restaurante",
+    "msg": "Valor: <b>R$ 30,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 360",
+   "value_label": "por mês",
+   "tone": "red",
+   "title": "O almoço que <em>come o salário</em>",
+   "say": "Trinta reais no almoço, todo dia útil. Isso vira seiscentos reais por mês.",
+   "show": "R$ 30 no almoço, todo dia útil. Isso vira R$ 600 por mês."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "from": "R$ 600",
+   "to": "R$ 240",
+   "text": "sobram por mês",
+   "say": "Com marmita de doze reais, o mês sai por duzentos e quarenta. Sobram trezentos e sessenta.",
+   "show": "Com marmita de R$ 12, o mês sai por R$ 240. Sobram R$ 360.",
+   "label": "Almoço fora → marmita (20 dias)",
+   "value": "R$ 360",
+   "after": "No ano: R$ 4.320."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Comece pequeno",
+   "items": [
+    "Marmita <b>3 dias</b> por semana",
+    "Cozinhe <b>dobrado</b> no jantar",
+    "Anote o que <b>sobrou</b> no mês"
+   ],
+   "say": "Comece pequeno. Leve marmita três dias por semana. Cozinhe dobrado no jantar. Anote o que sobrou no mês.",
+   "show": "Comece pequeno. Leve marmita 3 dias por semana. Cozinhe dobrado no jantar. Anote o que sobrou no mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Anote <em>o almoço do mês</em>.",
+   "say": "Anote o almoço do mês."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 30 no almoço, todo dia útil, vira R$ 600 por mês 👇\n\nExemplo: 20 dias × R$ 30 = R$ 600. Com marmita de R$ 12, o mês sai por R$ 240. Sobram R$ 360 por mês (R$ 4.320 no ano).\n\nComece pequeno:\n1. Marmita 3 dias por semana\n2. Cozinhe dobrado no jantar\n3. Anote o que sobrou no mês\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem almoça fora todo dia.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #marmita #dinheiro",
+  "tt": "R$ 30 no almoço, todo dia útil, vira R$ 600 por mês. Com marmita de R$ 12, o mês sai por R$ 240 e sobram R$ 360 (exemplo). Comece com marmita 3 dias por semana e cozinhe dobrado no jantar. Comenta quanto custa o seu almoço 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #marmita #dinheiro #educacaofinanceira",
+  "yt_title": "Almoço fora x marmita: R$ 360 por mês #shorts",
+  "yt_desc": "R$ 30 no almoço, todo dia útil (20 dias), vira R$ 600 por mês. Com marmita de R$ 12, o mês sai por R$ 240: sobram R$ 360 por mês, R$ 4.320 no ano (cenário de exemplo). Comece pequeno: marmita 3 dias por semana, cozinhe dobrado no jantar e anote o que sobrou.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #marmita",
+  "pin_title": "Como economizar no almoço: marmita x almoço fora, R$ 360 por mês",
+  "pin": "Almoçar fora por R$ 30 todo dia útil custa R$ 600 por mês. Com marmita de R$ 12, o mesmo mês sai por R$ 240 e sobram R$ 360. Descubra no site quanto o seu almoço pesa no salário com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o seu almoço <em>tira do salário?</em>",
+  "value": "R$ 360",
+  "label": "por mês",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
