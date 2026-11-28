@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-28",
+  "series": "reels",
+  "series_name": "Reels da Noite",
+  "title": "Você ora pelo seu pastor ou só critica o sermão?",
+  "slides": [],
+  "reel": {
+    "image": "img/foto.jpg",
+    "focus": "center 60%",
+    "scene_seconds": 3.3,
+    "last_seconds": 4.2,
+    "cover_scene": 0,
+    "frames": [
+      {"kicker": "REELS DA NOITE", "text": "Amanhã você vai ouvir um sermão. <em>Hoje você orou por quem vai pregar?</em>"},
+      {"kicker": "A VERDADE", "text": "É fácil comentar o sermão no almoço. <em>Difícil é orar por ele no sábado</em>."},
+      {"kicker": "HEBREUS 13:17 · ARA", "text": "“…pois velam por vossa alma, <em>como quem deve prestar contas</em>…”"},
+      {"kicker": "ATÉ PAULO PEDIA", "text": "“…e também por mim; para que me seja dada, no abrir da minha boca, <em>a palavra</em>…” (Ef 6:19)"},
+      {"kicker": "HOJE À NOITE", "text": "Ore 1 minuto pelo seu pastor: <em>pela família dele, pela Palavra que vai pregar</em>."},
+      {"kicker": "AMANHÃ", "text": "Chegue para <em>ouvir</em>, não para avaliar."},
+      {"kicker": "LEMBRE", "text": "Quem cuida da sua alma <em>também precisa de cuidado</em>."},
+      {"kicker": "COMENTE", "text": "Escreva <em>“orei”</em> se você orou pelo seu pastor hoje.", "cta": "Siga @forjadaalma.oficial"}
+    ],
+    "caption": "Amanhã você vai ouvir um sermão. Hoje você orou por quem vai pregar?\n\nEles \"velam por vossa alma, como quem deve prestar contas\" (Hb 13:17). Até Paulo pedia oração (Ef 6:19).\n\nOre 1 minuto pelo seu pastor e comente \"orei\" 👇\nEnvie para um irmão da sua igreja.\n\n#homemdedeus #homemcristao #igreja #oracao #pastor #forjadaalma #biblia",
+    "caption_facebook": "Sábado à noite. Amanhã você vai à igreja e vai ouvir um sermão. Uma pergunta honesta: hoje você orou por quem vai pregar?\n\nÉ fácil comentar o sermão no almoço de domingo. Difícil é orar por ele no sábado. A Bíblia diz que os que nos lideram na fé \"velam por vossa alma, como quem deve prestar contas\" (Hebreus 13:17). E até o apóstolo Paulo pedia: \"e também por mim; para que me seja dada, no abrir da minha boca, a palavra…\" (Efésios 6:19).\n\nSeu pastor também tem família, cansaço e lutas. Separe um minuto hoje: ore pela casa dele e pela Palavra que ele vai pregar. E amanhã chegue para ouvir, não para avaliar.\n\nVocê orou pelo seu pastor hoje? Escreva \"orei\" aqui.\n\n#homemcristao #igreja #forjadaalma",
+    "caption_tiktok": "Como orar pelo seu pastor antes do culto de domingo: Hebreus 13:17 #biblia #homemcristao #oracao #igreja #forjadaalma"
+  }
+}
