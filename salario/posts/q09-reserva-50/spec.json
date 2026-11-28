@@ -1,0 +1,209 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 460,
+     "t": 30,
+     "txt": "Conserto da geladeira: <b>R$ 480</b>!"
+    },
+    {
+     "x": 600,
+     "y": 50,
+     "w": 450,
+     "t": 60,
+     "txt": "E a gente não tem nada guardado..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 35,
+     "txt": "Bora guardar R$ 50 por mês?"
+    },
+    {
+     "x": 590,
+     "y": 110,
+     "w": 460,
+     "t": 60,
+     "txt": "R$ 50? Isso não dá nada!"
+    }
+   ],
+   "cap": "1 ano antes..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 460,
+     "t": 30,
+     "txt": "Vai ter que ser no cartão: 6 x de <b>R$ 96</b>."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "Parcelado com juros..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Vamos pagar <b>R$ 576</b> num conserto de R$ 480."
+    },
+    {
+     "x": 620,
+     "y": 60,
+     "w": 430,
+     "t": 60,
+     "txt": "<b>R$ 96</b> só de juros!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Se a gente guardasse R$ 50 por mês, hoje tinha <i>R$ 600</i>."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "Pagava à vista e ainda sobrava <i>R$ 120</i>!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 470,
+     "t": 30,
+     "txt": "Combinado: <i>R$ 50</i> numa conta separada, no dia do salário."
+    },
+    {
+     "x": 620,
+     "y": 110,
+     "w": 430,
+     "t": 55,
+     "txt": "E só mexe em emergência!"
+    }
+   ],
+   "cap": "Hoje mesmo..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Já temos <i>R$ 150</i> guardados!"
+    },
+    {
+     "x": 590,
+     "y": 90,
+     "w": 460,
+     "t": 60,
+     "txt": "E nem fez falta no mês."
+    }
+   ],
+   "cap": "3 meses depois..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "<i>R$ 600</i> guardados, sem contar rendimento!"
+    },
+    {
+     "x": 540,
+     "y": 60,
+     "w": 400,
+     "t": 50,
+     "txt": "O próximo susto não vira dívida!"
+    }
+   ],
+   "cap": "12 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>R$ 50 por mês vira <em>R$&nbsp;600</em> em 1 ano.</h1><p>A reserva da Bia e do Rafa, sem contar rendimento:</p><table><tr><th>Mês</th><th class='n'>Guardado</th></tr><tr><td>Mês 1</td><td class='n'>R$ 50</td></tr><tr><td>Mês 3</td><td class='n'>R$ 150</td></tr><tr><td>Mês 6</td><td class='n'>R$ 300</td></tr><tr class='tot'><td>Mês 12</td><td class='n'>R$ 600</td></tr></table><p>Sem reserva, o conserto de R$ 480 foi no cartão: 6&nbsp;x&nbsp;R$&nbsp;96 = R$&nbsp;576, ou seja, R$ 96 de juros. Com a reserva, pagariam à vista e sobrariam R$ 120. Se o dinheiro render, é lucro a mais.</p>"
+  }
+ ],
+ "cta_titulo": "Quer começar sua reserva de emergência?",
+ "captions": {
+  "ig": "A geladeira quebrou e o conserto foi R$ 480. Sem nada guardado, foi no cartão: 6 x R$ 96 = R$ 576. R$ 96 só de juros. 😬\n\nUm ano antes, a Bia sugeriu guardar R$ 50 por mês. O Rafa achou que \"não dava nada\". Teria dado R$ 600: o conserto à vista e ainda sobrariam R$ 120.\n\nA virada: R$ 50 numa conta separada no dia do salário, antes de gastar qualquer coisa, e só se mexe em emergência. Em 3 meses, R$ 150. Em 12 meses, R$ 600, sem contar rendimento.\n\nVocê já tem uma reserva, nem que seja pequena? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#reservadeemergencia #organizacaofinanceira #financaspessoais #educacaofinanceira #planilhafinanceira",
+  "tt": "R$ 50 por mês \"não dá nada\"... até a geladeira quebrar 😬 Comenta se você já tem uma reserva.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "Conserto 480 no cartão 6 x 96 = 576; juros 576 - 480 = 96. Reserva 50 x 12 = 600; 600 - 480 = 120 sobra. 50 x 3 = 150; 50 x 6 = 300. Sem rendimento.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
