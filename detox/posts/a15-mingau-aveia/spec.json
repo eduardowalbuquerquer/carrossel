@@ -1,0 +1,59 @@
+{
+ "id": "a15-mingau-aveia",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-mingau-aveia.jpg",
+   "value": "5 minutos",
+   "value_label": "no fogo, sem açúcar",
+   "tone": "warm",
+   "title": "Mingau de aveia <em>sem açúcar</em>.",
+   "say": "Café da manhã docinho sem açúcar: mingau de aveia em cinco minutos.",
+   "show": "Café da manhã docinho sem açúcar: mingau de aveia em 5 minutos."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-12-mingau-aveia.jpg",
+   "title": "Como fazer",
+   "items": [
+    "<b>Meia xícara</b> de aveia",
+    "<b>1 xícara</b> de água ou leite",
+    "Fogo por <b>3 a 5 minutos</b>"
+   ],
+   "say": "Meia xícara de aveia em flocos. Uma xícara de água ou leite. Cozinhe de três a cinco minutos, mexendo.",
+   "show": "Meia xícara de aveia em flocos. 1 xícara de água ou leite. Cozinhe de 3 a 5 minutos, mexendo."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "Por cima",
+   "items": [
+    "<b>Maçã picada</b> ou frutas vermelhas",
+    "<b>Castanhas</b> e canela"
+   ],
+   "say": "Cubra com maçã picada ou frutas vermelhas. Finalize com castanhas e canela."
+  },
+  {
+   "type": "cta",
+   "title": "Não precisa <em>adoçar</em>.",
+   "say": "A fruta e a canela fazem o papel do açúcar."
+  }
+ ],
+ "captions": {
+  "tt": "Mingau de aveia com maçã, castanhas e canela, sem açúcar 🥣 Comenta se você comeria no café da manhã 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Mingau de aveia com maçã, castanhas e canela, sem açúcar 🥣 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Mingau de aveia com maçã, castanhas e canela, sem açúcar 🥣 Conteúdo educativo.",
+  "yt_title": "Mingau de aveia sem açúcar em 5 minutos #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Café da manhã sem açúcar: mingau de aveia com maçã e canela",
+  "pin": "Mingau de aveia sem açúcar em 5 minutos: meia xícara de aveia, 1 xícara de água ou leite, maçã, castanhas e canela. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O café da manhã doce <em>que não leva açúcar</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Mingau de Aveia",
+  "accent": "com fruta e canela"
+ }
+}
