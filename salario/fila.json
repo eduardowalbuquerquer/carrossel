@@ -1135,7 +1135,14 @@
       "formato": "v3",
       "v3": {
         "pasta": "sm12-conheca-o-inimigo",
-        "nota": "Série Sabedoria milenar (12/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 28/11. Publicar --so tt,pin."
+        "nota": "Série Sabedoria milenar (12/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 28/11. Publicar --so tt,pin.",
+        "publicado_em": "2026-11-28T16:10-03:00",
+        "renderizado": "v3",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7713300257680952628",
+          "yt_link": "https://youtube.com/shorts/d-HvoHcH-ms",
+          "pin_link": "https://www.pinterest.com/pin/264727284345004343"
+        }
       },
       "v1": {
         "pasta": "v3-generico-360",
