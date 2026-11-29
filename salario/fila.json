@@ -1187,7 +1187,14 @@
       "formato": "v3",
       "v3": {
         "pasta": "sm13-fiador",
-        "nota": "Série Sabedoria milenar (13/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 29/11. Publicar --so tt,pin."
+        "nota": "Série Sabedoria milenar (13/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 29/11. Publicar --so tt,pin.",
+        "publicado_em": "2026-11-29T16:20-03:00",
+        "renderizado": "v3",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7713671443149524245",
+          "yt_link": "https://youtube.com/shorts/yXS0kXzBJOk",
+          "pin_link": "https://www.pinterest.com/pin/264727284345029641"
+        }
       },
       "v1": {
         "pasta": "v3-pacote-grande-468",
