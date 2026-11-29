@@ -1,0 +1,67 @@
+{
+ "id": "v3-garrafinha-agua-110",
+ "formato": "v3",
+ "pilar": "gastos",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "notif": {
+    "app": "Cartão de débito",
+    "title": "Compra aprovada: Padaria",
+    "msg": "Valor: <b>R$ 7,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 140",
+   "value_label": "por mês",
+   "tone": "red",
+   "title": "A água que <em>custa caro</em>",
+   "say": "Duas garrafinhas de água por dia útil. Sete reais. No mês, cento e quarenta.",
+   "show": "Duas garrafinhas de água por dia útil. R$ 7. No mês, R$ 140."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "from": "R$ 140",
+   "to": "R$ 30",
+   "text": "sobram por mês",
+   "say": "Com galão em casa e uma garrafa sua, o mês sai por trinta reais. Sobram cento e dez.",
+   "show": "Com galão em casa e uma garrafa sua, o mês sai por R$ 30. Sobram R$ 110.",
+   "label": "Garrafinha → galão (20 dias)",
+   "value": "R$ 110",
+   "after": "No ano: R$ 1.320."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Leve <b>uma garrafa</b> de casa",
+    "Encha antes de <b>sair</b>",
+    "Anote o que <b>sobrou</b>"
+   ],
+   "say": "Faça assim. Leve uma garrafa de casa. Encha antes de sair. Anote o que sobrou no mês.",
+   "show": "Faça assim. Leve uma garrafa de casa. Encha antes de sair. Anote o que sobrou no mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Anote <em>os gastos pequenos</em>.",
+   "say": "Anote os gastos pequenos."
+  }
+ ],
+ "captions": {
+  "ig": "Duas garrafinhas de água por dia útil: R$ 7 por dia, R$ 140 por mês 👇\n\nExemplo: 20 dias × R$ 7 = R$ 140. Com galão em casa e uma garrafa sua, o mês sai por uns R$ 30. Sobram R$ 110 por mês (R$ 1.320 no ano). Valores de exemplo: faça a conta com os preços da sua cidade.\n\nFaça assim:\n1. Leve uma garrafa de casa\n2. Encha antes de sair\n3. Anote o que sobrou no mês\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem compra água todo dia.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #dinheiro",
+  "tt": "Duas garrafinhas de água por dia útil = R$ 7 por dia, R$ 140 por mês. Com galão em casa e uma garrafa sua, o mês sai por uns R$ 30 e sobram R$ 110 (valores de exemplo). Comenta quanto você gasta com água na rua 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #dinheiro #educacaofinanceira",
+  "yt_title": "Garrafinha de água: R$ 140 por mês sem perceber #shorts",
+  "yt_desc": "Duas garrafinhas de água por dia útil (R$ 7 por dia, 20 dias) viram R$ 140 por mês. Com galão em casa e uma garrafa sua, o mês sai por uns R$ 30: sobram R$ 110 por mês, R$ 1.320 no ano (valores de exemplo; use os preços da sua cidade). Leve uma garrafa de casa, encha antes de sair e anote o que sobrou.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #economia",
+  "pin_title": "Como economizar no dia a dia: garrafinha de água custa R$ 140 por mês",
+  "pin": "Duas garrafinhas de água por dia útil custam R$ 140 por mês. Com galão em casa e uma garrafa reutilizável, o mesmo mês sai por uns R$ 30 e sobram R$ 110. Descubra no site quais gastos pequenos estão comendo o seu salário com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "O gasto de R$ 7 que vira <em>R$ 1.320 por ano</em>",
+  "value": "R$ 110",
+  "label": "por mês",
+  "cta": "Descubra qual é o seu →"
+ }
+}
