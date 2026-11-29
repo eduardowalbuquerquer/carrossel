@@ -1167,6 +1167,19 @@
           "yt_link": "https://youtube.com/shorts/L79UOQWLn0o",
           "pin_link": "https://www.pinterest.com/pin/264727284345007851"
         }
+      },
+      "v4": {
+        "pasta": "v3-melhor-dia-40",
+        "tema": "melhor dia de compra: mesma compra paga em 10 ou 40 dias (pauta nova)",
+        "nota": "Fila vazia: pauta nova v3 criada pela rotina das 21h30 de 28/11/2026. Exemplo: fecha dia 1, vence dia 10.",
+        "renderizado": "v3",
+        "publicado_em": "2026-11-28T21:45-03:00",
+        "tt_status": "BUFFER_SENT",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7713385905129671956",
+          "yt_link": "https://youtube.com/shorts/REH6H1mr5Bw",
+          "pin_link": "https://www.pinterest.com/pin/264727284345010010"
+        }
       }
     },
     {
