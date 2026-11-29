@@ -1,0 +1,60 @@
+{
+ "id": "a16-smoothie-verde",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-11-smoothie-verde.jpg",
+   "value": "1 copo",
+   "value_label": "sem adoçar nada",
+   "tone": "warm",
+   "title": "Smoothie verde <em>sem açúcar</em>.",
+   "say": "Smoothie verde sem açúcar: um copo, cinco ingredientes, nada de adoçar.",
+   "show": "Smoothie verde sem açúcar: 1 copo, 5 ingredientes, nada de adoçar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-11-smoothie-verde.jpg",
+   "title": "No liquidificador",
+   "items": [
+    "<b>1 xícara</b> de espinafre",
+    "<b>Meio</b> pepino e <b>meia</b> maçã verde",
+    "Suco de <b>meio</b> limão",
+    "<b>Meia xícara</b> de água"
+   ],
+   "say": "Uma xícara de espinafre fresco. Meio pepino e meia maçã verde picados. Suco de meio limão. Meia xícara de água ou água de coco sem açúcar.",
+   "show": "1 xícara de espinafre fresco. Meio pepino e meia maçã verde picados. Suco de meio limão. Meia xícara de água ou água de coco sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "O segredo",
+   "items": [
+    "<b>Gengibre</b> se quiser",
+    "Bata e sirva <b>sem coar</b>"
+   ],
+   "say": "Um pedacinho de gengibre, se quiser. Bata tudo e sirva na hora, sem coar."
+  },
+  {
+   "type": "cta",
+   "title": "A maçã <em>já adoça</em>.",
+   "say": "A maçã verde e o limão dão o sabor, sem açúcar nenhum."
+  }
+ ],
+ "captions": {
+  "tt": "Smoothie verde com espinafre, pepino, maçã verde e limão, sem açúcar 🥤 Comenta se você tomaria no café da manhã 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Smoothie verde com espinafre, pepino, maçã verde e limão, sem açúcar 🥤 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Smoothie verde com espinafre, pepino, maçã verde e limão, sem açúcar 🥤 Conteúdo educativo.",
+  "yt_title": "Smoothie verde sem açúcar em 1 copo #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Smoothie verde sem açúcar: espinafre, pepino, maçã verde e limão",
+  "pin": "Smoothie verde sem açúcar em 1 copo: 1 xícara de espinafre, meio pepino, meia maçã verde, suco de meio limão e meia xícara de água. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O copo verde que <em>não leva açúcar</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Smoothie Verde",
+  "accent": "a maçã já adoça"
+ }
+}
