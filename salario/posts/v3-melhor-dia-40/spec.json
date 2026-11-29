@@ -1,0 +1,58 @@
+{
+ "id": "v3-melhor-dia-40",
+ "formato": "v3",
+ "pilar": "cartão",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {"app": "Cartão de crédito", "title": "Fatura fechada", "msg": "Próximo vencimento: <b>em 10 dias</b>", "when": "agora"},
+   "value": "40 dias",
+   "value_label": "para pagar",
+   "tone": "red",
+   "title": "A mesma compra, <em>outro prazo</em>",
+   "say": "Comprou um dia antes de a fatura fechar? Paga em dez dias. Um dia depois, em até quarenta.",
+   "show": "Comprou 1 dia antes de a fatura fechar? Paga em 10 dias. 1 dia depois, em até 40."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "Fecha dia 1, vence dia 10",
+   "from": "10 dias",
+   "to": "40 dias",
+   "value": "+30 dias",
+   "text": "para pagar a mesma compra",
+   "after": "Compra depois do fechamento só entra na próxima fatura.",
+   "say": "Muitos cartões fecham a fatura uns dez dias antes do vencimento. A compra feita depois do fechamento só entra na próxima fatura.",
+   "show": "Muitos cartões fecham a fatura uns 10 dias antes do vencimento. A compra feita depois do fechamento só entra na próxima fatura."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Use o prazo a seu favor",
+   "items": ["Veja o dia que a fatura <b>fecha</b>", "Compre o planejado <b>depois</b> dele", "Prazo maior <b>não é</b> dinheiro a mais"],
+   "say": "Use o prazo a seu favor. Veja no app o dia que a fatura fecha. Deixe a compra planejada para depois dele. E lembre que prazo maior não é dinheiro a mais.",
+   "show": "Use o prazo a seu favor. Veja no app o dia que a fatura fecha. Deixe a compra planejada para depois dele. E lembre que prazo maior não é dinheiro a mais."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Anote <em>o dia que a fatura fecha</em>.",
+   "say": "Anote o dia que a sua fatura fecha."
+  }
+ ],
+ "captions": {
+  "ig": "A mesma compra no cartão pode ter 10 ou 40 dias para pagar 👇\n\nMuitos cartões fecham a fatura uns 10 dias antes do vencimento. Comprou antes do fechamento? Entra na fatura que vence logo. Comprou depois? Só entra na próxima (exemplo: fecha dia 1, vence dia 10).\n\nUse a seu favor:\n1. Veja no app o dia que a fatura fecha\n2. Deixe a compra planejada para depois dele\n3. Prazo maior não é dinheiro a mais\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vive apertado no vencimento.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #cartaodecredito #dinheiro",
+  "tt": "A mesma compra no cartão pode ter 10 ou 40 dias para pagar. Muitos cartões fecham a fatura uns 10 dias antes do vencimento: o que você compra depois do fechamento só entra na próxima fatura (exemplo: fecha dia 1, vence dia 10). Veja no app o dia que a sua fecha. Mas prazo maior não é dinheiro a mais. Comenta o dia que a sua fatura fecha 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #cartaodecredito #dinheiro #educacaofinanceira",
+  "yt_title": "Melhor dia de compra: 40 dias para pagar #shorts",
+  "yt_desc": "A mesma compra no cartão pode ter 10 ou 40 dias para pagar. Muitos cartões fecham a fatura uns 10 dias antes do vencimento: a compra feita depois do fechamento só entra na próxima fatura (exemplo: fecha dia 1, vence dia 10). Veja no app o dia que a sua fatura fecha e deixe a compra planejada para depois dele. Prazo maior não é dinheiro a mais.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #cartaodecredito",
+  "pin_title": "Cartão de crédito: o melhor dia de compra para ter 40 dias para pagar",
+  "pin": "A mesma compra no cartão pode vencer em 10 ou em 40 dias, conforme o dia em que a fatura fecha. Entenda como funciona o melhor dia de compra e organize as contas do mês. Descubra no site como anotar tudo na planilha grátis."
+ },
+ "pin_card": {
+  "title": "Por que a mesma compra <em>vence em 10 ou 40 dias?</em>",
+  "value": "40 dias",
+  "label": "para pagar",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
