@@ -1,0 +1,65 @@
+{
+ "id": "v3-pacote-grande-468",
+ "formato": "v3",
+ "pilar": "gastos",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-02-mercado-caixa.jpg",
+   "notif": {
+    "app": "Mercado",
+    "title": "Compra aprovada",
+    "msg": "Valor: <b>R$ 12,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 468",
+   "value_label": "por ano",
+   "tone": "red",
+   "title": "O pacote pequeno <em>sai caro</em>",
+   "say": "Doze reais num pacotinho de café? O pacote grande sai mais barato por quilo.",
+   "show": "R$ 12 num pacotinho de café? O pacote grande sai mais barato por quilo."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "Café, sabão e papel, por mês",
+   "value": "R$ 39",
+   "tone": "red",
+   "text": "No tamanho maior: <b>R$ 39 a menos por mês</b>. Em 12 meses: <b>R$ 468</b>.",
+   "source": "valores de exemplo",
+   "say": "Café, sabão e papel no tamanho maior. São trinta e nove reais a menos por mês. Em um ano, quatrocentos e sessenta e oito.",
+   "show": "Café, sabão e papel no tamanho maior. São R$ 39 a menos por mês. Em um ano, R$ 468."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Antes do carrinho",
+   "items": [
+    "Olhe o <b>preço por quilo</b> na etiqueta",
+    "Grande só no que <b>não estraga</b>",
+    "Anote o gasto na <b>planilha</b>"
+   ],
+   "say": "Antes do carrinho. Olhe o preço por quilo na etiqueta. Grande só no que não estraga. Anote o gasto na planilha."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Compare <em>pelo quilo</em>.",
+   "say": "Compare pelo quilo."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 12 num pacotinho de café? O pacote grande sai mais barato por quilo 👇\n\nExemplo de um mês:\n☕ Café: 4 pacotes de 250 g a R$ 12 = R$ 48. O de 1 kg sai R$ 36 (−R$ 12)\n🧺 Sabão em pó: 4 caixas de 1 kg a R$ 15 = R$ 60. O de 4 kg sai R$ 44 (−R$ 16)\n🧻 Papel higiênico: 4 pacotes de 4 rolos a R$ 9 = R$ 36. O de 16 rolos sai R$ 25 (−R$ 11)\n\nSão R$ 39 a menos por mês. Em 12 meses, R$ 468.\n\nAntes do carrinho:\n1. Olhe o preço por quilo (ou por unidade) na etiqueta\n2. Compre grande só o que não estraga\n3. Anote o gasto na planilha\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem faz o mercado da casa.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #dinheiro",
+  "tt": "R$ 12 num pacotinho de café? O pacote grande sai mais barato por quilo. Café, sabão e papel no tamanho maior: R$ 39 a menos por mês. Em um ano, R$ 468 (exemplo). Antes do carrinho, olhe o preço por quilo na etiqueta e compre grande só o que não estraga. Comenta qual item você sempre compra no tamanho pequeno 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #dinheiro #educacaofinanceira",
+  "yt_title": "O pacote pequeno que custa R$ 468 a mais por ano #shorts",
+  "yt_desc": "R$ 12 num pacotinho de café? O pacote grande sai mais barato por quilo. Exemplo de um mês: café (4 x 250 g a R$ 12 = R$ 48 contra 1 kg a R$ 36), sabão em pó (4 x 1 kg a R$ 15 = R$ 60 contra 4 kg a R$ 44) e papel higiênico (4 pacotes de 4 rolos a R$ 9 = R$ 36 contra 16 rolos a R$ 25). São R$ 39 a menos por mês; em 12 meses, R$ 468 (cenário de exemplo). Antes do carrinho: olhe o preço por quilo na etiqueta, compre grande só o que não estraga e anote o gasto na planilha.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #economia",
+  "pin_title": "Como economizar no mercado: o pacote pequeno que custa R$ 468 a mais por ano",
+  "pin": "Café, sabão em pó e papel higiênico comprados no tamanho pequeno podem custar R$ 39 a mais por mês, ou R$ 468 no ano. Olhe o preço por quilo na etiqueta e compre grande só o que não estraga. Descubra no site quanto o seu mercado pesa no mês com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Por que o pacote pequeno <em>custa R$ 468 a mais?</em>",
+  "value": "R$ 468",
+  "label": "por ano",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
