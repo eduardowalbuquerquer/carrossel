@@ -213,5 +213,24 @@
   "ig_link": "https://www.instagram.com/reel/DgTbuDAh-ea/",
   "yt_link": "https://youtube.com/shorts/ypj6LouC5IM",
   "pin_link": "https://www.pinterest.com/pin/279926933086253505"
+ },
+ {
+  "dia": 16,
+  "data": "2026-11-29",
+  "slot": "noite",
+  "pasta": "posts/a16-smoothie-verde",
+  "publicado_em": "2026-11-29 20:31 (BRT)",
+  "redes": "tt,ig,yt,pin",
+  "links": {
+   "ig_id": "18383885680212454",
+   "ig_link": "https://www.instagram.com/reel/DgWAyRCz_uF/",
+   "yt_id": "dsvJ9hK52J4",
+   "yt_link": "https://youtube.com/shorts/dsvJ9hK52J4",
+   "tt_id": "6b0cb581fdca5b4894129d17",
+   "tt_status": "BUFFER_SENT",
+   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7713739851706715413",
+   "pin_id": "6b0cb5b7ccd88670283daf4c",
+   "pin_link": "https://www.pinterest.com/pin/279926933086345680"
+  }
  }
 ]
