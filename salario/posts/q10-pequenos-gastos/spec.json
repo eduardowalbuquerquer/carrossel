@@ -1,0 +1,210 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 584</b> em café, lanche e corrida de app?!"
+    },
+    {
+     "x": 600,
+     "y": 50,
+     "w": 450,
+     "t": 60,
+     "txt": "Mas é tudo coisinha pequena!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 420,
+     "t": 30,
+     "txt": "Só um lanchinho: <b>R$ 12</b>."
+    },
+    {
+     "x": 560,
+     "y": 20,
+     "w": 470,
+     "t": 60,
+     "txt": "E um cafezinho: <b>R$ 8</b>."
+    }
+   ],
+   "cap": "Todo dia de trabalho..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 110,
+     "w": 470,
+     "t": 30,
+     "txt": "De novo? Já é a segunda essa semana!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "Vou chamar um carro de app: <b>R$ 18</b>."
+    }
+   ],
+   "cap": "Duas vezes por semana..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Café: 22 dias x R$ 8 = <b>R$ 176</b>."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "Lanche: 22 x R$ 12 = <b>R$ 264</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 460,
+     "t": 30,
+     "txt": "Mais 8 corridas de R$ 18: <b>R$ 144</b>."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "<b>R$ 584</b> por mês em coisinha!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Café de casa na garrafinha."
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "E lanche levado de casa!"
+    }
+   ],
+   "cap": "O novo combinado..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 460,
+     "t": 30,
+     "txt": "Este mês foram só <i>R$ 146</i> com isso."
+    },
+    {
+     "x": 610,
+     "y": 110,
+     "w": 440,
+     "t": 60,
+     "txt": "<i>R$ 438</i> a menos!"
+    }
+   ],
+   "cap": "1 mês depois..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "<i>R$ 2.628</i> que antes sumiam em coisinha!"
+    },
+    {
+     "x": 590,
+     "y": 110,
+     "w": 460,
+     "t": 60,
+     "txt": "E a gente toma café todo dia!"
+    }
+   ],
+   "cap": "6 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>Coisinhas do dia somavam <em>R$&nbsp;584</em> por mês.</h1><p>O mês da Bia e do Rafa, antes e depois do combinado:</p><table><tr><th>Gasto</th><th class='n'>Antes</th><th class='n'>Depois</th></tr><tr><td>Café (22 dias)</td><td class='n'>R$ 176</td><td class='n'>R$ 22</td></tr><tr><td>Lanche (22 dias)</td><td class='n'>R$ 264</td><td class='n'>R$ 88</td></tr><tr><td>Corrida de app</td><td class='n'>R$ 144</td><td class='n'>R$ 36</td></tr><tr class='tot'><td>Total no mês</td><td class='n'>R$ 584</td><td class='n'>R$ 146</td></tr></table><p>Café de casa (R$ 1 por dia), lanche levado de casa (R$ 4 por dia) e carro de app só em dia de chuva (2 por mês). R$ 438 a menos por mês, R$ 2.628 em 6 meses.</p>"
+  }
+ ],
+ "cta_titulo": "Quer saber quanto somam as suas coisinhas do dia?",
+ "captions": {
+  "ig": "Café de R$ 8, lanche de R$ 12, carro de app de R$ 18. Tudo \"coisinha\"... que somava R$ 584 por mês para a Bia e o Rafa. 😬\n\nA conta: café 22 dias x R$ 8 = R$ 176. Lanche 22 x R$ 12 = R$ 264. Duas corridas por semana, 8 x R$ 18 = R$ 144.\n\nA virada: café de casa na garrafinha, lanche levado de casa e carro de app só em dia de chuva. O mesmo mês caiu para R$ 146. São R$ 438 a menos por mês e R$ 2.628 em 6 meses, sem deixar de tomar café.\n\nQual é a sua \"coisinha\" do dia? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#gastospequenos #organizacaofinanceira #financaspessoais #economizardinheiro #planilhafinanceira",
+  "tt": "Café, lanche e carro de app: as \"coisinhas\" que somavam R$ 584 por mês 😬 Comenta qual é a sua.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "Antes: café 22 x 8 = 176; lanche 22 x 12 = 264; app 8 x 18 = 144; total 584. Depois: café 22 x 1 = 22; lanche 22 x 4 = 88; app 2 x 18 = 36; total 146. Diferença 584 - 146 = 438/mês; 438 x 6 = 2.628.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
