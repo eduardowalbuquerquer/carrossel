@@ -1188,6 +1188,20 @@
       "v3": {
         "pasta": "sm13-fiador",
         "nota": "Série Sabedoria milenar (13/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 29/11. Publicar --so tt,pin."
+      },
+      "v1": {
+        "pasta": "v3-pacote-grande-468",
+        "tema": "pacote pequeno x grande: café, sabão e papel = R$ 39/mês = R$ 468/ano (pauta nova, valores de exemplo)",
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina do meio-dia de 29/11.",
+        "renderizado": "v3",
+        "publicado_em": "2026-11-29T12:05-03:00",
+        "links": {
+          "ig_link": "https://www.instagram.com/reel/DgVGoo1TaUO/",
+          "yt_link": "https://youtube.com/shorts/NvzezA3OcuA",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7713609205181074696",
+          "pin_link": "https://www.pinterest.com/pin/264727284345024350",
+          "fb_link": "https://facebook.com/1446527975200486_122115338205533531"
+        }
       }
     },
     {
