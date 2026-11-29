@@ -1,327 +1,5 @@
 [
   {
-    "post": "2026-11-08-pergunta",
-    "ig_feed": {
-      "views": 43,
-      "reach": 32,
-      "saved": 0,
-      "shares": 1,
-      "likes": 2,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 1,
-      "reach": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-08-reels",
-    "ig_reel": {
-      "views": 101,
-      "reach": 84,
-      "saved": 0,
-      "shares": 1,
-      "likes": 3,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
-    "post": "2026-11-09-arquetipo",
-    "ig_feed": {
-      "views": 3,
-      "reach": 2,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 4,
-      "reach": 4,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-09-reels",
-    "ig_reel": {
-      "views": 34,
-      "reach": 26,
-      "saved": 0,
-      "shares": 2,
-      "likes": 1,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
-    "post": "2026-11-10-reels",
-    "ig_reel": {
-      "views": 3,
-      "reach": 2,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
-    "post": "2026-11-10-versiculo",
-    "ig_feed": {
-      "views": 35,
-      "reach": 27,
-      "saved": 0,
-      "shares": 1,
-      "likes": 1,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 6,
-      "reach": 5,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-11-mito",
-    "ig_feed": {
-      "views": 2,
-      "reach": 1,
-      "saved": 1,
-      "shares": 0,
-      "likes": 1,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 6,
-      "reach": 5,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-11-reels",
-    "ig_reel": {
-      "views": 2,
-      "reach": 2,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
-    "post": "2026-11-12-frase",
-    "ig_feed": {
-      "views": 1,
-      "reach": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 8,
-      "reach": 6,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-12-reels",
-    "ig_reel": {
-      "views": 1,
-      "reach": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
-    "post": "2026-11-13-manual",
-    "ig_feed": {
-      "views": 2,
-      "reach": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 7,
-      "reach": 3,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-13-reels",
-    "ig_reel": {
-      "views": 1,
-      "reach": 1,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
-    "post": "2026-11-14-cena",
-    "ig_feed": {
-      "views": 3,
-      "reach": 2,
-      "saved": 0,
-      "shares": 0,
-      "likes": 1,
-      "comments": 0
-    },
-    "ig_reel": {
-      "views": 2,
-      "reach": 3,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_feed": {
-      "erro": "pages_read_user_content"
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    }
-  },
-  {
-    "post": "2026-11-14-reels",
-    "ig_reel": {
-      "views": 6,
-      "reach": 6,
-      "saved": 0,
-      "shares": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "fb_reel": {
-      "reacoes": 0,
-      "comentarios": 0,
-      "compartilhamentos": 0
-    },
-    "tiktok": {
-      "privacidade": "SELF_ONLY"
-    }
-  },
-  {
     "post": "2026-11-15-pergunta",
     "ig_feed": {
       "views": 2,
@@ -367,11 +45,11 @@
   {
     "post": "2026-11-16-arquetipo",
     "ig_feed": {
-      "views": 0,
-      "reach": 0,
+      "views": 2,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
-      "likes": 0,
+      "likes": 1,
       "comments": 0
     },
     "ig_reel": {
@@ -514,7 +192,7 @@
     },
     "ig_reel": {
       "views": 0,
-      "reach": 0,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -532,7 +210,7 @@
   {
     "post": "2026-11-19-reels",
     "ig_reel": {
-      "views": 2,
+      "views": 3,
       "reach": 1,
       "saved": 0,
       "shares": 0,
@@ -551,16 +229,16 @@
   {
     "post": "2026-11-20-manual",
     "ig_feed": {
-      "views": 0,
-      "reach": 0,
+      "views": 33,
+      "reach": 26,
       "saved": 0,
-      "shares": 0,
-      "likes": 0,
+      "shares": 1,
+      "likes": 1,
       "comments": 0
     },
     "ig_reel": {
-      "views": 0,
-      "reach": 0,
+      "views": 1,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -578,10 +256,10 @@
   {
     "post": "2026-11-20-reels",
     "ig_reel": {
-      "views": 8,
-      "reach": 5,
+      "views": 13,
+      "reach": 6,
       "saved": 0,
-      "shares": 0,
+      "shares": 1,
       "likes": 1,
       "comments": 0
     },
@@ -597,16 +275,16 @@
   {
     "post": "2026-11-21-cena",
     "ig_feed": {
-      "views": 8,
-      "reach": 2,
+      "views": 12,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "likes": 1,
       "comments": 0
     },
     "ig_reel": {
-      "views": 6,
-      "reach": 3,
+      "views": 7,
+      "reach": 4,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -624,8 +302,54 @@
   {
     "post": "2026-11-21-reels",
     "ig_reel": {
+      "views": 10,
+      "reach": 7,
+      "saved": 0,
+      "shares": 1,
+      "likes": 1,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENT"
+    }
+  },
+  {
+    "post": "2026-11-22-pergunta",
+    "ig_feed": {
       "views": 3,
-      "reach": 3,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig_reel": {
+      "views": 7,
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_feed": {
+      "erro": "pages_read_user_content"
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-22-reels",
+    "ig_reel": {
+      "views": 17,
+      "reach": 16,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -641,18 +365,18 @@
     }
   },
   {
-    "post": "2026-11-22-pergunta",
+    "post": "2026-11-23-arquetipo",
     "ig_feed": {
-      "views": 0,
-      "reach": 0,
+      "views": 4,
+      "reach": 2,
       "saved": 0,
       "shares": 0,
-      "likes": 0,
+      "likes": 2,
       "comments": 0
     },
     "ig_reel": {
-      "views": 0,
-      "reach": 0,
+      "views": 1,
+      "reach": 1,
       "saved": 0,
       "shares": 0,
       "likes": 0,
@@ -665,6 +389,255 @@
       "reacoes": 0,
       "comentarios": 0,
       "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-23-reels",
+    "ig_reel": {
+      "views": 4,
+      "reach": 4,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENT"
+    }
+  },
+  {
+    "post": "2026-11-24-reels",
+    "ig_reel": {
+      "views": 3,
+      "reach": 3,
+      "saved": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENDING"
+    }
+  },
+  {
+    "post": "2026-11-24-versiculo",
+    "ig_feed": {
+      "views": 20,
+      "reach": 15,
+      "saved": 0,
+      "shares": 1,
+      "likes": 2,
+      "comments": 0
+    },
+    "ig_reel": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_feed": {
+      "erro": "pages_read_user_content"
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-25-mito",
+    "ig_feed": {
+      "views": 3,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig_reel": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_feed": {
+      "erro": "pages_read_user_content"
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-25-reels",
+    "ig_reel": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENT"
+    }
+  },
+  {
+    "post": "2026-11-26-frase",
+    "ig_feed": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig_reel": {
+      "views": 1,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_feed": {
+      "erro": "pages_read_user_content"
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-26-reels",
+    "ig_reel": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENT"
+    }
+  },
+  {
+    "post": "2026-11-27-manual",
+    "ig_feed": {
+      "views": 2,
+      "reach": 1,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig_reel": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_feed": {
+      "erro": "pages_read_user_content"
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-27-reels",
+    "ig_reel": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENT"
+    }
+  },
+  {
+    "post": "2026-11-28-cena",
+    "ig_feed": {
+      "views": 0,
+      "reach": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "ig_reel": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_feed": {
+      "erro": "pages_read_user_content"
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    }
+  },
+  {
+    "post": "2026-11-28-reels",
+    "ig_reel": {
+      "views": 2,
+      "reach": 2,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "fb_reel": {
+      "reacoes": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0
+    },
+    "tiktok": {
+      "privacidade": "BUFFER_SENT"
     }
   }
 ]
