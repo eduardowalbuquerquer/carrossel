@@ -1213,7 +1213,14 @@
       "v2": {
         "pasta": "v3-garrafinha-agua-110",
         "tema": "garrafinha de água: 2 x R$ 3,50 por dia útil = R$ 140/mês; galão ~R$ 30 = sobram R$ 110/mês, R$ 1.320/ano (pauta nova, valores de exemplo)",
-        "nota": "Fila sem item: pauta nova v3 criada pela rotina das 19h de 29/11."
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina das 19h de 29/11.",
+        "renderizado": "v3",
+        "publicado_em": "2026-11-29T19:25-03:00",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7713721739393387796",
+          "yt_link": "https://youtube.com/shorts/ThznHcZtIgo",
+          "pin_link": "https://www.pinterest.com/pin/264727284345032800"
+        }
       }
     },
     {
