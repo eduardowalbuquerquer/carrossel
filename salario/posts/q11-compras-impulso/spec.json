@@ -1,0 +1,209 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 460,
+     "t": 30,
+     "txt": "<b>R$ 412</b> em comprinhas do app este mês?!"
+    },
+    {
+     "x": 600,
+     "y": 50,
+     "w": 450,
+     "t": 60,
+     "txt": "Mas tinha frete grátis..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 420,
+     "t": 30,
+     "txt": "Comprando de novo?"
+    },
+    {
+     "x": 560,
+     "y": 80,
+     "w": 480,
+     "t": 60,
+     "txt": "\"Só hoje\": fone por <b>R$ 89</b>!"
+    }
+   ],
+   "cap": "Durante o mês..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 110,
+     "w": 420,
+     "t": 30,
+     "txt": "Mais uma caixa?!"
+    },
+    {
+     "x": 560,
+     "y": 40,
+     "w": 480,
+     "t": 60,
+     "txt": "Luminária <b>R$ 64</b> e organizador <b>R$ 47</b>!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Capinha, panela, tapete: mais <b>R$ 212</b>."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "E tem caixa que eu nem abri..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "89 + 64 + 47 + 212 = <b>R$ 412</b> num mês."
+    },
+    {
+     "x": 610,
+     "y": 50,
+     "w": 440,
+     "t": 60,
+     "txt": "O \"só hoje\" sempre me pegava."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 460,
+     "t": 30,
+     "txt": "Gostou? Espera <i>48 horas</i> antes de comprar."
+    },
+    {
+     "x": 610,
+     "y": 110,
+     "w": 440,
+     "t": 60,
+     "txt": "Deixo no carrinho e decido depois."
+    }
+   ],
+   "cap": "A nova regra..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 420,
+     "t": 30,
+     "txt": "Só uma compra no mês?"
+    },
+    {
+     "x": 570,
+     "y": 80,
+     "w": 470,
+     "t": 60,
+     "txt": "Só o carregador que eu precisava: <i>R$ 39</i>!"
+    }
+   ],
+   "cap": "1 mês depois..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "<i>R$ 1.119</i> que ficaram com a gente!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "E a vontade passava em 2 dias."
+    }
+   ],
+   "cap": "3 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>\"Só hoje\" custou <em>R$&nbsp;412</em> num mês.</h1><p>As compras por impulso da Bia e do Rafa no app:</p><table><tr><th>Compra</th><th class='n'>Valor</th></tr><tr><td>Fone \"só hoje\"</td><td class='n'>R$ 89</td></tr><tr><td>Luminária</td><td class='n'>R$ 64</td></tr><tr><td>Organizador</td><td class='n'>R$ 47</td></tr><tr><td>Capinha, panela, tapete</td><td class='n'>R$ 212</td></tr><tr class='tot'><td>Total no mês</td><td class='n'>R$ 412</td></tr></table><p>Regra nova: viu e gostou, espera 48 horas no carrinho. No mês seguinte compraram só o carregador que precisavam (R$ 39): R$ 373 a menos por mês, R$ 1.119 em 3 meses.</p>"
+  }
+ ],
+ "cta_titulo": "Quer ver para onde vai o seu dinheiro?",
+ "captions": {
+  "ig": "\"Só hoje\", \"frete grátis\", \"últimas unidades\"... e a fatura veio com R$ 412 em comprinhas do app. 😬\n\nFone de R$ 89, luminária de R$ 64, organizador de R$ 47 e mais R$ 212 em capinha, panela e tapete. Tinha caixa que nem foi aberta.\n\nA regra da Bia e do Rafa: viu e gostou, deixa 48 horas no carrinho antes de comprar. Quase sempre a vontade passa. No mês seguinte, só o carregador que precisavam (R$ 39). São R$ 373 a menos por mês e R$ 1.119 em 3 meses.\n\nQual foi a última compra por impulso que você fez? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#comprasporimpulso #organizacaofinanceira #financaspessoais #controlefinanceiro #planilhafinanceira",
+  "tt": "\"Só hoje\" no app = R$ 412 na fatura 😬 Comenta a última compra por impulso que você fez.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "89 + 64 + 47 + 212 = 412. Depois: só 39. 412 - 39 = 373/mês; 373 x 3 = 1.119.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
