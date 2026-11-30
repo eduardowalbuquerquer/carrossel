@@ -1,0 +1,67 @@
+{
+ "id": "v3-aumento-1800",
+ "formato": "v3",
+ "pilar": "hábito",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-05-onibus-cansada.jpg",
+   "notif": {
+    "app": "Conta salário",
+    "title": "Salário recebido",
+    "msg": "Valor: <b>R$ 2.300,00</b> (antes R$ 2.000)",
+    "when": "agora"
+   },
+   "value": "R$ 300",
+   "value_label": "de aumento",
+   "tone": "red",
+   "title": "O aumento <em>que sumiu</em>",
+   "say": "O salário subiu trezentos reais. Três meses depois, ninguém sabe para onde foi.",
+   "show": "O salário subiu R$ 300. 3 meses depois, ninguém sabe para onde foi."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "label": "Guardado do aumento em 12 meses",
+   "from": "R$ 0",
+   "to": "R$ 1.800",
+   "value": "R$ 150",
+   "text": "por mês, metade do aumento",
+   "after": "A outra metade fica para você usar.",
+   "say": "Separe metade, cento e cinquenta por mês. Em um ano, são mil e oitocentos reais.",
+   "show": "Separe metade, R$ 150 por mês. Em 1 ano, são R$ 1.800."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Separe a metade <b>no dia do salário</b>",
+    "Deixe numa <b>conta separada</b>",
+    "Use a outra metade <b>sem culpa</b>"
+   ],
+   "say": "Faça assim. Separe a metade no dia do salário. Deixe numa conta separada. Use a outra metade sem culpa.",
+   "show": "Faça assim. Separe a metade no dia do salário. Deixe numa conta separada. Use a outra metade sem culpa."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Anote <em>para onde vai</em>.",
+   "say": "Anote para onde vai."
+  }
+ ],
+ "captions": {
+  "ig": "O salário subiu R$ 300. Três meses depois, ninguém sabe para onde foi 👇\n\nExemplo: salário de R$ 2.000 passou para R$ 2.300. Sem plano, os R$ 300 viram gasto do dia a dia e somem. Separando metade (R$ 150 por mês) no dia do salário, em 12 meses são R$ 1.800 guardados, e a outra metade fica para você usar. Valores de exemplo.\n\nFaça assim:\n1. Separe a metade no dia do salário\n2. Deixe numa conta separada\n3. Use a outra metade sem culpa\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem acabou de ter aumento.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #aumentodesalario #economia",
+  "tt": "O salário subiu R$ 300 e 3 meses depois ninguém sabe para onde foi. Separando metade (R$ 150 por mês) no dia do salário, em 1 ano são R$ 1.800 guardados, e a outra metade fica para você usar (valores de exemplo). Comenta o que você faria com R$ 1.800 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #aumentodesalario #economia #educacaofinanceira",
+  "yt_title": "Aumento de R$ 300 que some: guarde metade #shorts",
+  "yt_desc": "O salário subiu de R$ 2.000 para R$ 2.300 e, sem plano, os R$ 300 somem no dia a dia. Separando metade (R$ 150 por mês) no dia do salário, numa conta separada, em 12 meses são R$ 1.800 guardados; a outra metade fica para você usar sem culpa (valores de exemplo).\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #aumentodesalario #economia",
+  "pin_title": "Aumento de salário: como não deixar os R$ 300 sumirem",
+  "pin": "Quando o salário sobe R$ 300, o dinheiro costuma sumir em gastos do dia a dia em poucos meses. Separando metade no dia do salário, sobram R$ 1.800 em um ano e a outra metade fica livre. Descubra no site como anotar para onde vai cada real com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Para onde vão <em>os R$ 300 do aumento?</em>",
+  "value": "R$ 1.800",
+  "label": "em 1 ano",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
