@@ -253,5 +253,25 @@
    "fb_id": "6b0d7e7c6f58797dad6782ec",
    "fb_link": "https://facebook.com/953830248020487_2057233675495816"
   }
+ },
+ {
+  "dia": 18,
+  "data": "2026-11-30",
+  "slot": "noite",
+  "pasta": "posts/a18-agua-saborizada",
+  "publicado_em": "2026-11-30 20:41 (BRT)",
+  "redes": "tt,ig,yt,pin",
+  "links": {
+   "yt_id": "M2MtESejDis",
+   "yt_link": "https://youtube.com/shorts/M2MtESejDis",
+   "tt_id": "6b0e0701d7825bcd3c6645d3",
+   "tt_status": "BUFFER_SENT",
+   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7714110911694245138",
+   "pin_id": "6b0e0742cc1c975dc36a0228",
+   "pin_link": "https://www.pinterest.com/pin/279926933086426764",
+   "ig_id": "17992961703094379",
+   "ig_link": "https://www.instagram.com/reel/DgYlz5eyLCS/"
+  },
+  "obs": "IG deu ERROR na 1a tentativa; 2a tentativa ok"
  }
 ]
