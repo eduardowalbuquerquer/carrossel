@@ -1503,5 +1503,29 @@
       "tiktok_privacy": "BUFFER_SENT",
       "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7713715429985783058"
     }
+  },
+  {
+    "data": "2026-11-30",
+    "serie": "arquetipo",
+    "titulo": "Boaz: o homem que usou a força para proteger",
+    "tema": "Boaz, integridade no trabalho, proteger o vulnerável, generosidade, resolver às claras",
+    "versiculos": [
+      "Rute 2:1",
+      "Rute 2:4",
+      "Rute 2:15",
+      "Rute 4:9"
+    ],
+    "foto": "pixabay:10361720",
+    "formato": "carrossel 7 slides + teaser com foto",
+    "links": {
+      "feed_id": "17869594485679216",
+      "feed_link": "https://www.instagram.com/p/DgXWUU5G1Qg/",
+      "reel_id": "17960838633320061",
+      "reel_link": "https://www.instagram.com/reel/DgXXO-aM0Il/",
+      "fb_feed_id": "1356501027551861_122126318901506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126318901506150",
+      "fb_reel_id": "1458777376424211",
+      "fb_reel_link": "https://www.facebook.com/reel/1458777376424211"
+    }
   }
 ]
