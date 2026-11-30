@@ -1,0 +1,59 @@
+{
+ "id": "a18-agua-saborizada",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-13-agua-limao-hortela.jpg",
+   "value": "1 jarra",
+   "value_label": "com sabor e sem açúcar",
+   "tone": "warm",
+   "title": "Água com sabor, <em>sem açúcar</em>.",
+   "say": "Enjoou de água pura? Uma jarra com sabor e zero açúcar.",
+   "show": "Enjoou de água pura? 1 jarra com sabor e zero açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-13-agua-limao-hortela.jpg",
+   "title": "Na jarra",
+   "items": [
+    "Rodelas de <b>limão</b>",
+    "<b>Laranja</b> ou <b>pepino</b>",
+    "Folhas de <b>hortelã</b>"
+   ],
+   "say": "Coloque rodelas de limão. Junte laranja ou pepino. Finalize com folhas de hortelã."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "Ou um chá",
+   "items": [
+    "<b>Camomila</b> ou <b>erva-cidreira</b>",
+    "<b>Hortelã</b> ou <b>canela</b>",
+    "Quente ou <b>gelado</b>"
+   ],
+   "say": "Camomila ou erva-cidreira. Hortelã ou canela. Quente ou gelado, sem adoçar."
+  },
+  {
+   "type": "cta",
+   "title": "Deixe a jarra <em>à vista</em>.",
+   "say": "Deixe a jarra à vista na geladeira e beba ao longo do dia."
+  }
+ ],
+ "captions": {
+  "tt": "Água saborizada sem açúcar: limão, laranja ou pepino e folhas de hortelã na jarra 🍋 Ou chá de camomila, erva-cidreira, hortelã ou canela, sem adoçar. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Água saborizada sem açúcar: limão, laranja ou pepino e folhas de hortelã na jarra 🍋 Ou chá de camomila, erva-cidreira, hortelã ou canela, sem adoçar. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Água saborizada sem açúcar: limão, laranja ou pepino e folhas de hortelã na jarra 🍋 Ou chá de camomila, erva-cidreira, hortelã ou canela, sem adoçar. Conteúdo educativo.",
+  "yt_title": "Água saborizada sem açúcar em 1 jarra #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Água saborizada sem açúcar: limão, laranja, pepino e hortelã",
+  "pin": "Água saborizada sem açúcar em 1 jarra: rodelas de limão, laranja ou pepino e folhas de hortelã. Ou chá de camomila, erva-cidreira, hortelã ou canela, quente ou gelado. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "A jarra que <em>tem sabor sem açúcar</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Bebida sem açúcar",
+  "headline": "Água Saborizada",
+  "accent": "zero açúcar na jarra"
+ }
+}
