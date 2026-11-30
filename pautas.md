@@ -31,7 +31,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-11-22 · Natanael Knabben · Prosperidade não é acumular: viver com medo de perder x confiar na provisão de Deus (sem teologia da prosperidade) · https://www.instagram.com/reel/DfxpPO4j5MC/ · 
 - 2026-11-29 · Augustus Nicodemus · Perdoar não é fingir que nada aconteceu: perdão é imediato, confiança se reconstrói com verdade e tempo (Mito x Verdade "perdoar é esquecer") · https://www.instagram.com/reel/DgNsd9QhDAT/ · 
 - 2026-11-29 · Adriano Propósito · Já confessou e continua se condenando: a culpa depois do perdão de Deus (Rm 8:1; Reels da Noite de noite forte) · https://www.instagram.com/reel/DgLxII4SsSu/ · 2026-11-29 (reels)
-- 2026-11-29 · Dois Dedos de Teologia · Pedir direção a Deus e ignorar o conselho dos sábios que Ele colocou perto (Pv 12:15; Manual "como pedir conselho") · https://www.instagram.com/p/DgLhYRJDa09/ · 
+- 2026-11-29 · Dois Dedos de Teologia · Pedir direção a Deus e ignorar o conselho dos sábios que Ele colocou perto (Pv 12:15; Manual "como pedir conselho") · https://www.instagram.com/p/DgLhYRJDa09/ · 2026-11-30 (reels)
 - 2026-11-29 · Augustus Nicodemus · "Não vim trazer paz, mas espada" (Mt 10:34): seguir Cristo divide até dentro de casa, sem perder o amor (Mito x Verdade "cristão nunca causa conflito") · https://www.instagram.com/reel/DgI4OtBBXU5/ · 
 - 2026-11-29 · Hernandes Dias Lopes · Incredulidade é olhar mais o tamanho do problema do que o tamanho de Deus (Frase de Ferro; evitar Calebe até jan/2027) · https://www.instagram.com/reel/DgQA7CloeBE/ · 
 

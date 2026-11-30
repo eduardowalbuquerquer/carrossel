@@ -1527,5 +1527,26 @@
       "fb_reel_id": "1458777376424211",
       "fb_reel_link": "https://www.facebook.com/reel/1458777376424211"
     }
+  },
+  {
+    "data": "2026-11-30",
+    "serie": "reels",
+    "titulo": "Quem pode te dizer que você está errado?",
+    "tema": "pedir conselho / ouvir os sábios / ensinabilidade",
+    "versiculos": [
+      "Provérbios 12:15",
+      "Provérbios 15:22"
+    ],
+    "foto": "pixabay:2619216",
+    "formato": "reels 8 cenas com foto",
+    "links": {
+      "reel_id": "17895194172455939",
+      "reel_link": "https://www.instagram.com/reel/DgYaqbCBsjO/",
+      "fb_reel_id": "1458373119187961",
+      "fb_reel_link": "https://www.facebook.com/reel/1458373119187961",
+      "tiktok_publish_id": "6b0df0c0e0b2b86c89e79c7c",
+      "tiktok_privacy": "BUFFER_SENT",
+      "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7714086410201943316"
+    }
   }
 ]
