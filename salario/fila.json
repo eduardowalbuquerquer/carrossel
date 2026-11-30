@@ -1241,6 +1241,11 @@
       "v3": {
         "pasta": "sm14-azeite",
         "nota": "Série Sabedoria milenar (14/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 30/11. Publicar --so tt,pin."
+      },
+      "v1": {
+        "pasta": "v3-ordem-contas-400",
+        "tema": "o salário não deu: faltam R$ 400 (salário R$ 2.000, contas R$ 2.400), qual conta pagar primeiro (pauta nova, valores de exemplo)",
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina do meio-dia de 30/11; gancho notificação 'Fatura vence hoje R$ 770,00'."
       }
     },
     {

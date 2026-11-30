@@ -1,0 +1,62 @@
+{
+ "id": "v3-ordem-contas-400",
+ "formato": "v3",
+ "pilar": "dividas",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Fatura vence hoje",
+    "msg": "Valor: <b>R$ 770,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 400",
+   "value_label": "é o que falta no mês",
+   "tone": "red",
+   "title": "O salário não deu. <em>E agora?</em>",
+   "say": "O salário não deu. Faltam quatrocentos reais. Qual conta você paga primeiro?",
+   "show": "O salário não deu. Faltam R$ 400. Qual conta você paga primeiro?"
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-18-envelope-cobranca.jpg",
+   "cap": "Salário de R$ 2.000. As contas:",
+   "items": [["Aluguel", 800], ["Mercado", 600], ["Luz e água", 230], ["Fatura do cartão", 770]],
+   "say": "Salário de dois mil. Aluguel, oitocentos. Mercado, seiscentos. Luz e água, duzentos e trinta. Fatura, setecentos e setenta. Total, dois mil e quatrocentos.",
+   "show": "Salário de R$ 2.000. Aluguel, R$ 800. Mercado, R$ 600. Luz e água, R$ 230. Fatura, R$ 770. Total, R$ 2.400."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Pague nesta ordem",
+   "items": [
+    "Casa, <b>luz e água</b>",
+    "A <b>comida</b> do mês",
+    "Cartão: <b>negocie antes</b> de vencer"
+   ],
+   "say": "Pague nesta ordem. Casa, luz e água. A comida do mês. Cartão, negocie antes de vencer."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Monte a <em>sua ordem</em>.",
+   "say": "Monte a sua ordem."
+  }
+ ],
+ "captions": {
+  "ig": "O salário não deu e faltam R$ 400. Qual conta você paga primeiro? 👇\n\nExemplo: salário de R$ 2.000\n🏠 Aluguel: R$ 800\n🛒 Mercado: R$ 600\n💡 Luz e água: R$ 230\n💳 Fatura do cartão: R$ 770\nTotal: R$ 2.400. Faltam R$ 400.\n\nPague nesta ordem:\n1. Casa, luz e água (é onde você mora)\n2. A comida do mês\n3. Cartão: ligue para o banco ANTES do vencimento e peça um parcelamento. Pagar só o mínimo joga o resto no rotativo, o juro mais caro.\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem está passando por isso.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #dividas #dinheiro",
+  "tt": "O salário não deu e faltam R$ 400. Qual conta você paga primeiro? Exemplo: salário de R$ 2.000, contas de R$ 2.400 (aluguel R$ 800, mercado R$ 600, luz e água R$ 230, fatura R$ 770). Ordem: casa, luz e água; depois a comida; o cartão você negocia antes de vencer (pagar só o mínimo joga o resto no rotativo). Comenta qual conta você pagaria primeiro 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #dividas #dinheiro #educacaofinanceira",
+  "yt_title": "O salário não deu: qual conta pagar primeiro? #shorts",
+  "yt_desc": "O salário não deu e faltam R$ 400. Qual conta você paga primeiro? Exemplo: salário de R$ 2.000 e contas de R$ 2.400 (aluguel R$ 800, mercado R$ 600, luz e água R$ 230, fatura do cartão R$ 770), cenário de exemplo. A ordem: 1) casa, luz e água; 2) a comida do mês; 3) o cartão: ligue para o banco antes do vencimento e peça um parcelamento, porque pagar só o mínimo joga o resto no rotativo, o juro mais caro.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #dividas",
+  "pin_title": "Organização financeira: o salário não deu, qual conta pagar primeiro?",
+  "pin": "Quando o salário não cobre todas as contas, a ordem de pagamento faz diferença: primeiro casa, luz e água, depois a comida, e o cartão de crédito se negocia antes do vencimento. Descubra no site quanto falta no seu mês e monte a sua ordem com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Faltou R$ 400. <em>Qual conta pagar primeiro?</em>",
+  "value": "R$ 400",
+  "label": "faltando no mês",
+  "cta": "Descubra a ordem certa →"
+ }
+}
