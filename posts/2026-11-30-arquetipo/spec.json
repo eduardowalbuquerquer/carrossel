@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "series": "arquetipo",
+  "series_name": "Arquétipos Bíblicos",
+  "title": "Boaz: o homem que usou a força para proteger",
+  "slides": [
+    {"layout": "hero", "theme": "light", "tag": "ARQUÉTIPOS BÍBLICOS", "title": "Ele tinha poder, dinheiro e gente sob seu comando. <em style=\"color:#C8892C\">Usou tudo para proteger</em>.", "body": "Boaz: o homem que honrou quem não tinha nada.", "hint": "Que tipo de homem você é com quem depende de você? →"},
+    {"layout": "text", "theme": "dark", "tag": "QUEM ERA ELE", "title": "Um homem rico. E temente a Deus.", "quote": {"text": "Tinha Noemi um parente de seu marido, senhor de muitos bens, da família de Elimeleque, o qual se chamava Boaz.", "ref": "Rute 2:1 · ARA"}, "body": "Ele não precisava de ninguém. Mas sabia que tudo o que tinha vinha de Deus."},
+    {"layout": "text", "theme": "light", "tag": "O PATRÃO", "title": "A primeira palavra dele aos empregados foi uma bênção.", "quote": {"text": "Eis que Boaz veio de Belém e disse aos segadores: O SENHOR seja convosco! Responderam-lhe eles: O SENHOR te abençoe!", "ref": "Rute 2:4 · ARA"}, "body": "Antes de cobrar, abençoou. Quem trabalha com você sabe que você teme a Deus?"},
+    {"layout": "list", "theme": "dark", "tag": "MARCAS DE UM BOAZ HOJE", "title": "Você reconhece alguma?", "items": [
+      {"num": "01", "title": "Trata bem quem está abaixo", "desc": "Empregado, estagiário, porteiro: todos recebem respeito."},
+      {"num": "02", "title": "Protege quem está vulnerável", "desc": "Usa a autoridade para cuidar, não para tirar vantagem."},
+      {"num": "03", "title": "É generoso de propósito", "desc": "Deixa sobrar para quem precisa, sem humilhar."},
+      {"num": "04", "title": "Resolve as coisas às claras", "desc": "Nada de acordo escondido. Tudo com testemunhas."}
+    ]},
+    {"layout": "text", "theme": "light", "tag": "A GENEROSIDADE", "title": "Ele mandou deixar espigas de propósito para Rute.", "quote": {"text": "Até entre as gavelas deixai-a colher e não a censureis.", "ref": "Rute 2:15 · ARA"}, "body": "Uma estrangeira pobre, sem marido, sem proteção. Boaz viu, cuidou e não a expôs."},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA HOJE", "title": "Força de homem de Deus <em style=\"color:#E3B566\">serve para proteger</em>.", "quote": {"text": "Então, Boaz disse aos anciãos e a todo o povo: Sois, hoje, testemunhas…", "ref": "Rute 4:9 · ARA"}, "body": "Boaz fez tudo certo, em público, e se tornou bisavô do rei Davi. Integridade no trabalho e cuidado com os fracos constroem gerações."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Comente TESTE e descubra qual homem da Bíblia você é hoje."}
+  ],
+  "caption": "Boaz tinha poder, dinheiro e gente sob seu comando. A primeira palavra aos empregados foi: \"O SENHOR seja convosco!\" (Rt 2:4).\n\nForça de homem de Deus serve para proteger, não para tirar vantagem.\n\nComente TESTE e descubra qual homem da Bíblia você é hoje.\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#homemdedeus #masculinidadebiblica #homemcristao #boaz #forjadaalma #biblia #integridade",
+  "caption_facebook": "Boaz era \"senhor de muitos bens\" (Rute 2:1). Tinha terras, empregados e influência na cidade. E a primeira coisa que a Bíblia mostra dele é chegando ao campo e dizendo aos trabalhadores: \"O SENHOR seja convosco!\" (Rute 2:4). Antes de cobrar, abençoou.\n\nQuando viu Rute, uma estrangeira pobre e sem ninguém, Boaz não se aproveitou. Protegeu, mandou deixar espigas de propósito para ela colher (Rute 2:15) e, quando chegou a hora, resolveu tudo às claras, diante dos anciãos (Rute 4:9). Esse homem se tornou bisavô do rei Davi.\n\nForça de homem de Deus serve para proteger. Como você trata quem depende de você: no trabalho, em casa, na rua?\n\nTeste grátis \"Qual homem da Bíblia você é hoje?\": link no perfil do Instagram @forjadaalma.oficial.\n\n#homemcristao #forjadaalma #boaz",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ CONHECE ESSE HOMEM", "text": "Tinha poder e dinheiro. <em>Usou para proteger</em>."},
+      {"kicker": "A BÍBLIA TEM O NOME DELE", "text": "Virou bisavô <em>de um rei</em>."},
+      {"kicker": "QUEM É ELE?", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Tinha poder e dinheiro. Usou para proteger. Quem é ele? O post completo está no perfil 👆\n\n#homemdedeus #forjadaalma #masculinidadebiblica #homemcristao",
+    "caption_facebook": "Tinha poder e dinheiro. Usou para proteger. Quem é ele? O post completo está na Página.\n\n#homemcristao #forjadaalma"
+  }
+}
