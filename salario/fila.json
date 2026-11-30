@@ -1245,7 +1245,15 @@
       "v1": {
         "pasta": "v3-ordem-contas-400",
         "tema": "o salário não deu: faltam R$ 400 (salário R$ 2.000, contas R$ 2.400), qual conta pagar primeiro (pauta nova, valores de exemplo)",
-        "nota": "Fila sem item: pauta nova v3 criada pela rotina do meio-dia de 30/11; gancho notificação 'Fatura vence hoje R$ 770,00'."
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina do meio-dia de 30/11; gancho notificação 'Fatura vence hoje R$ 770,00'. IG 25,6 s, TT 24,6 s, YT 23,5 s.",
+        "renderizado": "v3",
+        "publicado_em": "2026-11-30T12:15-03:00",
+        "ig_link": "https://www.instagram.com/reel/DgXrEgQzuoR/",
+        "yt_link": "https://youtube.com/shorts/v9k6VlM-cnE",
+        "tt_link": "https://tiktok.com/@salrio.organizado/video/7713979194375949589",
+        "tt_status": "BUFFER_SENT",
+        "pin_link": "https://www.pinterest.com/pin/264727284345047605",
+        "fb_link": "https://facebook.com/1446527975200486_122115629859533531"
       }
     },
     {
