@@ -1,0 +1,59 @@
+{
+ "id": "a17-iogurte-de-fruta",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-02-iogurte-acucar.jpg",
+   "value": "2 itens",
+   "value_label": "é o que o iogurte natural precisa",
+   "tone": "red",
+   "title": "Seu iogurte <em>tem açúcar?</em>",
+   "say": "Seu iogurte tem açúcar? O natural só precisa de dois ingredientes."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "title": "Vira o pote",
+   "items": [
+    "Natural: <b>leite e fermento</b>",
+    "Tem <b>açúcar</b>? Não é natural",
+    "Veja a <b>lupa</b>"
+   ],
+   "say": "O natural tem só leite e fermento. Se tiver açúcar, deixa na prateleira. Veja se tem a lupa."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "Faça o seu",
+   "items": [
+    "<b>Iogurte natural</b>",
+    "<b>Morango</b> picado",
+    "<b>1 colher</b> de chia"
+   ],
+   "say": "Pegue o iogurte natural. Junte morango picado. Finalize com uma colher de chia.",
+   "show": "Pegue o iogurte natural. Junte morango picado. Finalize com 1 colher de chia."
+  },
+  {
+   "type": "cta",
+   "title": "A fruta <em>adoça pra você</em>.",
+   "say": "A fruta adoça pra você."
+  }
+ ],
+ "captions": {
+  "tt": "Seu iogurte tem açúcar? Vira o pote antes de comprar 🥄 Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Seu iogurte tem açúcar? Vira o pote antes de comprar 🥄 O natural só tem leite e fermento. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Seu iogurte tem açúcar? Vira o pote antes de comprar 🥄 O natural só tem leite e fermento. Conteúdo educativo.",
+  "yt_title": "Seu iogurte tem açúcar? Vira o pote #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Iogurte natural: como saber se tem açúcar",
+  "pin": "O iogurte natural tem só leite e fermento na lista de ingredientes. Adoce com morango e chia. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Seu iogurte <em>tem açúcar?</em>",
+  "cta": "Veja como saber e pegue as receitas →",
+  "kicker": "Açúcar escondido",
+  "headline": "Iogurte de fruta",
+  "accent": "tem açúcar mesmo?"
+ }
+}
