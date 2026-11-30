@@ -237,6 +237,21 @@
   "dia": 17,
   "data": "2026-11-30",
   "slot": "manha",
-  "pasta": "posts/a17-iogurte-de-fruta"
+  "pasta": "posts/a17-iogurte-de-fruta",
+  "publicado_em": "2026-11-30 10:48 (BRT)",
+  "redes": "tt,ig,yt,pin,fb",
+  "links": {
+   "ig_id": "17958351519284101",
+   "ig_link": "https://www.instagram.com/reel/DgXiszpBlLp/",
+   "yt_id": "F-rcbaUDRYM",
+   "yt_link": "https://youtube.com/shorts/F-rcbaUDRYM",
+   "tt_id": "6b0d7e03ba6676ee0fd474cf",
+   "tt_status": "BUFFER_SENT",
+   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7713960317146991880",
+   "pin_id": "6b0d7e773c659e6be2aba3a8",
+   "pin_link": "https://www.pinterest.com/pin/279926933086387273",
+   "fb_id": "6b0d7e7c6f58797dad6782ec",
+   "fb_link": "https://facebook.com/953830248020487_2057233675495816"
+  }
  }
 ]
