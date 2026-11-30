@@ -1,0 +1,61 @@
+{
+ "id": "v3-chuveiro-55",
+ "formato": "v3",
+ "pilar": "gastos",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-09-mae-conta-luz.jpg",
+   "value": "R$ 165",
+   "value_label": "por mês",
+   "tone": "red",
+   "title": "O banho que <em>pesa na luz</em>",
+   "say": "Quatro pessoas, banho de quinze minutos. Só o chuveiro: cento e sessenta e cinco reais por mês.",
+   "show": "4 pessoas, banho de 15 minutos. Só o chuveiro: R$ 165 por mês."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "from": "R$ 165",
+   "to": "R$ 110",
+   "text": "sobram por mês",
+   "say": "Com banho de dez minutos, cai para cento e dez. Sobram cinquenta e cinco reais.",
+   "show": "Com banho de 10 minutos, cai para R$ 110. Sobram R$ 55.",
+   "label": "Banho 15 min → 10 min (chuveiro 5.500 W)",
+   "value": "R$ 55",
+   "after": "No ano: R$ 660."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Use um <b>timer</b> de 10 minutos",
+    "No calor, chave no <b>verão</b>",
+    "Compare a <b>conta</b> do mês"
+   ],
+   "say": "Faça assim. Use um timer de dez minutos. No calor, chave no verão. Compare a conta do mês.",
+   "show": "Faça assim. Use um timer de 10 minutos. No calor, chave no verão. Compare a conta do mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Anote <em>as contas fixas</em>.",
+   "say": "Anote as contas fixas."
+  }
+ ],
+ "captions": {
+  "ig": "Banho de 15 minutos, 4 pessoas: só o chuveiro custa uns R$ 165 por mês 👇\n\nExemplo: chuveiro de 5.500 W, 4 banhos de 15 min por dia, 30 dias = 165 kWh. A R$ 1 por kWh, são R$ 165. Com banho de 10 minutos, cai para R$ 110: sobram R$ 55 por mês (R$ 660 no ano). Valores de exemplo: a tarifa muda conforme a sua cidade, veja o preço do kWh na sua conta.\n\nFaça assim:\n1. Use um timer de 10 minutos\n2. No calor, chave no verão\n3. Compare a conta do mês\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem demora no banho.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #contadeluz",
+  "tt": "Banho de 15 minutos, 4 pessoas: só o chuveiro custa uns R$ 165 por mês. Com banho de 10 minutos, cai para R$ 110 e sobram R$ 55 (chuveiro 5.500 W, R$ 1 por kWh, valores de exemplo). Comenta quantos minutos dura o banho aí 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #contadeluz #educacaofinanceira",
+  "yt_title": "Chuveiro: R$ 165 por mês na conta de luz #shorts",
+  "yt_desc": "Família de 4 pessoas, banho de 15 minutos com chuveiro de 5.500 W: 165 kWh por mês, uns R$ 165 a R$ 1 por kWh. Com banho de 10 minutos, cai para R$ 110: sobram R$ 55 por mês, R$ 660 no ano (valores de exemplo; confira o preço do kWh na sua conta). Use um timer, deixe a chave no verão no calor e compare a conta do mês.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #contadeluz #economia",
+  "pin_title": "Como economizar na conta de luz: o chuveiro custa R$ 165 por mês",
+  "pin": "Numa família de 4 pessoas, banho de 15 minutos com chuveiro elétrico custa uns R$ 165 por mês de luz. Com banho de 10 minutos, o mesmo mês sai por R$ 110 e sobram R$ 55. Descubra no site quanto das suas contas fixas cabe no salário com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Por que o banho <em>vira R$ 660 por ano?</em>",
+  "value": "R$ 55",
+  "label": "por mês",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
