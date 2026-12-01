@@ -1,0 +1,209 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 937</b> de Black Friday na fatura?!"
+    },
+    {
+     "x": 600,
+     "y": 50,
+     "w": 450,
+     "t": 60,
+     "txt": "Mas tava tudo em promoção!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "Jogo de panelas por <b>R$ 289</b>!"
+    },
+    {
+     "x": 590,
+     "y": 90,
+     "w": 460,
+     "t": 60,
+     "txt": "Air fryer de R$ 699 por <b>R$ 449</b>!"
+    }
+   ],
+   "cap": "Na sexta da Black Friday..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 110,
+     "w": 440,
+     "t": 30,
+     "txt": "Chegou o tênis de <b>R$ 199</b>..."
+    },
+    {
+     "x": 600,
+     "y": 60,
+     "w": 450,
+     "t": 60,
+     "txt": "Tava 70% off, amor!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Em outubro essa air fryer custava <b>R$ 419</b>."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "Pagamos <b>R$ 30</b> a mais na \"promoção\"?!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "E panela e tênis a gente nem precisava: <b>R$ 488</b>."
+    },
+    {
+     "x": 620,
+     "y": 60,
+     "w": 430,
+     "t": 60,
+     "txt": "Tem como desfazer?"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 480,
+     "t": 30,
+     "txt": "Compra pela internet: <i>7 dias</i> pra se arrepender."
+    },
+    {
+     "x": 620,
+     "y": 110,
+     "w": 430,
+     "t": 60,
+     "txt": "Vamos devolver hoje!"
+    }
+   ],
+   "cap": "Pelo Código do Consumidor..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 460,
+     "t": 30,
+     "txt": "Estorno das panelas e do tênis: <i>R$ 488</i>!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "Só ficou o que a gente ia comprar mesmo."
+    }
+   ],
+   "cap": "Uma semana depois..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "Lista pronta e preço anotado <i>30 dias</i> antes."
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "Promoção de verdade a gente reconhece!"
+    }
+   ],
+   "cap": "Na próxima promoção..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>A Black Friday deles custou <em>R$&nbsp;937</em>.</h1><p>O que a Bia e o Rafa compraram \"na promoção\":</p><table><tr><th>Compra</th><th class='n'>Valor</th></tr><tr><td>Air fryer (em outubro: R$ 419)</td><td class='n'>R$ 449</td></tr><tr><td>Jogo de panelas (sem precisar)</td><td class='n'>R$ 289</td></tr><tr><td>Tênis \"70% off\" (sem precisar)</td><td class='n'>R$ 199</td></tr><tr class='tot'><td>Total na fatura</td><td class='n'>R$ 937</td></tr></table><p>Compra pela internet tem 7 dias de arrependimento (Código de Defesa do Consumidor, art. 49). Devolveram panelas e tênis: R$ 488 de volta. Na próxima, só compram o que já estava na lista, com o preço anotado 30 dias antes.</p>"
+  }
+ ],
+ "cta_titulo": "Quer saber se a promoção é de verdade?",
+ "captions": {
+  "ig": "A Black Friday da Bia e do Rafa chegou na fatura: R$ 937. 😬\n\nA air fryer \"de R$ 699 por R$ 449\" custava R$ 419 em outubro, então pagaram R$ 30 a mais. E o jogo de panelas (R$ 289) e o tênis \"70% off\" (R$ 199) eles nem precisavam.\n\nA virada: compra feita pela internet tem 7 dias de arrependimento pelo Código de Defesa do Consumidor (art. 49). Devolveram panelas e tênis e recuperaram R$ 488. Na próxima promoção, só entra o que já estava na lista, com o preço anotado 30 dias antes.\n\nVocê comprou algo na Black Friday que nem precisava? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#blackfriday #organizacaofinanceira #financaspessoais #direitodoconsumidor #planilhafinanceira",
+  "tt": "A Black Friday chegou na fatura: R$ 937 😬 E tinha \"promoção\" mais cara que em outubro. Comenta o que você comprou.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "449 + 289 + 199 = 937. Air fryer 449 - 419 = 30 a mais. Devolvido 289 + 199 = 488. CDC art. 49: 7 dias para compra fora do estabelecimento.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
