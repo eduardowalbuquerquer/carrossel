@@ -1288,7 +1288,14 @@
       "formato": "v3",
       "v3": {
         "pasta": "sm16-dinheiro-facil",
-        "nota": "Série Sabedoria milenar (15/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 01/12. Publicar --so tt,pin."
+        "nota": "Série Sabedoria milenar (15/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 01/12. Publicar --so tt,pin.",
+        "publicado_em": "2026-12-01T16:05-03:00",
+        "renderizado": "v3",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7714414037966081300",
+          "yt_link": "https://youtube.com/shorts/9LKtMd60kuY",
+          "pin_link": "https://www.pinterest.com/pin/264727284345078441"
+        }
       },
       "v1": {
         "pasta": "v3-anuidade-360",
