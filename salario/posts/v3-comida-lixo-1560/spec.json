@@ -1,0 +1,61 @@
+{
+ "id": "v3-comida-lixo-1560",
+ "formato": "v3",
+ "pilar": "hábito",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "value": "R$ 1.560",
+   "value_label": "por ano no lixo",
+   "tone": "red",
+   "title": "A comida <em>que vai pro lixo</em>",
+   "say": "Trinta reais de comida no lixo por semana. No ano, mil quinhentos e sessenta reais.",
+   "show": "R$ 30 de comida no lixo por semana. No ano, R$ 1.560."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "Comida jogada fora por mês",
+   "from": "R$ 130",
+   "to": "R$ 30",
+   "value": "R$ 100",
+   "text": "sobram por mês",
+   "after": "R$ 1.200 a mais no ano.",
+   "say": "Com um plano simples, o lixo cai de cento e trinta para trinta reais por mês. Sobram mil e duzentos no ano.",
+   "show": "Com um plano simples, o lixo cai de R$ 130 para R$ 30 por mês. Sobram R$ 1.200 no ano."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Olhe a <b>geladeira antes</b> do mercado",
+    "Compre só o que está <b>na lista</b>",
+    "<b>Congele</b> o que vai sobrar"
+   ],
+   "say": "Faça assim. Olhe a geladeira antes do mercado. Compre só o que está na lista. Congele o que vai sobrar.",
+   "show": "Faça assim. Olhe a geladeira antes do mercado. Compre só o que está na lista. Congele o que vai sobrar."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Anote <em>o que vai pro lixo</em>.",
+   "say": "Anote o que vai pro lixo."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 30 de comida no lixo por semana. No ano, R$ 1.560 👇\n\nExemplo: fruta que estraga, resto de panela, verdura que murcha. R$ 30 por semana são cerca de R$ 130 por mês. Com lista e geladeira conferida, o desperdício cai para R$ 30 por mês e sobram R$ 100 por mês, R$ 1.200 no ano. Valores de exemplo.\n\nFaça assim:\n1. Olhe a geladeira antes do mercado\n2. Compre só o que está na lista\n3. Congele o que vai sobrar\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem faz o mercado da casa.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #desperdicio",
+  "tt": "R$ 30 de comida no lixo por semana viram R$ 1.560 no ano. Com lista e geladeira conferida, o desperdício cai de R$ 130 para R$ 30 por mês e sobram R$ 1.200 no ano (valores de exemplo). Comenta o que mais estraga na sua geladeira 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #desperdicio #educacaofinanceira",
+  "yt_title": "Comida no lixo: R$ 30 por semana vira R$ 1.560 #shorts",
+  "yt_desc": "R$ 30 de comida jogada fora por semana são cerca de R$ 130 por mês, R$ 1.560 no ano. Olhando a geladeira antes do mercado, comprando só o que está na lista e congelando o que vai sobrar, o desperdício cai para R$ 30 por mês e sobram R$ 1.200 no ano (valores de exemplo).\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economia #desperdicio",
+  "pin_title": "Como economizar no mercado: a comida no lixo que custa R$ 1.560 por ano",
+  "pin": "Fruta que estraga e resto de panela parecem pouco, mas R$ 30 por semana somam cerca de R$ 1.560 em um ano. Com lista de compras e geladeira conferida, sobram R$ 1.200 no ano. Descubra no site quanto da sua compra do mês vai para o lixo com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto da sua compra <em>vai para o lixo?</em>",
+  "value": "R$ 1.560",
+  "label": "por ano",
+  "cta": "Descubra qual é o seu →"
+ }
+}
