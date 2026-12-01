@@ -1289,6 +1289,20 @@
       "v3": {
         "pasta": "sm16-dinheiro-facil",
         "nota": "Série Sabedoria milenar (15/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 01/12. Publicar --so tt,pin."
+      },
+      "v1": {
+        "pasta": "v3-anuidade-360",
+        "tema": "anuidade do cartão R$ 30/mês = R$ 360/ano; pedir isenção ou trocar por cartão sem anuidade (pauta nova, valores de exemplo)",
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina das 12h de 01/12/2026.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-01T12:00-03:00",
+        "links": {
+          "ig_link": "https://www.instagram.com/reel/DgaPuCNuduq/",
+          "yt_link": "https://youtube.com/shorts/qKoBvBTWoi0",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7714350007331163393",
+          "pin_link": "https://www.pinterest.com/pin/264727284345073090",
+          "fb_link": "https://facebook.com/1446527975200486_122115939009533531"
+        }
       }
     },
     {
