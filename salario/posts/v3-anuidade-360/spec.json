@@ -1,0 +1,67 @@
+{
+ "id": "v3-anuidade-360",
+ "formato": "v3",
+ "pilar": "gastos invisíveis",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-07-cartao-recusado.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Anuidade 4 de 12",
+    "msg": "Valor: <b>R$ 30,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 360",
+   "value_label": "por ano só de anuidade",
+   "tone": "red",
+   "title": "A cobrança <em>escondida na fatura</em>",
+   "say": "Trinta reais por mês de anuidade. No ano, são trezentos e sessenta reais.",
+   "show": "R$ 30 por mês de anuidade. No ano, são R$ 360."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "label": "Anuidade por ano",
+   "from": "R$ 360",
+   "to": "R$ 0",
+   "value": "R$ 360",
+   "text": "ficam com você no ano",
+   "after": "Existe cartão sem anuidade. E dá para pedir desconto.",
+   "say": "Existe cartão sem anuidade. E o banco pode dar desconto ou isenção se você pedir. Cai de trezentos e sessenta para zero.",
+   "show": "Existe cartão sem anuidade. E o banco pode dar desconto ou isenção se você pedir. Cai de R$ 360 para zero."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Ache a <b>anuidade na fatura</b>",
+    "Ligue e <b>peça isenção</b>",
+    "Se não der, <b>troque de cartão</b>"
+   ],
+   "say": "Faça assim. Ache a anuidade na fatura. Ligue e peça isenção. Se não der, troque de cartão.",
+   "show": "Faça assim. Ache a anuidade na fatura. Ligue e peça isenção. Se não der, troque de cartão."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Ache os <em>gastos que somem</em>.",
+   "say": "Ache os gastos que somem do seu salário."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 30 por mês de anuidade do cartão = R$ 360 por ano 👇\n\nEla vem escondida na fatura, em parcelas, e quase ninguém repara. Existe cartão sem anuidade, e o banco pode dar desconto ou isenção se você pedir. Valores de exemplo.\n\nFaça assim:\n1. Ache a anuidade na fatura\n2. Ligue e peça isenção\n3. Se não der, troque de cartão\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem paga anuidade sem saber.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #cartaodecredito #economizar",
+  "tt": "R$ 30 por mês de anuidade do cartão = R$ 360 por ano 💳 Ela vem escondida na fatura. Existe cartão sem anuidade, e o banco pode dar desconto ou isenção se você pedir (valores de exemplo). Comenta quanto é a anuidade do seu cartão 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #cartaodecredito #financaspessoais #organizacaofinanceira #dinheiro #economizar",
+  "yt_title": "Anuidade de R$ 30 vira R$ 360 no ano: dá para zerar #shorts",
+  "yt_desc": "No exemplo, uma anuidade de R$ 30 por mês no cartão custa R$ 360 por ano. Existe cartão sem anuidade, e o banco pode dar desconto ou isenção se você pedir. Ache a anuidade na fatura, ligue e peça isenção; se não der, troque de cartão (valores de exemplo).\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #cartaodecredito #organizacaofinanceira",
+  "pin_title": "Cartão de crédito: a anuidade que tira R$ 360 por ano de você",
+  "pin": "A anuidade do cartão vem parcelada na fatura e passa despercebida. Num cenário de exemplo, R$ 30 por mês viram R$ 360 por ano, e dá para pedir isenção ou trocar por um cartão sem anuidade. Descubra no site quais outros gastos somem do seu salário, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "A linha da fatura que custa <em>R$ 360 por ano</em>",
+  "value": "R$ 360",
+  "label": "num cenário de exemplo",
+  "cta": "Descubra se você paga →"
+ }
+}
