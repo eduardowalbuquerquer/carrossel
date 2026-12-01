@@ -1,0 +1,60 @@
+{
+ "id": "a20-tres-primeiros-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "value": "3 primeiros",
+   "value_label": "ingredientes da lista",
+   "tone": "red",
+   "title": "O teste <em>do rótulo</em>.",
+   "say": "Quer saber se o biscoito é doce? Olhe só três palavras."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "title": "Vire a embalagem",
+   "items": [
+    "A lista começa pelo que <b>tem mais</b>",
+    "Leia os <b>3 primeiros</b>",
+    "Tem <b>açúcar</b> ali? É um doce"
+   ],
+   "say": "A lista começa pelo ingrediente que tem mais. Leia os três primeiros. Se um deles for açúcar, o produto é basicamente um doce.",
+   "show": "A lista começa pelo ingrediente que tem mais. Leia os 3 primeiros. Se um deles for açúcar, o produto é basicamente um doce.",
+   "source": "Guia Alimentar para a População Brasileira, 2014"
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "Açúcar disfarçado",
+   "items": [
+    "<b>Xarope</b> de glicose ou de milho",
+    "<b>Maltodextrina</b>, dextrose",
+    "<b>Açúcar invertido</b>"
+   ],
+   "say": "Atenção aos disfarces. Xarope de glicose ou de milho. Maltodextrina e dextrose. Açúcar invertido."
+  },
+  {
+   "type": "cta",
+   "title": "Três palavras <em>e você já sabe</em>.",
+   "say": "Três palavras e você já sabe."
+  }
+ ],
+ "captions": {
+  "tt": "O teste do rótulo: leia só os 3 primeiros ingredientes 🔍 Se um deles for açúcar (ou xarope, maltodextrina, dextrose), o produto é basicamente um doce. Comenta qual produto você vai conferir 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "O teste do rótulo: leia só os 3 primeiros ingredientes 🔍 Se um deles for açúcar (ou xarope, maltodextrina, dextrose), o produto é basicamente um doce. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "O teste do rótulo: leia só os 3 primeiros ingredientes 🔍 A lista começa pelo que tem mais. Se um deles for açúcar (ou xarope, maltodextrina, dextrose), o produto é basicamente um doce. Conteúdo educativo.",
+  "yt_title": "O teste do rótulo: só 3 ingredientes #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Rótulo de alimentos: o teste dos 3 primeiros ingredientes",
+  "pin": "A lista de ingredientes começa pelo que tem mais. Leia os 3 primeiros: se um deles for açúcar, xarope, maltodextrina ou dextrose, o produto é basicamente um doce. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O teste <em>do rótulo</em> em 3 palavras",
+  "cta": "Veja o teste e pegue as receitas →",
+  "kicker": "Açúcar escondido",
+  "headline": "Teste do rótulo",
+  "accent": "só 3 palavras?"
+ }
+}
