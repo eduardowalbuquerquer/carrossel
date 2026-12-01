@@ -1,0 +1,67 @@
+{
+ "id": "v3-refrigerante-1440",
+ "formato": "v3",
+ "pilar": "hábito",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-02-mercado-caixa.jpg",
+   "notif": {
+    "app": "Cartão de débito",
+    "title": "Compra aprovada",
+    "msg": "Mercadinho: <b>R$ 10,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 1.440",
+   "value_label": "por ano",
+   "tone": "red",
+   "title": "O gasto <em>que borbulha</em>",
+   "say": "Dez reais de refrigerante, três vezes por semana. No ano, mil quatrocentos e quarenta reais.",
+   "show": "R$ 10 de refrigerante, 3 vezes por semana. No ano, R$ 1.440."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "Refrigerante por mês",
+   "from": "R$ 120",
+   "to": "R$ 40",
+   "value": "R$ 80",
+   "text": "sobram por mês",
+   "after": "Só no fim de semana: R$ 960 a mais no ano.",
+   "say": "Deixe só para o fim de semana. Cai de cento e vinte para quarenta por mês. Sobram novecentos e sessenta no ano.",
+   "show": "Deixe só para o fim de semana. Cai de R$ 120 para R$ 40 por mês. Sobram R$ 960 no ano."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Anote <b>quantas compra</b> na semana",
+    "Deixe <b>só para o domingo</b>",
+    "Guarde a diferença <b>no pote</b>"
+   ],
+   "say": "Faça assim. Anote quantas compra na semana. Deixe só para o domingo. Guarde a diferença no pote.",
+   "show": "Faça assim. Anote quantas compra na semana. Deixe só para o domingo. Guarde a diferença no pote."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Anote <em>o que se repete</em>.",
+   "say": "Anote o que se repete."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 10 de refrigerante, 3 vezes por semana. No ano, R$ 1.440 👇\n\nExemplo: 3 garrafas de 2 litros por semana a R$ 10 = R$ 30 por semana, cerca de R$ 120 por mês. Deixando só para o fim de semana (1 por semana), cai para R$ 40 por mês e sobram R$ 80 por mês, R$ 960 no ano. Valores de exemplo.\n\nFaça assim:\n1. Anote quantas compra na semana\n2. Deixe só para o domingo\n3. Guarde a diferença no pote\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem não larga o refri.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #gastospequenos",
+  "tt": "R$ 10 de refrigerante, 3 vezes por semana, dá R$ 1.440 no ano. Deixando só para o fim de semana, sobram R$ 80 por mês, R$ 960 no ano (valores de exemplo). Comenta quantas garrafas sua casa compra por semana 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #gastospequenos #educacaofinanceira",
+  "yt_title": "Refrigerante de R$ 10 vira R$ 1.440 no ano #shorts",
+  "yt_desc": "3 garrafas de refrigerante de R$ 10 por semana são cerca de R$ 120 por mês, R$ 1.440 no ano. Deixando só para o fim de semana, cai para R$ 40 por mês e sobram R$ 960 no ano (valores de exemplo). Anote o que se repete na semana e guarde a diferença.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economia #gastospequenos",
+  "pin_title": "Como economizar no mercado: o refrigerante que vira R$ 1.440 por ano",
+  "pin": "Três garrafas de refrigerante por semana parecem pouco, mas somam cerca de R$ 1.440 em um ano. Deixando só para o fim de semana, sobram R$ 960 no ano para outra coisa. Descubra no site quais gastos pequenos se repetem no seu mês com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o refri <em>custa no ano?</em>",
+  "value": "R$ 1.440",
+  "label": "por ano",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
