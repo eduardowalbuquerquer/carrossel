@@ -1,0 +1,60 @@
+{
+ "id": "a19-ovos-mexidos-espinafre",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-20-cafe-manha-ovos.jpg",
+   "value": "2 ovos",
+   "value_label": "e o café da manhã está pronto",
+   "tone": "green",
+   "title": "Café da manhã <em>sem açúcar</em>.",
+   "say": "Café da manhã sem açúcar? Você só precisa de dois ovos."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-20-cafe-manha-ovos.jpg",
+   "title": "Prepare",
+   "items": [
+    "<b>2 ovos</b> com sal e pimenta",
+    "<b>1 colher de chá</b> de azeite",
+    "Frigideira em <b>fogo médio</b>"
+   ],
+   "say": "Bata dois ovos com sal e pimenta. Aqueça uma colher de chá de azeite. Use a frigideira em fogo médio.",
+   "show": "Bata 2 ovos com sal e pimenta. Aqueça 1 colher de chá de azeite. Use a frigideira em fogo médio."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "Finalize",
+   "items": [
+    "<b>Espinafre</b> e tomate-cereja",
+    "Refogue <b>1 a 2 minutos</b>",
+    "Junte os ovos e <b>mexa devagar</b>"
+   ],
+   "say": "Coloque espinafre e tomate-cereja. Refogue de um a dois minutos. Junte os ovos e mexa devagar.",
+   "show": "Coloque espinafre e tomate-cereja. Refogue de 1 a 2 minutos. Junte os ovos e mexa devagar."
+  },
+  {
+   "type": "cta",
+   "title": "Comece o dia <em>no salgado</em>.",
+   "say": "Comece o dia no salgado."
+  }
+ ],
+ "captions": {
+  "tt": "Café da manhã sem açúcar: ovos mexidos com espinafre e tomate-cereja 🍳 2 ovos, 1 colher de chá de azeite, fogo médio. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Café da manhã sem açúcar: ovos mexidos com espinafre e tomate-cereja 🍳 2 ovos, 1 colher de chá de azeite, fogo médio. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Café da manhã sem açúcar: ovos mexidos com espinafre e tomate-cereja 🍳 2 ovos, 1 colher de chá de azeite, fogo médio, mexendo devagar. Conteúdo educativo.",
+  "yt_title": "Café da manhã sem açúcar com 2 ovos #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Ovos mexidos com espinafre: café da manhã sem açúcar",
+  "pin": "Ovos mexidos com espinafre e tomate-cereja: 2 ovos com sal e pimenta, 1 colher de chá de azeite em fogo médio, refogue os vegetais de 1 a 2 minutos e mexa devagar. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Café da manhã <em>sem açúcar</em> com 2 ovos",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Café da manhã",
+  "headline": "Ovos com espinafre",
+  "accent": "zero açúcar no prato"
+ }
+}
