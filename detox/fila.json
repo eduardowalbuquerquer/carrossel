@@ -273,5 +273,26 @@
    "ig_link": "https://www.instagram.com/reel/DgYlz5eyLCS/"
   },
   "obs": "IG deu ERROR na 1a tentativa; 2a tentativa ok"
+ },
+ {
+  "dia": 19,
+  "data": "2026-12-01",
+  "slot": "manha",
+  "pasta": "posts/a19-ovos-mexidos-espinafre",
+  "publicado_em": "2026-12-01 10:43 (BRT)",
+  "redes": "tt,ig,yt,pin,fb",
+  "links": {
+   "ig_id": "17915085678482434",
+   "ig_link": "https://www.instagram.com/reel/DgaHBctB936/",
+   "yt_id": "lNDzrDsNoSs",
+   "yt_link": "https://youtube.com/shorts/lNDzrDsNoSs",
+   "tt_id": "6b0ece946fc944469770ba83",
+   "tt_status": "BUFFER_SENT",
+   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7714330397252848916",
+   "pin_id": "6b0eceff3d2901e2435dc3ff",
+   "pin_link": "https://www.pinterest.com/pin/279926933086467692",
+   "fb_id": "6b0ecf05d37ee761285f3bf9",
+   "fb_link": "https://facebook.com/953830248020487_2058432635375920"
+  }
  }
 ]
