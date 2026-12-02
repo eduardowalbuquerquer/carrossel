@@ -1342,7 +1342,14 @@
       "formato": "v3",
       "v3": {
         "pasta": "sm03-formiga",
-        "nota": "Série Sabedoria milenar (16/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 02/12. Publicar --so tt,pin."
+        "nota": "Série Sabedoria milenar (16/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 02/12. Publicar --so tt,pin.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-02T16:20-03:00",
+        "links": {
+          "yt_link": "https://youtube.com/shorts/Owj8I30eXko",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7714784937282473222",
+          "pin_link": "https://www.pinterest.com/pin/264727284345102433"
+        }
       },
       "v1": {
         "pasta": "v3-natal-parcelado-10x",
