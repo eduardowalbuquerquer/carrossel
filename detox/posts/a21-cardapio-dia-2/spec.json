@@ -1,0 +1,58 @@
+{
+ "id": "a21-cardapio-dia-2",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-18-marmitas-vidro.jpg",
+   "value": "Dia 2",
+   "value_label": "sem açúcar adicionado",
+   "tone": "warm",
+   "title": "Dia 2 <em>sem açúcar</em>: o cardápio.",
+   "say": "Dia dois sem açúcar adicionado. Veja o que entra no prato.",
+   "show": "Dia 2 sem açúcar adicionado. Veja o que entra no prato."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-20-cafe-manha-ovos.jpg",
+   "title": "Manhã e almoço",
+   "items": [
+    "Café: <b>ovos com espinafre</b>",
+    "Lanche: <b>iogurte natural com chia</b>",
+    "Almoço: <b>frango com brócolis</b>"
+   ],
+   "say": "Café da manhã, ovos mexidos com espinafre. Lanche, iogurte natural com chia. Almoço, frango grelhado com brócolis."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "Tarde e noite",
+   "items": [
+    "Lanche: <b>maçã com pasta de amendoim</b>",
+    "Jantar: <b>salmão com aspargos</b>"
+   ],
+   "say": "Lanche da tarde, maçã com pasta de amendoim. Jantar, salmão assado com aspargos."
+  },
+  {
+   "type": "cta",
+   "title": "Confira o rótulo <em>do iogurte e da pasta</em>.",
+   "say": "Confira o rótulo do iogurte e da pasta."
+  }
+ ],
+ "captions": {
+  "tt": "Dia 2 sem açúcar adicionado: o cardápio inteiro 📋 Dica: confira o rótulo do iogurte e da pasta de amendoim, a lista de ingredientes não pode ter açúcar. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Dia 2 sem açúcar adicionado: o cardápio inteiro 📋 Dica: confira o rótulo do iogurte e da pasta de amendoim, a lista de ingredientes não pode ter açúcar. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Dia 2 sem açúcar adicionado: o cardápio inteiro 📋 Café: ovos mexidos com espinafre. Lanche: iogurte natural com chia. Almoço: frango grelhado com brócolis. Tarde: maçã com pasta de amendoim. Jantar: salmão assado com aspargos. Confira o rótulo do iogurte e da pasta: a lista de ingredientes não pode ter açúcar. Conteúdo educativo.",
+  "yt_title": "Dia 2 sem açúcar: o cardápio completo #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Cardápio sem açúcar: dia 2 completo e simples",
+  "pin": "Ovos com espinafre, iogurte natural com chia, frango com brócolis, maçã com pasta de amendoim e salmão com aspargos. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O que comer <em>no dia 2 sem açúcar?</em>",
+  "cta": "Veja o cardápio e as receitas →",
+  "kicker": "Cardápio sem açúcar",
+  "headline": "Dia 2 sem açúcar",
+  "accent": "comida de verdade"
+ }
+}
