@@ -2,8 +2,10 @@
   "yt_id": "hZq7NdVEs84",
   "yt_link": "https://youtube.com/shorts/hZq7NdVEs84",
   "tt_id": "v_inbox_file~v2.7714835234830747669",
-  "tt_status": "SEND_TO_USER_INBOX",
+  "tt_status": "BUFFER_SENDING",
   "tt_link": null,
   "pin_id": "6b109a1c9a59a87abb30944f",
-  "pin_link": "https://www.pinterest.com/pin/264727284345106164"
+  "pin_link": "https://www.pinterest.com/pin/264727284345106164",
+  "tt_buffer_id": "6b109a31b5555591eda36b78",
+  "tt_rascunho_duplicado": "v_inbox_file~v2.7714835234830747669"
 }

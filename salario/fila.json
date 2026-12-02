@@ -1364,6 +1364,20 @@
           "pin_link": "https://www.pinterest.com/pin/264727284345097348",
           "fb_link": "https://facebook.com/1446527975200486_122116338231533531"
         }
+      },
+      "v2": {
+        "pasta": "v3-ar-condicionado-90",
+        "tema": "ar-condicionado 1.000 W, 8 h por noite = 240 kWh = R$ 240/mês; timer 5 h = R$ 150, sobram R$ 90/mês, R$ 270 no verão (pauta nova, valores de exemplo)",
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina das 19h de 02/12/2026.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-02T19:25-03:00",
+        "links": {
+          "yt_link": "https://youtube.com/shorts/hZq7NdVEs84",
+          "pin_link": "https://www.pinterest.com/pin/264727284345106164",
+          "tt_link": null
+        },
+        "tt_status": "BUFFER_SENDING",
+        "nota_tt": "Buffer recusou na 1ª tentativa (vídeo ainda não lido do Pages); caiu um rascunho na caixa do TikTok; 2ª tentativa aceita pelo Buffer."
       }
     }
   ]
