@@ -1,0 +1,67 @@
+{
+ "id": "v3-ar-condicionado-90",
+ "formato": "v3",
+ "pilar": "gastos",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-09-mae-conta-luz.jpg",
+   "notif": {
+    "app": "Conta de luz",
+    "title": "Sua fatura chegou",
+    "msg": "Só o ar-condicionado: <b>R$ 240,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 240",
+   "value_label": "por mês",
+   "tone": "red",
+   "title": "O ar que <em>esquenta a conta</em>",
+   "say": "Ar-condicionado ligado a noite toda. Só ele: duzentos e quarenta reais por mês.",
+   "show": "Ar-condicionado ligado a noite toda. Só ele: R$ 240 por mês."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-06-insonia.jpg",
+   "from": "R$ 240",
+   "to": "R$ 150",
+   "text": "sobram por mês",
+   "say": "Com o timer em cinco horas, cai para cento e cinquenta. Sobram noventa reais.",
+   "show": "Com o timer em 5 horas, cai para R$ 150. Sobram R$ 90.",
+   "label": "Ar de 1.000 W: 8 horas → 5 horas por noite",
+   "value": "R$ 90",
+   "after": "No verão todo: R$ 270."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Ligue o <b>timer</b> para a madrugada",
+    "Deixe em <b>24 graus</b>",
+    "Feche <b>portas e janelas</b>"
+   ],
+   "say": "Faça assim. Ligue o timer para a madrugada. Deixe em vinte e quatro graus. Feche portas e janelas.",
+   "show": "Faça assim. Ligue o timer para a madrugada. Deixe em 24 graus. Feche portas e janelas."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Anote <em>as contas fixas</em>.",
+   "say": "Anote as contas fixas."
+  }
+ ],
+ "captions": {
+  "ig": "Ar-condicionado ligado a noite toda: só ele pode custar R$ 240 por mês 👇\n\nExemplo: ar de 1.000 W, 8 horas por noite, 30 noites = 240 kWh. A R$ 1 por kWh, são R$ 240. Com o timer em 5 horas, cai para R$ 150: sobram R$ 90 por mês (R$ 270 nos 3 meses de verão). Valores de exemplo: a potência muda conforme o aparelho e a tarifa conforme a cidade; veja o preço do kWh na sua conta.\n\nFaça assim:\n1. Ligue o timer para a madrugada\n2. Deixe em 24 graus\n3. Feche portas e janelas\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem dorme no frio do ar.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #contadeluz",
+  "tt": "Ar-condicionado ligado a noite toda: só ele pode custar R$ 240 por mês. Com o timer em 5 horas, cai para R$ 150 e sobram R$ 90 (ar de 1.000 W, R$ 1 por kWh, valores de exemplo). Comenta quantas horas o ar fica ligado aí 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #contadeluz #verao",
+  "yt_title": "Ar-condicionado: R$ 240 por mês na conta de luz #shorts",
+  "yt_desc": "Ar-condicionado de 1.000 W ligado 8 horas por noite: 240 kWh por mês, uns R$ 240 a R$ 1 por kWh. Com o timer em 5 horas, cai para R$ 150: sobram R$ 90 por mês, R$ 270 no verão (valores de exemplo; confira a potência do seu aparelho e o preço do kWh na sua conta). Ligue o timer para a madrugada, deixe em 24 graus e feche portas e janelas.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #contadeluz #economia",
+  "pin_title": "Como economizar na conta de luz no verão: o ar-condicionado custa R$ 240 por mês",
+  "pin": "Ar-condicionado de 1.000 W ligado 8 horas por noite custa uns R$ 240 por mês de luz num cenário de exemplo. Com o timer em 5 horas, o mesmo mês sai por R$ 150 e sobram R$ 90. Descubra no site quanto das suas contas fixas cabe no salário com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Por que o ar da noite <em>vira R$ 270 no verão?</em>",
+  "value": "R$ 90",
+  "label": "por mês",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
