@@ -1590,5 +1590,25 @@
       "tiktok_privacy": "BUFFER_SENT",
       "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7714457758694739252"
     }
+  },
+  {
+    "data": "2026-12-02",
+    "serie": "mito",
+    "titulo": "Perdoar é esquecer?",
+    "tema": "perdão ≠ esquecer / perdão sem limite / perdão ≠ confiança imediata",
+    "versiculos": [
+      "Lucas 17:3",
+      "Colossenses 3:13",
+      "Mateus 18:22",
+      "Romanos 12:18"
+    ],
+    "foto": "pixabay:2560427",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgcfyzUkRCx/",
+      "instagram_reel": "https://www.instagram.com/reel/Dgcf02OyirX/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122126982489506150",
+      "facebook_reel": "https://www.facebook.com/reel/1453783813624833"
+    }
   }
 ]
