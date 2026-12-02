@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "series": "mito",
+  "series_name": "Mito x Verdade",
+  "title": "Perdoar é esquecer?",
+  "slides": [
+    {
+      "layout": "hero",
+      "theme": "light",
+      "tag": "MITO X VERDADE",
+      "title": "\"Se você <em style=\"color:#C8892C\">perdoou</em>, tem que esquecer.\"",
+      "body": "Muito homem trava no perdão porque acha que precisa apagar a memória. A Bíblia não pede isso.",
+      "hint": "4 mentiras sobre perdão →"
+    },
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 01",
+      "title": "\"Perdoar é dizer que não foi nada.\"",
+      "left": {"label": "MITO", "text": "Quem perdoa finge que o erro nem existiu."},
+      "right": {"label": "VERDADE", "text": "\"Se teu irmão pecar contra ti, repreende-o; se ele se arrepender, perdoa-lhe.\" Lucas 17:3"},
+      "body": "Jesus chama o erro de pecado. Só se perdoa o que é real."
+    },
+    {
+      "layout": "compare",
+      "theme": "light",
+      "tag": "MENTIRA 02",
+      "title": "\"Perdoar é apagar da memória.\"",
+      "left": {"label": "MITO", "text": "Se ainda lembra, é porque não perdoou."},
+      "right": {"label": "VERDADE", "text": "\"…Assim como o Senhor vos perdoou, assim também perdoai vós;\" Colossenses 3:13"},
+      "body": "Perdão é decisão de não cobrar a dívida, mesmo lembrando dela."
+    },
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 03",
+      "title": "\"Perdão tem limite.\"",
+      "left": {"label": "MITO", "text": "Perdoei duas vezes. Na terceira, acabou."},
+      "right": {"label": "VERDADE", "text": "\"…Não te digo que até sete vezes, mas até setenta vezes sete.\" Mateus 18:22"},
+      "body": "Quem foi perdoado de uma dívida impagável não fica contando."
+    },
+    {
+      "layout": "big",
+      "theme": "light",
+      "big": "4",
+      "tag": "A MAIS PERIGOSA",
+      "title": "\"Perdoou? Confia<br>na hora.\"",
+      "quote": {"text": "se possível, quanto depender de vós, tende paz com todos os homens;", "ref": "Romanos 12:18 · ARA"},
+      "body": "Perdão é imediato, como cancelar uma dívida. Confiança é reconstruída, como uma ponte que cai e volta a ser erguida tábua por tábua, com verdade e tempo."
+    },
+    {
+      "layout": "cta",
+      "title": "Homem não nasce pronto.<br>É <em>forjado</em>.",
+      "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.",
+      "button": "Siga @forjadaalma.oficial",
+      "sub": "Qual dessas você já ouviu? Comente o número."
+    }
+  ],
+  "caption": "\"Se perdoou, tem que esquecer.\" Será?\n\n1. \"Perdoar é dizer que não foi nada.\"\n2. \"Perdoar é apagar da memória.\"\n3. \"Perdão tem limite.\"\n4. \"Perdoou? Confia de novo na hora.\"\n\nQual você já ouviu? Comente o número 👇\nSalve e envie para um irmão.\n\n#homemdedeus #masculinidadebiblica #homemcristao #perdao #forjadaalma #biblia #fecrista",
+  "caption_facebook": "Muito homem não consegue perdoar porque acha que perdoar é esquecer, fingir que nada aconteceu ou voltar a confiar no dia seguinte. A Bíblia é mais honesta que isso.\n\nJesus chama o erro pelo nome: \"Se teu irmão pecar contra ti, repreende-o; se ele se arrepender, perdoa-lhe\" (Lucas 17:3). Perdoar não apaga a memória; é decidir não cobrar a dívida, \"assim como o Senhor vos perdoou\" (Colossenses 3:13). E não tem cota: \"até setenta vezes sete\" (Mateus 18:22).\n\nMas perdão não é o mesmo que confiança. O perdão é imediato. A confiança é reconstruída com verdade e tempo, buscando a paz \"quanto depender de vós\" (Romanos 12:18).\n\nQual dessas mentiras você já ouviu? Conta aqui.\n\n#homemcristao #forjadaalma #perdao",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ JÁ OUVIU ISSO", "text": "\"Se perdoou, <em>tem que esquecer</em>.\""},
+      {"kicker": "SERÁ?", "text": "Perdoar não é apagar a memória. É <em>cancelar a dívida</em>."},
+      {"kicker": "4 MENTIRAS SOBRE PERDÃO", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "\"Se perdoou, tem que esquecer.\" Será? As 4 mentiras estão no post do perfil 👆\n\n#homemdedeus #forjadaalma #perdao #homemcristao",
+    "caption_facebook": "\"Se perdoou, tem que esquecer.\" Será? As 4 mentiras estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
