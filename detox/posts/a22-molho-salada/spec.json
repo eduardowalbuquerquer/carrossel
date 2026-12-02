@@ -1,0 +1,58 @@
+{
+ "id": "a22-molho-salada",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "value": "4",
+   "value_label": "ingredientes no molho",
+   "tone": "warm",
+   "title": "Molho de salada <em>sem açúcar</em>.",
+   "say": "Molho de salada pronto costuma ter açúcar. O seu leva quatro coisas.",
+   "show": "Molho de salada pronto costuma ter açúcar. O seu leva 4 coisas."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-18-marmitas-vidro.jpg",
+   "title": "Molho caseiro",
+   "items": [
+    "<b>Azeite</b>",
+    "<b>Suco de limão</b>",
+    "<b>Sal</b> e <b>pimenta</b>"
+   ],
+   "say": "Azeite. Suco de limão. Sal e pimenta."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "title": "Vai comprar pronto?",
+   "items": [
+    "Leia a <b>lista de ingredientes</b>",
+    "Tem <b>açúcar ou xarope</b>? Devolva"
+   ],
+   "say": "Vai comprar pronto? Leia a lista de ingredientes. Tem açúcar ou xarope? Devolva à prateleira."
+  },
+  {
+   "type": "cta",
+   "title": "Molho de casa, <em>sem açúcar escondido</em>.",
+   "say": "Molho de casa, sem açúcar escondido."
+  }
+ ],
+ "captions": {
+  "tt": "Molho de salada pronto costuma ter açúcar 🥗 O caseiro leva só azeite, suco de limão, sal e pimenta. Comprou pronto? Leia a lista de ingredientes: tem açúcar ou xarope, devolva. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Molho de salada pronto costuma ter açúcar 🥗 O caseiro leva só azeite, suco de limão, sal e pimenta. Comprou pronto? Leia a lista de ingredientes: tem açúcar ou xarope, devolva. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Molho de salada pronto costuma ter açúcar 🥗 O caseiro leva só azeite, suco de limão, sal e pimenta. Comprou pronto? Leia a lista de ingredientes: se tiver açúcar ou xarope, devolva à prateleira. Conteúdo educativo.",
+  "yt_title": "Molho de salada sem açúcar com 4 ingredientes #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Molho de salada sem açúcar: só 4 ingredientes",
+  "pin": "Azeite, suco de limão, sal e pimenta. Molho pronto costuma ter açúcar: leia a lista de ingredientes. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Seu molho de salada <em>tem açúcar?</em>",
+  "cta": "Veja o molho caseiro e as receitas →",
+  "kicker": "Molho sem açúcar",
+  "headline": "Molho de salada",
+  "accent": "só 4 ingredientes"
+ }
+}
