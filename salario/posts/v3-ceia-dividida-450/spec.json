@@ -1,0 +1,67 @@
+{
+ "id": "v3-ceia-dividida-450",
+ "formato": "v3",
+ "pilar": "hábito",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-02-mercado-caixa.jpg",
+   "notif": {
+    "app": "Cartão de débito",
+    "title": "Compra aprovada",
+    "msg": "Supermercado: <b>R$ 600,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 600",
+   "value_label": "de ceia de Natal",
+   "tone": "red",
+   "title": "A ceia <em>que um só paga</em>",
+   "say": "Seiscentos reais de ceia de Natal. E uma pessoa só pagou tudo.",
+   "show": "R$ 600 de ceia de Natal. E uma pessoa só pagou tudo."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "label": "Ceia de Natal por família",
+   "from": "R$ 600",
+   "to": "R$ 150",
+   "value": "R$ 450",
+   "text": "ficam no seu bolso",
+   "after": "Dividida entre 4 famílias.",
+   "say": "Dividida entre quatro famílias, cai de seiscentos para cento e cinquenta. Sobram quatrocentos e cinquenta.",
+   "show": "Dividida entre 4 famílias, cai de R$ 600 para R$ 150. Sobram R$ 450."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Monte a <b>lista da ceia</b>",
+    "Cada família leva <b>um prato</b>",
+    "Divida as bebidas <b>no Pix</b>"
+   ],
+   "say": "Faça assim. Monte a lista da ceia. Cada família leva um prato. Divida as bebidas no Pix.",
+   "show": "Faça assim. Monte a lista da ceia. Cada família leva um prato. Divida as bebidas no Pix."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Combine <em>a ceia hoje</em>.",
+   "say": "Combine a ceia hoje."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 600 de ceia de Natal. E uma pessoa só pagou tudo 👇\n\nExemplo: carne, acompanhamentos, sobremesa e bebidas somam R$ 600. Dividida entre 4 famílias, cada uma paga R$ 150 e sobram R$ 450 no bolso de quem bancaria sozinho. Valores de exemplo.\n\nFaça assim:\n1. Monte a lista da ceia\n2. Cada família leva um prato\n3. Divida as bebidas no Pix\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda no grupo da família.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #natal #economia",
+  "tt": "R$ 600 de ceia de Natal no cartão de uma pessoa só. Dividida entre 4 famílias, cada uma paga R$ 150 e sobram R$ 450 (valores de exemplo). Comenta quem paga a ceia na sua família 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #natal #economia #educacaofinanceira",
+  "yt_title": "Ceia de Natal de R$ 600: divida e sobram R$ 450 #shorts",
+  "yt_desc": "Uma ceia de Natal de R$ 600 paga por uma pessoa só pesa no mês. Dividida entre 4 famílias, cada uma paga R$ 150 e sobram R$ 450 (valores de exemplo). Monte a lista da ceia, cada família leva um prato e as bebidas são divididas no Pix.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #natal #economia",
+  "pin_title": "Ceia de Natal barata: como dividir e economizar R$ 450",
+  "pin": "Quando uma pessoa só paga a ceia de Natal, R$ 600 saem de um salário. Dividindo entre 4 famílias, cada uma paga R$ 150 e a festa continua igual. Descubra no site como colocar a ceia e os gastos de dezembro na planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quem paga <em>a ceia na sua família?</em>",
+  "value": "R$ 450",
+  "label": "a menos",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
