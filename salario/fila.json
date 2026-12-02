@@ -1343,6 +1343,20 @@
       "v3": {
         "pasta": "sm03-formiga",
         "nota": "Série Sabedoria milenar (16/16), aprovada pelo Eduardo em 16/11/2026. Data prevista 02/12. Publicar --so tt,pin."
+      },
+      "v1": {
+        "pasta": "v3-natal-parcelado-10x",
+        "tema": "presentes de Natal R$ 1.200 em 10x de R$ 120 = parcelas de janeiro a outubro; somar parcelas, teto, desconto à vista (pauta nova, valores de exemplo)",
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina das 12h de 02/12/2026.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-02T12:14-03:00",
+        "links": {
+          "ig_link": "https://www.instagram.com/reel/Dgc2LbhvR2O/",
+          "yt_link": "https://youtube.com/shorts/YMOaLHCmRgE",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7714724791667854612",
+          "pin_link": "https://www.pinterest.com/pin/264727284345097348",
+          "fb_link": "https://facebook.com/1446527975200486_122116338231533531"
+        }
       }
     }
   ]
