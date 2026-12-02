@@ -1374,9 +1374,9 @@
         "links": {
           "yt_link": "https://youtube.com/shorts/hZq7NdVEs84",
           "pin_link": "https://www.pinterest.com/pin/264727284345106164",
-          "tt_link": null
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7714835724549229844"
         },
-        "tt_status": "BUFFER_SENDING",
+        "tt_status": "BUFFER_SENT",
         "nota_tt": "Buffer recusou na 1ª tentativa (vídeo ainda não lido do Pages); caiu um rascunho na caixa do TikTok; 2ª tentativa aceita pelo Buffer."
       }
     }
