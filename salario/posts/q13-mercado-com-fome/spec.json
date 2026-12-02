@@ -1,0 +1,209 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 1.520</b> de mercado este mês?!"
+    },
+    {
+     "x": 600,
+     "y": 50,
+     "w": 450,
+     "t": 60,
+     "txt": "Mas a gente foi só 4 vezes..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 35,
+     "txt": "Viemos só pelo arroz e feijão..."
+    },
+    {
+     "x": 560,
+     "y": 20,
+     "w": 490,
+     "t": 65,
+     "txt": "Tô morrendo de fome, pega o biscoito!"
+    }
+   ],
+   "cap": "Sábado, antes do almoço..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 40,
+     "w": 440,
+     "t": 35,
+     "txt": "Deu <b>R$ 380</b> nessa ida?!"
+    },
+    {
+     "x": 560,
+     "y": 20,
+     "w": 490,
+     "t": 65,
+     "txt": "Mas só peguei umas coisinhas!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 75</b> por ida em coisa fora da lista."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "Salgadinho, chocolate, refri..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "4 idas x R$ 75 = <b>R$ 300</b> por mês."
+    },
+    {
+     "x": 610,
+     "y": 60,
+     "w": 440,
+     "t": 60,
+     "txt": "Só porque a gente vai com fome!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Lista pronta antes de sair."
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "E eu como antes de ir!"
+    }
+   ],
+   "cap": "O novo combinado..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 35,
+     "txt": "Só o que tá na lista: <i>R$ 305</i>."
+    },
+    {
+     "x": 560,
+     "y": 20,
+     "w": 490,
+     "t": 65,
+     "txt": "<i>R$ 75</i> a menos numa ida só!"
+    }
+   ],
+   "cap": "Na ida seguinte..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "<i>R$ 1.800</i> que não viraram besteira!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "E a gente continua comendo bem!"
+    }
+   ],
+   "cap": "6 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>Ir ao mercado com fome custava <em>R$&nbsp;300</em> por mês.</h1><p>Cada ida da Bia e do Rafa ao mercado:</p><table><tr><th>Jeito de ir</th><th class='n'>Por ida</th><th class='n'>No mês (4 idas)</th></tr><tr><td>Com fome e sem lista</td><td class='n'>R$ 380</td><td class='n'>R$ 1.520</td></tr><tr><td>Com lista e de barriga cheia</td><td class='n'>R$ 305</td><td class='n'>R$ 1.220</td></tr><tr class='tot'><td>Diferença</td><td class='n'>R$ 75</td><td class='n'>R$ 300</td></tr></table><p>Os R$ 75 por ida eram salgadinho, chocolate, biscoito e refrigerante fora da lista. Com lista pronta e comendo antes de sair: R$ 300 a menos por mês, R$ 1.800 em 6 meses.</p>"
+  }
+ ],
+ "cta_titulo": "Quer montar sua lista de mercado?",
+ "captions": {
+  "ig": "Mercado com fome e sem lista: R$ 380 por ida. Com lista e de barriga cheia: R$ 305. 😬\n\nA Bia e o Rafa iam 4 vezes por mês ao mercado, sempre no sábado antes do almoço. Em cada ida, R$ 75 em salgadinho, chocolate, biscoito e refri que não estavam na lista. No mês, R$ 1.520.\n\nA virada: lista pronta antes de sair e comer antes de ir. A mesma compra caiu para R$ 1.220 por mês: R$ 300 a menos, R$ 1.800 em 6 meses, sem deixar de comer bem.\n\nVocê vai ao mercado com lista ou no improviso? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#mercado #listadecompras #organizacaofinanceira #financaspessoais #planilhafinanceira",
+  "tt": "Mercado com fome = R$ 75 a mais por ida 😬 Comenta se você vai com lista ou no improviso.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "Por ida 380 vs 305: 75 a mais. 4 idas: 1.520 vs 1.220 = 300/mês. 300 x 6 = 1.800.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
