@@ -1,0 +1,65 @@
+{
+ "id": "v3-petshop-1440",
+ "formato": "v3",
+ "pilar": "gastos invisíveis",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "Pet shop: <b>R$ 60,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 240",
+   "value_label": "por mês no pet shop",
+   "tone": "red",
+   "title": "O banho que <em>pesa no seu mês</em>",
+   "say": "Quatro banhos de sessenta reais por mês no pet shop. Duzentos e quarenta reais todo mês.",
+   "show": "4 banhos de R$ 60 por mês no pet shop. R$ 240 todo mês."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "label": "A cada 15 dias",
+   "value": "R$ 120",
+   "tone": "green",
+   "text": "por mês = <b>R$ 1.440 a mais por ano</b>. Cenário de exemplo.",
+   "say": "Se o veterinário liberar a cada quinze dias, são cento e vinte. Sobram mil quatrocentos e quarenta reais no ano.",
+   "show": "Se o veterinário liberar a cada 15 dias, são R$ 120. Sobram R$ 1.440 no ano."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça hoje",
+   "items": [
+    "Pergunte ao <b>veterinário</b> a frequência",
+    "Peça <b>preço de pacote</b> mensal",
+    "Anote o <b>gasto do pet</b> na planilha"
+   ],
+   "say": "Faça hoje. Pergunte ao veterinário a frequência. Peça preço de pacote mensal. Anote o gasto do pet na planilha.",
+   "show": "Faça hoje. Pergunte ao veterinário a frequência. Peça preço de pacote mensal. Anote o gasto do pet na planilha."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Cuidar bem do pet também <em>cabe no orçamento</em>.",
+   "say": "Cuidar bem do pet também cabe no orçamento."
+  }
+ ],
+ "captions": {
+  "ig": "4 banhos de R$ 60 por mês no pet shop = R$ 240 todo mês 🐶👇\n\nSe o veterinário liberar a cada 15 dias, são R$ 120 por mês e sobram R$ 1.440 no ano. Valores de exemplo.\n\nFaça hoje:\n1. Pergunte ao veterinário a frequência certa de banho\n2. Peça preço de pacote mensal no pet shop\n3. Anote o gasto do pet na planilha\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem tem pet em casa.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #pet #economia",
+  "tt": "4 banhos de R$ 60 por mês no pet shop = R$ 240 todo mês 🐶 A cada 15 dias (se o veterinário liberar), sobram R$ 1.440 no ano (valores de exemplo). Comenta quanto você gasta por mês com seu pet 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #pet #financaspessoais #organizacaofinanceira #economia #dinheiro",
+  "yt_title": "R$ 240 por mês no pet shop: como sobrar R$ 1.440 #shorts",
+  "yt_desc": "No exemplo, 4 banhos de R$ 60 por mês no pet shop somam R$ 240 por mês. Se o veterinário liberar banho a cada 15 dias, o gasto cai para R$ 120 e sobram R$ 1.440 no ano. Faça hoje: pergunte ao veterinário a frequência, peça preço de pacote mensal e anote o gasto do pet na planilha (valores de exemplo).\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #pet #organizacaofinanceira",
+  "pin_title": "Gastos com pet: como R$ 240 por mês no pet shop viram R$ 1.440 de sobra",
+  "pin": "Banho no pet shop toda semana pesa no orçamento sem você perceber. Num cenário de exemplo, 4 banhos de R$ 60 custam R$ 240 por mês, e a cada 15 dias sobram R$ 1.440 no ano. Descubra no site quanto os gastos do pet pesam no seu mês, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o seu pet <em>custa por ano?</em>",
+  "value": "R$ 1.440",
+  "label": "de sobra no ano, num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
