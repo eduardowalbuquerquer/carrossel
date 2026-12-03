@@ -1,0 +1,210 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 460,
+     "t": 30,
+     "txt": "<b>R$ 640</b> de delivery este mês?!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "Mas foi só no fim de semana..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Tá cansado? Pede um hambúrguer!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "Com a taxa deu <b>R$ 85</b>."
+    }
+   ],
+   "cap": "Sexta à noite..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Domingo não é dia de cozinhar!"
+    },
+    {
+     "x": 600,
+     "y": 20,
+     "w": 450,
+     "t": 60,
+     "txt": "Pizza: <b>R$ 75</b>."
+    }
+   ],
+   "cap": "Domingo..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 160</b> por semana em delivery."
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "Vezes 4 semanas... <b>R$ 640</b>!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "É <b>16%</b> do nosso salário de R$ 4.000!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 440,
+     "t": 60,
+     "txt": "Só em comida pronta!"
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 120,
+     "w": 540,
+     "t": 30,
+     "txt": "Sexta e domingo: noite da comida de casa!"
+    },
+    {
+     "x": 600,
+     "y": 20,
+     "w": 450,
+     "t": 60,
+     "txt": "E a gente cozinha junto!"
+    }
+   ],
+   "cap": "O novo combinado..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Hambúrguer caseiro: <i>R$ 35</i>."
+    },
+    {
+     "x": 600,
+     "y": 20,
+     "w": 450,
+     "t": 60,
+     "txt": "E a pizza de domingo: <i>R$ 25</i>!"
+    }
+   ],
+   "cap": "Na sexta seguinte..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "<i>R$ 2.400</i> que sobraram!"
+    },
+    {
+     "x": 600,
+     "y": 20,
+     "w": 450,
+     "t": 60,
+     "txt": "<i>R$ 400</i> por mês, comendo bem!"
+    }
+   ],
+   "cap": "6 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>Delivery 2 vezes por semana custava <em>R$&nbsp;640</em> por mês.</h1><p>O fim de semana da Bia e do Rafa:</p><table><tr><th>Refeição</th><th class='n'>Delivery</th><th class='n'>Comida de casa</th></tr><tr><td>Hambúrguer (sexta)</td><td class='n'>R$ 85</td><td class='n'>R$ 35</td></tr><tr><td>Pizza (domingo)</td><td class='n'>R$ 75</td><td class='n'>R$ 25</td></tr><tr><td>Por semana</td><td class='n'>R$ 160</td><td class='n'>R$ 60</td></tr><tr class='tot'><td>No mês (4 semanas)</td><td class='n'>R$ 640</td><td class='n'>R$ 240</td></tr></table><p>Sobram R$ 400 por mês, R$ 2.400 em 6 meses. R$ 640 eram 16% do salário de R$ 4.000 do casal.</p>"
+  }
+ ],
+ "cta_titulo": "Quer ver para onde vai o seu salário?",
+ "captions": {
+  "ig": "R$ 640 por mês em delivery, só no fim de semana. 😬\n\nA Bia e o Rafa pediam hambúrguer na sexta (R$ 85 com a taxa) e pizza no domingo (R$ 75). R$ 160 por semana, R$ 640 no mês: 16% do salário de R$ 4.000.\n\nA virada: sexta e domingo viraram a noite da comida de casa. Hambúrguer caseiro por R$ 35 e pizza por R$ 25. R$ 240 no mês, sobram R$ 400. Em 6 meses, R$ 2.400.\n\nQuantas vezes por semana você pede delivery? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#delivery #economizar #organizacaofinanceira #financaspessoais #planilhafinanceira",
+  "tt": "R$ 640 de delivery por mês só no fim de semana 😬 Comenta quantas vezes você pede por semana.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "Delivery: 85+75=160/semana x4 = 640/mês (16% de 4.000). Casa: 35+25=60/semana x4 = 240. Sobra 400/mês; x6 = 2.400.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
