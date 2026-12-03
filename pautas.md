@@ -33,7 +33,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-11-29 · Adriano Propósito · Já confessou e continua se condenando: a culpa depois do perdão de Deus (Rm 8:1; Reels da Noite de noite forte) · https://www.instagram.com/reel/DgLxII4SsSu/ · 2026-11-29 (reels)
 - 2026-11-29 · Dois Dedos de Teologia · Pedir direção a Deus e ignorar o conselho dos sábios que Ele colocou perto (Pv 12:15; Manual "como pedir conselho") · https://www.instagram.com/p/DgLhYRJDa09/ · 2026-11-30 (reels)
 - 2026-11-29 · Augustus Nicodemus · "Não vim trazer paz, mas espada" (Mt 10:34): seguir Cristo divide até dentro de casa, sem perder o amor (Mito x Verdade "cristão nunca causa conflito") · https://www.instagram.com/reel/DgI4OtBBXU5/ · 
-- 2026-11-29 · Hernandes Dias Lopes · Incredulidade é olhar mais o tamanho do problema do que o tamanho de Deus (Frase de Ferro; evitar Calebe até jan/2027) · https://www.instagram.com/reel/DgQA7CloeBE/ · 
+- 2026-11-29 · Hernandes Dias Lopes · Incredulidade é olhar mais o tamanho do problema do que o tamanho de Deus (Frase de Ferro; evitar Calebe até jan/2027) · https://www.instagram.com/reel/DgQA7CloeBE/ ·  usada 2026-12-03 (frase)
 
 ## Aprendizados da semana (2026-10-18)
 1. Alcance ainda muito baixo (0 a 12 views por peça). Reels rendem 3 a 5x o feed; o Reels da Noite de 17/10 (trabalho) teve 8 views e o primeiro envio. Manter 2 Reels/dia e priorizar temas práticos do dia a dia do homem (trabalho, decisões).
