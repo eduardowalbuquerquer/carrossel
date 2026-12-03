@@ -1,0 +1,65 @@
+{
+ "id": "v3-seguro-fatura-239",
+ "formato": "v3",
+ "pilar": "gastos",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Fatura fechada",
+    "msg": "Seguro do cartão: <b>R$ 19,90</b>",
+    "when": "agora"
+   },
+   "value": "R$ 19,90",
+   "value_label": "todo mês na fatura",
+   "tone": "red",
+   "title": "O seguro <em>que você esqueceu</em>",
+   "say": "Dezenove e noventa todo mês na fatura. Um seguro que você nem lembra que contratou.",
+   "show": "R$ 19,90 todo mês na fatura. Um seguro que você nem lembra que contratou."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "label": "Seguro do cartão em 12 meses",
+   "value": "R$ 238,80",
+   "tone": "red",
+   "text": "<b>R$ 19,90</b> x 12 meses = R$ 238,80 por ano. Valor de exemplo.",
+   "say": "Em doze meses, são duzentos e trinta e oito reais e oitenta.",
+   "show": "Em 12 meses, são R$ 238,80."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Procure <b>seguro</b> na fatura",
+    "Peça o <b>cancelamento</b>",
+    "Anote o <b>protocolo</b>"
+   ],
+   "say": "Faça assim. Procure seguro na fatura. Peça o cancelamento. Anote o protocolo.",
+   "show": "Faça assim. Procure seguro na fatura. Peça o cancelamento. Anote o protocolo."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Leia a fatura <em>linha por linha</em>.",
+   "say": "Leia a fatura linha por linha."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 19,90 todo mês na fatura. Um seguro que você nem lembra que contratou 👇\n\nNo exemplo: R$ 19,90 x 12 meses = R$ 238,80 por ano saindo do seu salário sem você perceber. Valor de exemplo.\n\nFaça assim:\n1. Procure \"seguro\" ou \"serviço\" na fatura\n2. Se não quer, peça o cancelamento\n3. Anote o protocolo\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem paga fatura sem ler.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #cartaodecredito #economia",
+  "tt": "R$ 19,90 por mês de seguro na fatura vira R$ 238,80 no ano (valor de exemplo). Procure seguro na fatura, peça o cancelamento se não quer e anote o protocolo. Comenta se já achou cobrança esquecida na fatura 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #cartaodecredito #economia #educacaofinanceira",
+  "yt_title": "Seguro de R$ 19,90 na fatura: R$ 238,80 por ano #shorts",
+  "yt_desc": "Um seguro de R$ 19,90 por mês na fatura do cartão custa R$ 238,80 em 12 meses (valor de exemplo). Procure seguro ou serviço na fatura, peça o cancelamento se não quer e anote o protocolo.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #cartaodecredito #economia",
+  "pin_title": "Fatura do cartão: a cobrança de R$ 19,90 que vira R$ 238,80 no ano",
+  "pin": "Seguros e serviços na fatura do cartão passam despercebidos todo mês. R$ 19,90 por mês somam R$ 238,80 em um ano. Descubra no site como anotar cada cobrança da fatura na planilha grátis e ver para onde vai o seu salário."
+ },
+ "pin_card": {
+  "title": "Qual cobrança <em>está escondida na sua fatura?</em>",
+  "value": "R$ 238,80",
+  "label": "por ano",
+  "cta": "Descubra qual é a sua →"
+ }
+}
