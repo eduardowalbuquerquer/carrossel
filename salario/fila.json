@@ -1378,6 +1378,18 @@
         },
         "tt_status": "BUFFER_SENT",
         "nota_tt": "Buffer recusou na 1ª tentativa (vídeo ainda não lido do Pages); caiu um rascunho na caixa do TikTok; 2ª tentativa aceita pelo Buffer."
+      },
+      "v4": {
+        "pasta": "v3-seguro-fatura-239",
+        "nota": "Fila sem item: pauta nova (seguro esquecido na fatura, R$ 19,90 x 12 = R$ 238,80, valor de exemplo). Gancho notificação. Publicar --so tt,yt,pin.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-02T21:40-03:00",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7714869324602772742",
+          "yt_link": "https://youtube.com/shorts/-V9FdiaYPC4",
+          "pin_link": "https://www.pinterest.com/pin/264727284345108511"
+        },
+        "tt_status": "BUFFER_SENT"
       }
     }
   ]
