@@ -1391,6 +1391,24 @@
         },
         "tt_status": "BUFFER_SENT"
       }
+    },
+    {
+      "dia": 39,
+      "formato": "v3",
+      "v1": {
+        "pasta": "v3-jogo-filho-960",
+        "tema": "compras no jogo do filho com o cartão salvo: 4 x R$ 20 por mês = R$ 80/mês = R$ 960/ano; tirar cartão salvo, senha em toda compra, valor fixo por mês (pauta nova, valores de exemplo)",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-03T12:24-03:00",
+        "links": {
+          "ig_link": "https://www.instagram.com/reel/DgfcXatscVO/",
+          "yt_link": "https://youtube.com/shorts/tEpJAoqof7A",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7715093358561168648",
+          "pin_link": "https://www.pinterest.com/pin/264727284345122458",
+          "fb_link": "https://facebook.com/1446527975200486_122116670565533531"
+        },
+        "nota": "Instagram deu ERROR na 1ª tentativa; 2ª tentativa levou ~20 min para processar e saiu."
+      }
     }
   ]
 }
