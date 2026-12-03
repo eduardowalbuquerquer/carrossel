@@ -1,5 +1,7 @@
 {
-  "tt_erro": "Buffer recusou o post (InvalidInputError): Invalid post: Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL., Image could not be read from its URL.",
   "ig_id": "18346493362258427",
-  "ig_link": "https://www.instagram.com/p/DggCj0cGhKF/"
+  "ig_link": "https://www.instagram.com/p/DggCj0cGhKF/",
+  "tt_id": "6b11d7bf359f13dc958a4f03",
+  "tt_status": "BUFFER_SENT",
+  "tt_link": "https://tiktok.com/@salrio.organizado/video/7715184798439918855"
 }

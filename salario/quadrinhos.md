@@ -70,7 +70,7 @@ Nunca sexualizar; roupa comum; corpo comum. Outros personagens (vendedor, filho,
 11. Compras por impulso no app de compras (frete grátis, "só hoje") → regra das 48 horas antes de comprar.
 12. Black Friday / promoção que não era promoção → lista do que já ia comprar + preço anotado antes.
 13. Mercado com fome e sem lista vs. com lista (diferente do q06: foco em quanto cada ida custa a mais).
-14. Delivery toda semana → noite da "comida de casa" e quanto sobra no mês.
+14. Delivery toda semana → noite da "comida de casa" e quanto sobra no mês. (feito: q14)
 15. Dinheiro emprestado no nome deles para um amigo → combinar por escrito e o limite que cabe.
 16. Salário que acaba no dia 15 → dividir o salário em 4 semanas (envelopes).
 17. Assinaturas de streaming somadas → rodízio de 1 por mês.
