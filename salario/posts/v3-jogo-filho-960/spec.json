@@ -1,0 +1,65 @@
+{
+ "id": "v3-jogo-filho-960",
+ "formato": "v3",
+ "pilar": "gastos invisíveis",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-14-casal-discussao.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "Loja de jogos: <b>R$ 20,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 960",
+   "value_label": "por ano em jogo",
+   "tone": "red",
+   "title": "O jogo que <em>passa no seu cartão</em>",
+   "say": "Quatro compras de vinte reais por mês, no jogo do seu filho. No ano, novecentos e sessenta reais.",
+   "show": "4 compras de R$ 20 por mês, no jogo do seu filho. No ano, R$ 960."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "label": "Créditos no jogo",
+   "value": "R$ 80",
+   "tone": "red",
+   "text": "por mês = <b>R$ 960 por ano</b>. Cenário de exemplo.",
+   "say": "São oitenta reais por mês. E o cartão fica salvo no celular, sem pedir senha.",
+   "show": "São R$ 80 por mês. E o cartão fica salvo no celular, sem pedir senha."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça hoje",
+   "items": [
+    "Tire o <b>cartão salvo</b> da loja",
+    "Ligue a <b>senha em toda compra</b>",
+    "Combine um <b>valor fixo por mês</b>"
+   ],
+   "say": "Faça hoje. Tire o cartão salvo da loja. Ligue a senha em toda compra. Combine um valor fixo por mês.",
+   "show": "Faça hoje. Tire o cartão salvo da loja. Ligue a senha em toda compra. Combine um valor fixo por mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Diversão que cabe no mês <em>não vira susto na fatura</em>.",
+   "say": "Diversão que cabe no mês não vira susto na fatura."
+  }
+ ],
+ "captions": {
+  "ig": "4 compras de R$ 20 por mês no jogo do seu filho = R$ 960 por ano 🎮👇\n\nSão R$ 80 por mês, e o cartão fica salvo no celular, sem pedir senha. Valores de exemplo.\n\nFaça hoje:\n1. Tire o cartão salvo da loja de aplicativos\n2. Ligue a senha (ou digital) em toda compra\n3. Combine um valor fixo por mês para o jogo\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vive achando compra de jogo na fatura.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #cartaodecredito #filhos",
+  "tt": "4 compras de R$ 20 por mês no jogo do seu filho = R$ 960 por ano 🎮 E o cartão fica salvo no celular, sem senha (valores de exemplo). Comenta quanto já apareceu de jogo na sua fatura 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #cartaodecredito #financaspessoais #organizacaofinanceira #filhos #dinheiro",
+  "yt_title": "R$ 20 no jogo do filho viram R$ 960 por ano #shorts",
+  "yt_desc": "No exemplo, 4 compras de R$ 20 por mês no jogo do filho somam R$ 80 por mês e R$ 960 por ano, quase sempre com o cartão salvo no celular. Faça hoje: tire o cartão salvo da loja, ligue a senha em toda compra e combine um valor fixo por mês (valores de exemplo).\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #cartaodecredito #organizacaofinanceira",
+  "pin_title": "Gastos com jogos no cartão: como R$ 20 viram R$ 960 por ano",
+  "pin": "Compras pequenas em jogos de celular passam no cartão salvo e somem na fatura. Num cenário de exemplo, 4 compras de R$ 20 por mês viram R$ 960 por ano. Descubra no site quanto os gastos pequenos pesam no seu mês, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o jogo do celular <em>já levou da sua fatura?</em>",
+  "value": "R$ 960",
+  "label": "por ano, num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
