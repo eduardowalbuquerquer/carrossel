@@ -1,0 +1,60 @@
+{
+ "id": "a23-lanche-da-tarde",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "value": "3 lanches",
+   "value_label": "sem açúcar e sem fogão",
+   "tone": "green",
+   "title": "Lanche <em>sem doce</em>.",
+   "say": "Três lanches da tarde sem açúcar e sem fogão."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Para a tarde",
+   "items": [
+    "<b>Maçã</b> com pasta de amendoim",
+    "Um <b>punhado</b> de castanhas",
+    "Meio <b>abacate</b> com limão e sal"
+   ],
+   "say": "Maçã em fatias com uma colher de pasta de amendoim. Um punhado de castanhas sem sal. Meio abacate com limão e sal.",
+   "show": "Maçã em fatias com 1 colher de pasta de amendoim. Um punhado de castanhas sem sal. Meio abacate com limão e sal."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "O detalhe que importa",
+   "items": [
+    "Pasta <b>100% amendoim</b>",
+    "Castanha <b>sem cobertura</b>",
+    "Salgado tira do <b>modo doce</b>"
+   ],
+   "say": "A pasta tem que ser cem por cento amendoim. A castanha, sem sal e sem cobertura. E o lanche salgado tira você do modo doce.",
+   "show": "A pasta tem que ser 100% amendoim. A castanha, sem sal e sem cobertura. E o lanche salgado tira você do modo doce."
+  },
+  {
+   "type": "cta",
+   "title": "Deixe um <em>pronto hoje</em>.",
+   "say": "Deixe um deles pronto hoje."
+  }
+ ],
+ "captions": {
+  "tt": "3 lanches da tarde sem açúcar e sem fogão 🍎 Maçã com pasta de amendoim (100% amendoim), um punhado de castanhas sem sal ou meio abacate com limão e sal. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "3 lanches da tarde sem açúcar e sem fogão 🍎 Maçã com pasta de amendoim (100% amendoim), um punhado de castanhas sem sal ou meio abacate com limão e sal. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "3 lanches da tarde sem açúcar e sem fogão 🍎 Maçã com pasta de amendoim (100% amendoim), um punhado de castanhas sem sal e sem cobertura, ou meio abacate com limão e sal. O salgado tira você do modo doce. Conteúdo educativo.",
+  "yt_title": "3 lanches da tarde sem açúcar e sem fogão #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Lanche da tarde sem açúcar: 3 ideias sem fogão",
+  "pin": "Maçã com pasta de amendoim 100% amendoim, um punhado de castanhas sem sal ou meio abacate com limão e sal. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Qual é o seu <em>lanche da tarde?</em>",
+  "cta": "Veja os 3 lanches e as receitas →",
+  "kicker": "Lanche sem açúcar",
+  "headline": "Lanche da tarde",
+  "accent": "3 ideias sem fogão"
+ }
+}
