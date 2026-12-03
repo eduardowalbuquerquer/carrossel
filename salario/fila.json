@@ -1408,6 +1408,18 @@
           "fb_link": "https://facebook.com/1446527975200486_122116670565533531"
         },
         "nota": "Instagram deu ERROR na 1ª tentativa; 2ª tentativa levou ~20 min para processar e saiu."
+      },
+      "v3": {
+        "pasta": "v3-petshop-1440",
+        "tema": "banho no pet shop: 4 x R$ 60 = R$ 240/mês; a cada 15 dias (se o veterinário liberar) = R$ 120, sobram R$ 1.440/ano (pauta nova, valores de exemplo)",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-03T16:20-03:00",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7715158175141350676",
+          "yt_link": "https://youtube.com/shorts/nr9BeR69NoA",
+          "pin_link": "https://www.pinterest.com/pin/264727284345128585"
+        },
+        "nota": "Buffer recusou na 1ª tentativa (Pages ainda publicando); foi como rascunho para o TikTok. Repetido após o Pages: saiu público. Rascunho duplicado na caixa do TikTok: ignorar/apagar."
       }
     }
   ]
