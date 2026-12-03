@@ -1,0 +1,57 @@
+{
+ "id": "a24-doce-depois-do-jantar",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "value": "4 passos",
+   "value_label": "antes de abrir o doce",
+   "tone": "warm",
+   "title": "Doce <em>depois do jantar</em>?",
+   "say": "Bateu vontade de doce depois do jantar? Faça isso primeiro."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-13-agua-limao-hortela.jpg",
+   "title": "Primeiro",
+   "items": [
+    "<b>Diga</b>: é vontade de doce",
+    "Um copo de <b>água</b> ou um <b>chá</b>"
+   ],
+   "say": "Diga em voz alta: é vontade de doce. Tome um copo de água ou um chá sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "Depois",
+   "items": [
+    "Se for fome, <b>uma fruta</b>",
+    "<b>Escove os dentes</b>",
+    "<b>Mude</b> de cômodo"
+   ],
+   "say": "Se for fome, coma uma fruta. Escove os dentes. Mude de cômodo."
+  },
+  {
+   "type": "cta",
+   "title": "Salve para <em>a próxima noite</em>.",
+   "say": "Salve para a próxima noite."
+  }
+ ],
+ "captions": {
+  "tt": "Vontade de doce depois do jantar? 4 passos antes de abrir o doce 🌙 Diga em voz alta que é vontade de doce, tome água ou um chá sem açúcar, se for fome coma uma fruta, escove os dentes e mude de cômodo. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Vontade de doce depois do jantar? 4 passos antes de abrir o doce 🌙 Diga em voz alta que é vontade de doce, tome água ou um chá sem açúcar, se for fome coma uma fruta, escove os dentes e mude de cômodo. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Vontade de doce depois do jantar? 4 passos antes de abrir o doce 🌙 Diga em voz alta que é vontade de doce, tome água ou um chá sem açúcar, se for fome coma uma fruta, escove os dentes e mude de cômodo. Conteúdo educativo.",
+  "yt_title": "Vontade de doce depois do jantar? 4 passos #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Vontade de doce à noite: 4 passos antes de abrir o doce",
+  "pin": "Diga que é vontade de doce, tome água ou chá sem açúcar, se for fome coma uma fruta, escove os dentes e mude de cômodo. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Vontade de doce <em>à noite?</em>",
+  "cta": "Veja os passos e pegue as receitas →",
+  "kicker": "Vontade de doce",
+  "headline": "Doce após o jantar",
+  "accent": "4 passos simples"
+ }
+}
