@@ -1,0 +1,65 @@
+{
+ "id": "v3-troco-720",
+ "formato": "v3",
+ "pilar": "guardar dinheiro",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "notif": {
+    "app": "Pix",
+    "title": "Pagamento enviado",
+    "msg": "Padaria: <b>R$ 18,50</b>",
+    "when": "agora"
+   },
+   "value": "R$ 720",
+   "value_label": "por ano só de troco",
+   "tone": "green",
+   "title": "O troco que <em>vira R$&nbsp;720</em>",
+   "say": "Pagou dezoito e cinquenta? Arredonde para vinte e guarde um e cinquenta.",
+   "show": "Pagou R$ 18,50? Arredonde para R$ 20 e guarde R$ 1,50."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "label": "40 compras por mês x R$ 1,50",
+   "value": "R$ 60",
+   "tone": "green",
+   "text": "por mês = <b>R$ 720 no ano</b>. Cenário de exemplo.",
+   "say": "Quarenta compras no mês dão sessenta reais. Setecentos e vinte no ano.",
+   "show": "40 compras no mês dão R$ 60. R$ 720 no ano."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Arredonde <b>toda compra</b>",
+    "Mande a diferença para uma <b>conta separada</b>",
+    "Anote o <b>total</b> no fim do mês"
+   ],
+   "say": "Faça assim. Arredonde toda compra. Mande a diferença para uma conta separada. Anote o total no fim do mês.",
+   "show": "Faça assim. Arredonde toda compra. Mande a diferença para uma conta separada. Anote o total no fim do mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-08-salario-caiu.jpg",
+   "title": "Trocado também <em>vira reserva</em>.",
+   "say": "Trocado também vira reserva."
+  }
+ ],
+ "captions": {
+  "ig": "Pagou R$ 18,50? Arredonde para R$ 20 e guarde R$ 1,50 🪙👇\n\nNum exemplo de 40 compras por mês com R$ 1,50 de diferença em média, são R$ 60 por mês e R$ 720 no ano, sem mexer no orçamento grande. Valores de exemplo.\n\nFaça assim:\n1. Arredonde toda compra para cima\n2. Mande a diferença para uma conta separada\n3. Anote o total no fim do mês\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem diz que não sobra nada.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #reserva #economia",
+  "tt": "Pagou R$ 18,50? Arredonde para R$ 20 e guarde R$ 1,50 🪙 Em 40 compras por mês são R$ 60, ou R$ 720 no ano (valores de exemplo). Comenta quantas compras pequenas você faz por semana 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #reserva #economia #dinheiro",
+  "yt_title": "O troco que vira R$ 720 por ano #shorts",
+  "yt_desc": "Arredonde cada compra para cima e guarde a diferença: R$ 18,50 vira R$ 20 e R$ 1,50 vai para uma conta separada. Num exemplo de 40 compras por mês com R$ 1,50 de diferença média, são R$ 60 por mês e R$ 720 no ano (valores de exemplo). Arredonde toda compra, mande a diferença para uma conta separada e anote o total no fim do mês.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #reserva #economia",
+  "pin_title": "Como guardar dinheiro ganhando pouco: o troco que vira R$ 720 por ano",
+  "pin": "Arredondar cada compra para cima e guardar a diferença é um jeito simples de começar uma reserva ganhando pouco. Num cenário de exemplo, 40 compras por mês com R$ 1,50 de troco somam R$ 720 no ano. Descubra no site quanto o seu troco pode virar, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o seu troco <em>vira em 1 ano?</em>",
+  "value": "R$ 720",
+  "label": "num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
