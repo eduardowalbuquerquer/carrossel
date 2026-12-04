@@ -1,8 +1,10 @@
 {
   "yt_id": "53hkRnt0FI4",
   "yt_link": "https://youtube.com/shorts/53hkRnt0FI4",
-  "tt_erro": "Buffer recusou o post (InvalidInputError): Invalid post: Video could not be read from its URL.",
   "pin_erro": "Buffer recusou o pin (InvalidInputError): Invalid post: Image could not be read from its URL.",
   "ig_id": "18114297977247414",
-  "ig_link": "https://www.instagram.com/reel/Dgi6QnmBuwi/"
+  "ig_link": "https://www.instagram.com/reel/Dgi6QnmBuwi/",
+  "tt_id": "6b13500d791eaf0af232480b",
+  "tt_status": "BUFFER_SENT",
+  "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7715598536217333000"
 }
