@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "series": "manual",
+  "series_name": "Manual do Homem",
+  "title": "O que fazer quando o dinheiro apertou",
+  "slides": [
+    {"layout": "hero", "theme": "light", "tag": "MANUAL DO HOMEM", "title": "O que fazer quando <em style=\"color:#C8892C\">o dinheiro apertou</em>.", "body": "Desemprego, conta atrasada, salário que não fecha. Antes do pânico, 6 passos para atravessar o aperto de pé.", "hint": "Salve para quando precisar →"},
+    {"layout": "text", "theme": "dark", "tag": "A BASE", "title": "Deus não promete conforto. <em style=\"color:#E3B566\">Promete cuidado</em>.",
+      "quote": {"text": "E o meu Deus, segundo a sua riqueza em glória, há de suprir, em Cristo Jesus, cada uma de vossas necessidades.", "ref": "Filipenses 4:19 · ARA"},
+      "body": "Necessidade, não capricho. O aperto não é sinal de que Deus te esqueceu."},
+    {"layout": "list", "theme": "light", "tag": "OS PASSOS · PARTE 1", "title": "Dentro de casa", "items": [
+      {"num": "01", "title": "Conte para a sua esposa", "desc": "Esconder o problema não protege ninguém. Encarem juntos."},
+      {"num": "02", "title": "Ore antes de fazer contas", "desc": "Entregue a ansiedade primeiro. Depois pegue a calculadora."},
+      {"num": "03", "title": "Corte o supérfluo esta semana", "desc": "Liste tudo o que sai. O que não é essencial, pausa."}
+    ]},
+    {"layout": "list", "theme": "dark", "tag": "OS PASSOS · PARTE 2", "title": "Fora de casa", "items": [
+      {"num": "04", "title": "Faça da busca um trabalho", "desc": "Horário fixo, metas por dia, currículo na rua."},
+      {"num": "05", "title": "Peça ajuda sem vergonha", "desc": "Fale com irmãos da igreja. Orgulho não paga conta."},
+      {"num": "06", "title": "Sirva enquanto espera", "desc": "Não se isole. Homem parado afunda mais rápido."}
+    ]},
+    {"layout": "text", "theme": "light", "tag": "LEMBRE", "title": "O aperto passa. <em style=\"color:#C8892C\">O caráter fica</em>.",
+      "quote": {"text": "Fui moço e já, agora, sou velho, porém jamais vi o justo desamparado, nem a sua descendência a mendigar o pão.", "ref": "Salmos 37:25 · ARA"},
+      "body": "Seus filhos vão lembrar menos do que faltou e mais de como o pai enfrentou."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Qual passo é mais difícil para você? Comente o número."}
+  ],
+  "caption": "O dinheiro apertou. E agora?\n\n1. Conte para a sua esposa\n2. Ore antes de fazer contas\n3. Corte o supérfluo esta semana\n4. Faça da busca um trabalho\n5. Peça ajuda sem vergonha\n6. Sirva enquanto espera\n\n\"…jamais vi o justo desamparado…\" (Sl 37:25).\n\nSalve e envie para um irmão que está no aperto.\n\n#homemdedeus #homemcristao #financas #desemprego #forjadaalma #biblia #paidefamilia",
+  "caption_facebook": "Desemprego, conta atrasada, salário que não fecha o mês. Muito homem atravessa isso calado, com vergonha, e acaba afundando sozinho.\n\nAlguns passos para atravessar o aperto de pé: conte para a sua esposa e encarem juntos; ore antes de fazer contas; corte o supérfluo já nesta semana; trate a busca por trabalho como um trabalho, com horário e metas; peça ajuda aos irmãos da igreja sem vergonha; e sirva enquanto espera, sem se isolar.\n\nDeus não promete conforto, promete cuidado: \"E o meu Deus, segundo a sua riqueza em glória, há de suprir, em Cristo Jesus, cada uma de vossas necessidades\" (Filipenses 4:19). E Davi testemunhou: \"Fui moço e já, agora, sou velho, porém jamais vi o justo desamparado, nem a sua descendência a mendigar o pão\" (Salmos 37:25).\n\nQual desses passos é mais difícil para você? Conta aqui, e vamos orar uns pelos outros.\n\n#homemcristao #forjadaalma #financas",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "MANUAL DO HOMEM", "text": "O dinheiro apertou. <em>E agora?</em>"},
+      {"kicker": "6 PASSOS", "text": "Para atravessar o aperto <em>de pé</em>."},
+      {"kicker": "O ROTEIRO COMPLETO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "O dinheiro apertou. E agora? Os 6 passos estão no perfil 👆\n\n#homemdedeus #forjadaalma #financas #homemcristao",
+    "caption_facebook": "O dinheiro apertou. E agora? Os 6 passos estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
