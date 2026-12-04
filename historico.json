@@ -1678,5 +1678,22 @@
       "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127552411506150",
       "facebook_reel": "https://www.facebook.com/reel/2195693824361587"
     }
+  },
+  {
+    "data": "2026-12-04",
+    "serie": "reels",
+    "titulo": "Que conversa você está adiando?",
+    "tema": "omissão / coragem para conversas difíceis em casa",
+    "versiculos": [
+      "Tiago 4:17",
+      "2 Timóteo 1:7"
+    ],
+    "foto": "sem foto (texto)",
+    "formato": "Reels da Noite 7 cenas, só texto, com TESTE",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dgiuh91KPg6/",
+      "facebook_reel": "https://www.facebook.com/reel/4486607184935158",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7715572414540778759"
+    }
   }
 ]
