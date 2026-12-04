@@ -1444,6 +1444,23 @@
         },
         "nota": "Buffer recusou na 1ª tentativa (Pages ainda publicando); foi como rascunho para o TikTok. Repetido após o Pages: saiu público. Rascunho duplicado na caixa do TikTok: ignorar/apagar."
       }
+    },
+    {
+      "dia": 40,
+      "formato": "v3",
+      "v1": {
+        "pasta": "v3-parcela-acabou-3000",
+        "tema": "parcela de R$ 250 acabou: guardar o mesmo valor = R$ 3.000 em 12 meses; Pix no dia do salário, conta separada, compra nova à vista (pauta nova, valores de exemplo)",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-04T12:20-03:00",
+        "links": {
+          "ig_link": "https://www.instagram.com/reel/DgiAbTLhrOW/",
+          "yt_link": "https://youtube.com/shorts/decRrpuKZ2Q",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7715468395193502983",
+          "pin_link": "https://www.pinterest.com/pin/264727284345148585",
+          "fb_link": "https://facebook.com/1446527975200486_122116941495533531"
+        }
+      }
     }
   ]
 }
