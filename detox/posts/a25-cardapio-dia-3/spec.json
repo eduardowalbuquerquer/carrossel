@@ -1,0 +1,58 @@
+{
+ "id": "a25-cardapio-dia-3",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-mingau-aveia.jpg",
+   "value": "Dia 3",
+   "value_label": "sem açúcar adicionado",
+   "tone": "green",
+   "title": "Dia 3 <em>sem açúcar</em>: o cardápio.",
+   "say": "Dia três sem açúcar adicionado. Esse é o cardápio que fecha.",
+   "show": "Dia 3 sem açúcar adicionado. Esse é o cardápio que fecha."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Manhã e almoço",
+   "items": [
+    "Café: <b>mingau de aveia com frutas</b>",
+    "Lanche: <b>mix de castanhas</b>",
+    "Almoço: <b>quinoa com legumes assados</b>"
+   ],
+   "say": "Café da manhã, mingau de aveia com frutas. Lanche, um punhado de castanhas. Almoço, quinoa com legumes assados."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-20-cafe-manha-ovos.jpg",
+   "title": "Tarde e noite",
+   "items": [
+    "Lanche: <b>abacate com limão e sal</b>",
+    "Jantar: <b>omelete de legumes</b>"
+   ],
+   "say": "Lanche da tarde, meio abacate com limão e uma pitada de sal. Jantar, omelete de legumes."
+  },
+  {
+   "type": "cta",
+   "title": "Anote <em>3 trocas</em> que você vai manter.",
+   "say": "No fim do dia, anote três trocas que você vai manter."
+  }
+ ],
+ "captions": {
+  "tt": "Dia 3 sem açúcar adicionado: o cardápio que fecha 📋 No fim do dia, anote 3 trocas que você quer manter na próxima semana. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Dia 3 sem açúcar adicionado: o cardápio que fecha 📋 No fim do dia, anote 3 trocas que você quer manter na próxima semana. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Dia 3 sem açúcar adicionado: o cardápio inteiro 📋 Café: mingau de aveia com frutas. Lanche: mix de castanhas. Almoço: quinoa com legumes assados. Tarde: meio abacate com limão e uma pitada de sal. Jantar: omelete de legumes. No fim do dia, anote 3 trocas que você quer manter na próxima semana. Conteúdo educativo.",
+  "yt_title": "Dia 3 sem açúcar: o cardápio completo #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Cardápio sem açúcar: dia 3 completo e simples",
+  "pin": "Mingau de aveia com frutas, mix de castanhas, quinoa com legumes assados, abacate com limão e omelete de legumes. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O que comer <em>no dia 3 sem açúcar?</em>",
+  "cta": "Veja o cardápio e as receitas →",
+  "kicker": "Cardápio sem açúcar",
+  "headline": "Dia 3 sem açúcar",
+  "accent": "comida de verdade"
+ }
+}
