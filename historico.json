@@ -1660,5 +1660,23 @@
       "facebook_reel": "https://www.facebook.com/reel/1138951025516533",
       "tiktok": "https://tiktok.com/@forjadaalma8/video/7715200498692803841"
     }
+  },
+  {
+    "data": "2026-12-04",
+    "serie": "manual",
+    "titulo": "O que fazer quando o dinheiro apertou",
+    "tema": "desemprego / aperto financeiro / provisão de Deus / pedir ajuda",
+    "versiculos": [
+      "Filipenses 4:19",
+      "Salmos 37:25"
+    ],
+    "foto": "pixabay:2367955",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DghpfTMIAco/",
+      "instagram_reel": "https://www.instagram.com/reel/DghphYJNWlP/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127552411506150",
+      "facebook_reel": "https://www.facebook.com/reel/2195693824361587"
+    }
   }
 ]
