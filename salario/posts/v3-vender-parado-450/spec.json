@@ -1,0 +1,67 @@
+{
+ "id": "v3-vender-parado-450",
+ "formato": "v3",
+ "pilar": "sair do vermelho",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-03-casal-boletos.jpg",
+   "notif": {
+    "app": "Anúncios",
+    "title": "Nova proposta",
+    "msg": "Celular antigo: <b>R$ 250</b>",
+    "when": "agora"
+   },
+   "value": "R$ 450",
+   "value_label": "parados dentro de casa",
+   "tone": "green",
+   "title": "O dinheiro <em>parado no armário</em>",
+   "say": "Tem dinheiro parado na sua casa. E ele perde valor todo mês.",
+   "show": "Tem dinheiro parado na sua casa. E ele perde valor todo mês."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "cap": "Coisas sem uso há 1 ano. Exemplo:",
+   "items": [
+    ["Celular antigo", 250],
+    ["Bicicleta parada", 150],
+    ["Roupas sem uso", 50]
+   ],
+   "say": "Celular antigo, duzentos e cinquenta. Bicicleta parada, cento e cinquenta. Roupas sem uso, cinquenta.",
+   "show": "Celular antigo, R$ 250. Bicicleta parada, R$ 150. Roupas sem uso, R$ 50."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Separe o que <b>não usou em 1 ano</b>",
+    "Foto boa e <b>preço justo</b>",
+    "Dinheiro vai direto para a <b>dívida</b>"
+   ],
+   "say": "Faça assim. Separe o que não usou em um ano. Foto boa e preço justo. O dinheiro vai direto para a dívida.",
+   "show": "Faça assim. Separe o que não usou em 1 ano. Foto boa e preço justo. O dinheiro vai direto para a dívida."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "O que está parado <em>pode te tirar do vermelho</em>.",
+   "say": "O que está parado pode te tirar do vermelho."
+  }
+ ],
+ "captions": {
+  "ig": "Tem dinheiro parado na sua casa 📦👇\n\nNum exemplo: celular antigo R$ 250, bicicleta parada R$ 150 e roupas sem uso R$ 50. São R$ 450 que podem abater uma dívida ou começar a reserva. Valores de exemplo.\n\nFaça assim:\n1. Separe o que você não usou em 1 ano\n2. Foto boa e preço justo\n3. O dinheiro vai direto para a dívida\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem tem um armário cheio.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #dividas #economia",
+  "tt": "Tem dinheiro parado na sua casa 📦 Celular antigo, bicicleta parada e roupas sem uso: R$ 450 num exemplo, direto para a dívida. Comenta o que está parado aí na sua casa 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #dividas #economia #dinheiro",
+  "yt_title": "R$ 450 parados dentro de casa #shorts",
+  "yt_desc": "Coisas que você não usa há um ano viram dinheiro: num exemplo, celular antigo R$ 250, bicicleta parada R$ 150 e roupas sem uso R$ 50 somam R$ 450 (valores de exemplo). Separe o que não usou em 1 ano, anuncie com foto boa e preço justo, e mande o dinheiro direto para a dívida ou para a reserva.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #dividas #economia",
+  "pin_title": "Como sair das dívidas: o dinheiro parado dentro de casa",
+  "pin": "Vender o que você não usa há um ano é um jeito rápido de abater uma dívida sem mexer no salário. Num cenário de exemplo, celular antigo, bicicleta parada e roupas sem uso somam R$ 450. Descubra no site quanto isso abate da sua dívida, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto vale o que está <em>parado na sua casa?</em>",
+  "value": "R$ 450",
+  "label": "num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
