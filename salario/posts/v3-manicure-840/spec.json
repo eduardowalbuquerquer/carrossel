@@ -1,0 +1,68 @@
+{
+ "id": "v3-manicure-840",
+ "formato": "v3",
+ "pilar": "gastos do dia a dia",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "notif": {
+    "app": "Agenda do salão",
+    "title": "Horário confirmado",
+    "msg": "Pé e mão: <b>R$ 40,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 840",
+   "value_label": "por ano",
+   "tone": "red",
+   "title": "A unha que <em>pesa no mês</em>",
+   "say": "Pé e mão toda semana, a quarenta reais, dá cento e sessenta por mês.",
+   "show": "Pé e mão toda semana, a R$ 40, dá R$ 160 por mês."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "Pé e mão por mês",
+   "from": "R$ 160",
+   "to": "R$ 90",
+   "value": "R$ 840",
+   "text": "ficam com você no ano",
+   "after": "Salão em semana sim, em casa na outra. <b>Cenário de exemplo.</b>",
+   "say": "Vá ao salão uma semana sim, outra não, e faça em casa com um esmalte de dez reais. Cai para noventa. São setenta por mês, oitocentos e quarenta no ano.",
+   "show": "Vá ao salão uma semana sim, outra não, e faça em casa com um esmalte de R$ 10. Cai para R$ 90. São R$ 70 por mês, R$ 840 no ano."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Salão <b>a cada 15 dias</b>",
+    "Esmalte <b>em casa</b>",
+    "R$ 70 <b>separados no dia</b>"
+   ],
+   "say": "Faça assim. Marque o salão a cada quinze dias. Faça a outra em casa. Separe os setenta reais no dia do salário.",
+   "show": "Faça assim. Marque o salão a cada 15 dias. Faça a outra em casa. Separe os R$ 70 no dia do salário."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Mão bonita e <em>conta em dia</em>.",
+   "say": "Mão bonita e conta em dia.",
+   "show": "Mão bonita e conta em dia."
+  }
+ ],
+ "captions": {
+  "ig": "Quanto você gasta no salão por mês? 💅👇\n\nNum cenário de exemplo, pé e mão toda semana a R$ 40 dá R$ 160 por mês. Indo ao salão uma semana sim, outra não, e fazendo em casa com um esmalte de R$ 10, cai para R$ 90. São R$ 70 por mês e R$ 840 por ano.\n\nFaça assim:\n1. Salão a cada 15 dias\n2. Na outra semana, em casa\n3. Separe os R$ 70 no dia do salário\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para a amiga que não perde uma semana no salão.\n\n#organizacaofinanceira #financaspessoais #economiadomestica #educacaofinanceira #custodevida",
+  "tt": "A unha que pesa no mês 💅 Pé e mão toda semana a R$ 40 = R$ 160 por mês. Semana sim, semana não em casa = R$ 840 a mais por ano (valores de exemplo). Comenta quanto custa o pé e mão aí na sua cidade 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #custodevida #dinheiro",
+  "yt_title": "Pé e mão toda semana: R$ 840 por ano? #shorts",
+  "yt_desc": "Fazer pé e mão toda semana pesa no orçamento sem você perceber. Num cenário de exemplo, R$ 40 por semana dão R$ 160 por mês. Indo ao salão a cada 15 dias e fazendo em casa na outra semana com um esmalte de R$ 10, o gasto cai para R$ 90: são R$ 70 por mês e R$ 840 por ano. Faça assim: salão a cada 15 dias, a outra em casa, e separe os R$ 70 no dia do salário.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economiadomestica #organizacaofinanceira",
+  "pin_title": "Como economizar no salão: pé e mão que custa R$ 840 por ano",
+  "pin": "Fazer pé e mão toda semana parece pouco, mas soma no mês. Num cenário de exemplo, alternar salão e casa deixa R$ 70 por mês e R$ 840 por ano no seu bolso. Descubra no site onde mais o seu salário escapa, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o seu pé e mão <em>custa por ano?</em>",
+  "value": "R$ 840",
+  "label": "num cenário de exemplo",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
