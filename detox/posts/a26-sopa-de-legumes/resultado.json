@@ -1,7 +1,8 @@
 {
-  "ig_erro": "Instagram não processou o vídeo: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18249693151316154'}",
   "yt_id": "53hkRnt0FI4",
   "yt_link": "https://youtube.com/shorts/53hkRnt0FI4",
   "tt_erro": "Buffer recusou o post (InvalidInputError): Invalid post: Video could not be read from its URL.",
-  "pin_erro": "Buffer recusou o pin (InvalidInputError): Invalid post: Image could not be read from its URL."
+  "pin_erro": "Buffer recusou o pin (InvalidInputError): Invalid post: Image could not be read from its URL.",
+  "ig_id": "18114297977247414",
+  "ig_link": "https://www.instagram.com/reel/Dgi6QnmBuwi/"
 }
