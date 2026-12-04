@@ -1,0 +1,66 @@
+{
+ "id": "v3-gas-240",
+ "formato": "v3",
+ "pilar": "gastos do dia a dia",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-09-mae-conta-luz.jpg",
+   "notif": {
+    "app": "Revenda de gás",
+    "title": "Pedido confirmado",
+    "msg": "Botijão 13 kg: <b>R$ 120,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 240",
+   "value_label": "por ano",
+   "tone": "red",
+   "title": "O gás que <em>custa mais caro</em>",
+   "say": "Você paga cento e vinte no botijão sem perguntar o preço em outro lugar.",
+   "show": "Você paga R$ 120 no botijão sem perguntar o preço em outro lugar."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "Diferença de R$ 20 por botijão",
+   "value": "R$ 240",
+   "tone": "green",
+   "text": "R$ 20 x 12 botijões. <b>Cenário de exemplo.</b>",
+   "say": "Se outra revenda cobra cem, são vinte reais por botijão. Em um ano, duzentos e quarenta.",
+   "show": "Se outra revenda cobra R$ 100, são R$ 20 por botijão. Em 1 ano, R$ 240."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Pergunte o preço em <b>3 revendas</b>",
+    "Anote <b>o mais barato</b>",
+    "Panela <b>com tampa</b>"
+   ],
+   "say": "Faça assim. Pergunte o preço em três revendas. Anote o mais barato. Cozinhe com a panela tampada.",
+   "show": "Faça assim. Pergunte o preço em 3 revendas. Anote o mais barato. Cozinhe com a panela tampada."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Uma ligação <em>vale R$ 20</em>.",
+   "say": "Uma ligação vale vinte reais.",
+   "show": "Uma ligação vale R$ 20."
+  }
+ ],
+ "captions": {
+  "ig": "Você pergunta o preço do gás antes de pedir? 🔥👇\n\nNum cenário de exemplo, o botijão custa R$ 120 numa revenda e R$ 100 em outra. São R$ 20 por botijão e R$ 240 por ano, só por não perguntar.\n\nFaça assim:\n1. Pergunte o preço em 3 revendas\n2. Anote o mais barato\n3. Cozinhe com a panela tampada\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem sempre pede no mesmo lugar.\n\n#organizacaofinanceira #financaspessoais #economiadomestica #educacaofinanceira #custodevida",
+  "tt": "O gás que custa mais caro 🔥 R$ 20 de diferença por botijão viram R$ 240 por ano (valores de exemplo). Comenta quanto você paga no botijão aí na sua cidade 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #custodevida #dinheiro",
+  "yt_title": "Botijão de gás: R$ 240 a mais por ano? #shorts",
+  "yt_desc": "Pedir o botijão sempre na mesma revenda sem perguntar o preço pode sair caro. Num cenário de exemplo, R$ 120 numa revenda e R$ 100 em outra dão R$ 20 por botijão e R$ 240 por ano. Faça assim: pergunte o preço em 3 revendas, anote o mais barato e cozinhe com a panela tampada.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economiadomestica #organizacaofinanceira",
+  "pin_title": "Como economizar em casa: o gás que custa R$ 240 a mais",
+  "pin": "Pedir o botijão sempre no mesmo lugar sem comparar preço pesa no orçamento. Num cenário de exemplo, a diferença de R$ 20 por botijão vira R$ 240 em um ano. Descubra no site onde mais o seu salário escapa, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o seu botijão <em>custa a mais por ano?</em>",
+  "value": "R$ 240",
+  "label": "num cenário de exemplo",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
