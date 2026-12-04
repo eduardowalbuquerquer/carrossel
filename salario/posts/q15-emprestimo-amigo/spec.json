@@ -1,0 +1,210 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 470,
+     "t": 30,
+     "txt": "Mais <b>R$ 120</b> do celular do Léo na fatura?!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "Ele não paga faz 2 meses..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "O Léo quer passar o celular no teu cartão?"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "10x de <b>R$ 120</b>. Ele paga, amor!"
+    }
+   ],
+   "cap": "5 meses antes..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "E aí, ele tá pagando?"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "3 parcelas, tudo em dia!"
+    }
+   ],
+   "cap": "Nos primeiros meses..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Já pagamos 2 parcelas por ele: <b>R$ 240</b>."
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "E ainda faltam 5: <b>R$ 600</b>."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 840</b> no nosso nome, nada escrito!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "É <b>21%</b> do nosso salário..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 460,
+     "t": 30,
+     "txt": "Manda tudo por escrito: valor e data."
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "<i>R$ 120</i> todo dia 10, até quitar."
+    }
+   ],
+   "cap": "O novo combinado..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Caiu o Pix do Léo?"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "Caiu! <i>R$ 120</i>, no dia certinho!"
+    }
+   ],
+   "cap": "No dia 10..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "<i>R$ 840</i> de volta!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "E a amizade continua!"
+    }
+   ],
+   "cap": "7 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>Passar a compra do amigo no cartão deixou <em>R$&nbsp;840</em> no nome deles.</h1><p>O celular do Léo, em 10x de R$ 120 no cartão do Rafa:</p><table><tr><th>Parcelas</th><th class='n'>Quantas</th><th class='n'>Valor</th></tr><tr><td>Total da compra</td><td class='n'>10</td><td class='n'>R$ 1.200</td></tr><tr><td>Léo pagou</td><td class='n'>3</td><td class='n'>R$ 360</td></tr><tr><td>Bia e Rafa já pagaram</td><td class='n'>2</td><td class='n'>R$ 240</td></tr><tr><td>Ainda faltavam</td><td class='n'>5</td><td class='n'>R$ 600</td></tr><tr class='tot'><td>Léo devia ao casal</td><td class='n'>7</td><td class='n'>R$ 840</td></tr></table><p>Combinado por escrito: R$ 120 todo dia 10, por 7 meses. Regra nova: só emprestar o que dá para perder sem apertar. Para eles, até R$ 200 (5% do salário de R$&nbsp;4.000).</p>"
+  }
+ ],
+ "cta_titulo": "Quer ver quanto cabe no seu mês?",
+ "captions": {
+  "ig": "Passaram o celular do amigo no cartão: R$ 840 ficaram no nome deles. 😬\n\nO Léo pediu para comprar um celular em 10x de R$ 120 no cartão do Rafa. Pagou 3 parcelas e parou. A Bia e o Rafa já tinham pago 2 e ainda faltavam 5: R$ 840, 21% do salário de R$ 4.000, sem nada escrito.\n\nA virada: combinado por escrito, com valor e data. R$ 120 todo dia 10, por 7 meses, e o dinheiro voltou inteiro. E a regra nova: só emprestar o que dá para perder sem apertar (para eles, até R$ 200).\n\nVocê já emprestou o cartão ou o nome para alguém? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#emprestimo #cartaodecredito #organizacaofinanceira #financaspessoais #planilhafinanceira",
+  "tt": "Passaram a compra do amigo no cartão e ficaram R$ 840 no nome deles 😬 Comenta se você já emprestou o nome para alguém.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "10x120=1.200. Léo pagou 3 (360); casal pagou 2 (240); faltavam 5 (600). Léo devia 240+600=840 = 7x120. 840/4.000=21%. Limite 200 = 5% de 4.000.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
