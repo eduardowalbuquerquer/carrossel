@@ -359,5 +359,19 @@
    "pin_link": "https://www.pinterest.com/pin/279926933086701461"
   },
   "obs": "IG deu ERROR na 1ª tentativa; --so ig de novo resolveu."
+ },
+ {
+  "dia": 25,
+  "data": "2026-12-04",
+  "slot": "manha",
+  "pasta": "posts/a25-cardapio-dia-3",
+  "obs": "Fila da manha vazia: roteiro criado pela rotina (cardapio dia 3 do ebook). IG: ERROR na 1a tentativa; na 2a a Meta respondeu HTTP 500 mas o Reel foi publicado (conferido na API), sem repetir.",
+  "publicado_em": "2026-12-04 10:54 (BRT)",
+  "redes": "tt,ig,yt,pin,fb",
+  "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7715445171650874676",
+  "ig_link": "https://www.instagram.com/reel/Dgh25joAxGo/",
+  "yt_link": "https://youtube.com/shorts/GmBdDT8JM9o",
+  "pin_link": "https://www.pinterest.com/pin/279926933086755105",
+  "fb_link": "https://facebook.com/953830248020487_2062089281676922"
  }
 ]
