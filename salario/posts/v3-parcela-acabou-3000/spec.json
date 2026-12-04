@@ -1,0 +1,65 @@
+{
+ "id": "v3-parcela-acabou-3000",
+ "formato": "v3",
+ "pilar": "guardar dinheiro",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Última parcela paga",
+    "msg": "Parcela 10 de 10: <b>R$ 250,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 3.000",
+   "value_label": "em 12 meses",
+   "tone": "green",
+   "title": "A parcela acabou. <em>E agora?</em>",
+   "say": "Sua parcela de duzentos e cinquenta reais acabou. Não deixe esse dinheiro sumir.",
+   "show": "Sua parcela de R$ 250 acabou. Não deixe esse dinheiro sumir."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "label": "Guardando a parcela",
+   "value": "R$ 3.000",
+   "tone": "green",
+   "text": "R$ 250 x 12 meses. <b>Cenário de exemplo.</b>",
+   "say": "Guarde os mesmos duzentos e cinquenta todo mês. Em um ano, são três mil reais.",
+   "show": "Guarde os mesmos R$ 250 todo mês. Em 1 ano, são R$ 3.000."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Pix de <b>R$ 250</b> no dia do salário",
+    "Conta separada <b>só para guardar</b>",
+    "Compra nova <b>só à vista</b>"
+   ],
+   "say": "Faça assim. Pix de duzentos e cinquenta no dia do salário. Uma conta separada só para guardar. Compra nova só à vista.",
+   "show": "Faça assim. Pix de R$ 250 no dia do salário. Uma conta separada só para guardar. Compra nova só à vista."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Você já vivia sem esse dinheiro. <em>Agora ele fica com você</em>.",
+   "say": "Você já vivia sem esse dinheiro. Agora ele fica com você."
+  }
+ ],
+ "captions": {
+  "ig": "A parcela de R$ 250 acabou. E agora? 💳👇\n\nSe você guardar os mesmos R$ 250 todo mês, em 1 ano são R$ 3.000. Você já vivia sem esse dinheiro, então ele não faz falta. Valores de exemplo.\n\nFaça assim:\n1. Pix de R$ 250 para a reserva no dia do salário\n2. Uma conta separada só para guardar\n3. Compra nova só à vista\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem está pagando a última parcela.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #reservadeemergencia #cartaodecredito",
+  "tt": "A parcela de R$ 250 acabou. E agora? 💳 Guardando o mesmo valor todo mês, em 1 ano são R$ 3.000 (valores de exemplo). Comenta quando acaba a sua próxima parcela 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #cartaodecredito #reserva #dinheiro",
+  "yt_title": "A parcela de R$ 250 acabou? Vire R$ 3.000 #shorts",
+  "yt_desc": "Quando uma parcela de R$ 250 acaba, o dinheiro costuma sumir em outros gastos. Se você continuar guardando os mesmos R$ 250 todo mês, em 12 meses são R$ 3.000 (valores de exemplo). Faça assim: Pix para a reserva no dia do salário, uma conta separada só para guardar e compra nova só à vista.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #reservadeemergencia #organizacaofinanceira",
+  "pin_title": "Como guardar dinheiro: a parcela que acabou vira R$ 3.000",
+  "pin": "Quando uma parcela acaba, o valor some em outros gastos sem você perceber. Num cenário de exemplo, guardar os mesmos R$ 250 por mês vira R$ 3.000 em um ano. Descubra no site quanto as suas parcelas já levam do salário, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Para onde vai o dinheiro <em>quando a parcela acaba?</em>",
+  "value": "R$ 3.000",
+  "label": "em 1 ano, num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
