@@ -373,5 +373,18 @@
   "yt_link": "https://youtube.com/shorts/GmBdDT8JM9o",
   "pin_link": "https://www.pinterest.com/pin/279926933086755105",
   "fb_link": "https://facebook.com/953830248020487_2062089281676922"
+ },
+ {
+  "dia": 26,
+  "data": "2026-12-04",
+  "slot": "noite",
+  "pasta": "posts/a26-sopa-de-legumes",
+  "obs": "Fila da noite vazia: roteiro criado pela rotina (sopa de legumes do ebook). 1a tentativa: GitHub Pages demorou ~20 min para servir o video (TT 'Video could not be read', IG ERROR); YT saiu. 2a tentativa (--so tt,ig,pin) publicou tudo.",
+  "publicado_em": "2026-12-04 20:43 (BRT)",
+  "redes": "tt,ig,yt,pin",
+  "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7715598536217333000",
+  "ig_link": "https://www.instagram.com/reel/Dgi6QnmBuwi/",
+  "yt_link": "https://youtube.com/shorts/53hkRnt0FI4",
+  "pin_link": "https://www.pinterest.com/pin/279926933086805604"
  }
 ]
