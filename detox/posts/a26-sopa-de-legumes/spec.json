@@ -1,0 +1,58 @@
+{
+ "id": "a26-sopa-de-legumes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-18-marmitas-vidro.jpg",
+   "value": "20 min",
+   "value_label": "de panela",
+   "tone": "warm",
+   "title": "Sopa de legumes <em>sem açúcar</em>.",
+   "say": "Sopa de legumes em vinte minutos, sem caldo em cubo.",
+   "show": "Sopa de legumes em 20 minutos, sem caldo em cubo."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "Na panela",
+   "items": [
+    "<b>Cebola</b> e <b>alho</b> no azeite",
+    "<b>Cenoura</b>, <b>salsão</b>, <b>abobrinha</b> e <b>brócolis</b>",
+    "<b>4 xícaras</b> de caldo caseiro ou água"
+   ],
+   "say": "Refogue cebola e alho no azeite. Junte cenoura, salsão, abobrinha e brócolis. Cubra com quatro xícaras de caldo caseiro ou água."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "title": "O segredo",
+   "items": [
+    "Cozinhe por <b>20 minutos</b>",
+    "<b>Caldo em cubo</b>: muitos têm açúcar"
+   ],
+   "say": "Cozinhe por vinte minutos. Evite caldo em cubo, muitos têm açúcar."
+  },
+  {
+   "type": "cta",
+   "title": "Salve para <em>o jantar de amanhã</em>.",
+   "say": "Salve para o jantar de amanhã."
+  }
+ ],
+ "captions": {
+  "tt": "Sopa de legumes em 20 minutos, sem caldo em cubo 🍲 Refogue cebola e alho no azeite, junte cenoura, salsão, abobrinha e brócolis, cubra com 4 xícaras de caldo caseiro ou água e cozinhe 20 minutos. Caldo em cubo? Muitos têm açúcar. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Sopa de legumes em 20 minutos, sem caldo em cubo 🍲 Refogue cebola e alho no azeite, junte cenoura, salsão, abobrinha e brócolis, cubra com 4 xícaras de caldo caseiro ou água e cozinhe 20 minutos. Caldo em cubo? Muitos têm açúcar. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Sopa de legumes em 20 minutos, sem caldo em cubo 🍲 Refogue cebola e alho no azeite, junte cenoura, salsão, abobrinha e brócolis, cubra com 4 xícaras de caldo caseiro ou água e cozinhe 20 minutos. Caldo em cubo? Muitos têm açúcar: confira a lista de ingredientes. Conteúdo educativo.",
+  "yt_title": "Sopa de legumes em 20 minutos, sem caldo em cubo #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Sopa de legumes: pronta em 20 minutos, sem caldo em cubo",
+  "pin": "Cebola, alho, cenoura, salsão, abobrinha e brócolis com caldo caseiro ou água, 20 minutos de panela. Caldo em cubo costuma ter açúcar. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Seu caldo em cubo <em>tem açúcar?</em>",
+  "cta": "Veja a sopa e pegue as receitas →",
+  "kicker": "Jantar sem açúcar",
+  "headline": "Sopa de legumes",
+  "accent": "pronta em 20 min"
+ }
+}
