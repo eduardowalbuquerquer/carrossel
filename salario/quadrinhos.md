@@ -72,6 +72,6 @@ Nunca sexualizar; roupa comum; corpo comum. Outros personagens (vendedor, filho,
 13. Mercado com fome e sem lista vs. com lista (diferente do q06: foco em quanto cada ida custa a mais).
 14. Delivery toda semana → noite da "comida de casa" e quanto sobra no mês. (feito: q14)
 15. Dinheiro emprestado no nome deles para um amigo → combinar por escrito e o limite que cabe. (feito: q15)
-16. Salário que acaba no dia 15 → dividir o salário em 4 semanas (envelopes).
+16. Salário que acaba no dia 15 → dividir o salário em 4 semanas (envelopes). (feito: q16)
 17. Assinaturas de streaming somadas → rodízio de 1 por mês.
 18. Primeiro mês sem fatura atrasada → como montar o calendário de vencimentos.
