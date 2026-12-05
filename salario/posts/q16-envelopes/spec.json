@@ -1,0 +1,210 @@
+{
+ "tipo": "carrossel",
+ "redes": [
+  "ig",
+  "tt"
+ ],
+ "slides": [
+  {
+   "tipo": "quadro",
+   "img": "img/p1.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 60,
+     "w": 470,
+     "t": 30,
+     "txt": "Dia 15 e a conta já tá <b>zerada</b>?!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "E o mês ainda tem metade..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p2.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Caiu o salário: R$ 4.000!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "Paguei as contas: sobram R$ 1.600!"
+    }
+   ],
+   "cap": "Dia 5..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p3.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Hoje dá pra levar a carne boa!"
+    },
+    {
+     "x": 600,
+     "y": 20,
+     "w": 450,
+     "t": 60,
+     "txt": "E sábado tem churrasco!"
+    }
+   ],
+   "cap": "Primeira semana..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p4.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "Gastamos <b>R$ 1.600</b> em 10 dias."
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "O resto do mês vai no cartão..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p5.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 50,
+     "w": 470,
+     "t": 30,
+     "txt": "<b>R$ 480</b> no cartão até o salário!"
+    },
+    {
+     "x": 600,
+     "y": 40,
+     "w": 450,
+     "t": 60,
+     "txt": "E todo mês a mesma coisa..."
+    }
+   ]
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p6.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 450,
+     "t": 30,
+     "txt": "R$ 1.600 em 4 envelopes: <i>R$ 400</i> por semana."
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "Acabou o envelope, espera a semana!"
+    }
+   ],
+   "cap": "O novo combinado..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p7.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "Último envelope e ainda sobrou!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "<i>R$ 150</i> no fim do mês!"
+    }
+   ],
+   "cap": "No fim do mês..."
+  },
+  {
+   "tipo": "quadro",
+   "img": "img/p8.jpg",
+   "baloes": [
+    {
+     "x": 30,
+     "y": 130,
+     "w": 440,
+     "t": 30,
+     "txt": "<i>R$ 900</i> guardados e zero no cartão!"
+    },
+    {
+     "x": 600,
+     "y": 110,
+     "w": 450,
+     "t": 60,
+     "txt": "O salário vai até o fim!"
+    }
+   ],
+   "cap": "6 meses depois..."
+  },
+  {
+   "tipo": "card",
+   "html": "<h1>O salário acabava no dia&nbsp;15 e o resto ia para o cartão: <em>R$&nbsp;480</em> por mês.</h1><p>O que sobrava para o mês da Bia e do Rafa, depois das contas fixas:</p><table><tr><th>Mês</th><th class='n'>Antes</th><th class='n'>Com envelopes</th></tr><tr><td>Salário menos contas fixas</td><td class='n'>R$ 1.600</td><td class='n'>R$ 1.600</td></tr><tr><td>Gasto do mês</td><td class='n'>R$ 2.080</td><td class='n'>R$ 1.450</td></tr><tr><td>Foi para o cartão</td><td class='n'>R$ 480</td><td class='n'>R$ 0</td></tr><tr class='tot'><td>Sobrou</td><td class='n'>R$ 0</td><td class='n'>R$ 150</td></tr></table><p>4 envelopes de R$ 400, um por semana. Os dias que passam das 4 semanas saem do que sobrou. Em 6 meses: R$ 900 guardados e nada no cartão.</p>"
+  }
+ ],
+ "cta_titulo": "Quer dividir o seu salário em semanas?",
+ "captions": {
+  "ig": "Dia 15 e o salário já tinha acabado. O resto do mês ia no cartão: R$ 480. 😬\n\nA Bia e o Rafa recebiam R$ 4.000 no dia 5. Pagavam as contas fixas e sobravam R$ 1.600 para mercado, transporte e lazer. Em 10 dias, tinha ido tudo.\n\nA virada: 4 envelopes de R$ 400, um por semana. Acabou o envelope, espera a semana seguinte. No fim do mês sobraram R$ 150, e nada foi para o cartão. Em 6 meses, R$ 900 guardados.\n\nAté que dia o seu salário dura? Conta aqui 👇\n💬 Comenta PLANILHA que eu te mando a planilha grátis no direct.\n\n#salario #orcamento #organizacaofinanceira #financaspessoais #planilhafinanceira",
+  "tt": "Salário acabando no dia 15? 4 envelopes resolveram 😮 Comenta até que dia o seu salário dura.\n➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador)"
+ },
+ "conta": "Salário 4.000 - fixas 2.400 = 1.600. Antes: gastou 1.600 em 10 dias + 480 no cartão = 2.080; sobra 0. Depois: 4x400=1.600; gastou 1.450; sobra 150; cartão 0. 150x6=900.",
+ "arquivos": {
+  "ig": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10.jpg"
+  ],
+  "tt": [
+   "c01.jpg",
+   "c02.jpg",
+   "c03.jpg",
+   "c04.jpg",
+   "c05.jpg",
+   "c06.jpg",
+   "c07.jpg",
+   "c08.jpg",
+   "c09.jpg",
+   "c10-tt.jpg"
+  ]
+ }
+}
