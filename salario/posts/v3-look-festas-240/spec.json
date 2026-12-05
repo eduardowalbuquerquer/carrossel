@@ -1,0 +1,66 @@
+{
+ "id": "v3-look-festas-240",
+ "formato": "v3",
+ "pilar": "gastos do dia a dia",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-17-vitrine-tentacao.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "Loja de roupas: <b>R$ 150,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 300",
+   "value_label": "em 2 noites",
+   "tone": "red",
+   "title": "O look das festas <em>pesa no mês</em>",
+   "say": "Roupa nova para o Natal e para o Réveillon custa trezentos reais.",
+   "show": "Roupa nova para o Natal e para o Réveillon custa R$ 300."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "label": "De R$ 300 para R$ 60",
+   "value": "R$ 240",
+   "tone": "green",
+   "text": "R$ 300 - R$ 60. <b>Cenário de exemplo.</b>",
+   "say": "Monte o look com o que você já tem e compre só uma peça de sessenta reais. Sobram duzentos e quarenta.",
+   "show": "Monte o look com o que você já tem e compre só uma peça de R$ 60. Sobram R$ 240."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Abra o <b>guarda-roupa</b> antes da loja",
+    "Compre <b>uma peça só</b>",
+    "Pague <b>à vista</b> e sem parcela em janeiro"
+   ],
+   "say": "Faça assim. Abra o guarda-roupa antes de ir à loja. Compre uma peça só. Pague à vista e não leve parcela para janeiro.",
+   "show": "Faça assim. Abra o guarda-roupa antes de ir à loja. Compre uma peça só. Pague à vista e não leve parcela para janeiro."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Festa linda <em>e R$ 240 no bolso</em>.",
+   "say": "Festa linda e duzentos e quarenta reais no bolso.",
+   "show": "Festa linda e R$ 240 no bolso."
+  }
+ ],
+ "captions": {
+  "ig": "Quanto você vai gastar com roupa para as festas? 👗👔👇\n\nNum cenário de exemplo, uma roupa nova para o Natal e outra para o Réveillon, de R$ 150 cada, dão R$ 300. Montando o look com o que já está no guarda-roupa e comprando só uma peça de R$ 60, sobram R$ 240.\n\nFaça assim:\n1. Abra o guarda-roupa antes da loja\n2. Compre uma peça só\n3. Pague à vista e não leve parcela para janeiro\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem já está escolhendo o look do Réveillon.\n\n#organizacaofinanceira #financaspessoais #economiadomestica #educacaofinanceira #natal",
+  "tt": "O look das festas pesa no mês 👗 R$ 300 em roupa nova viram R$ 60 e sobram R$ 240 (valores de exemplo). Comenta quanto você costuma gastar com roupa no fim de ano 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #natal #reveillon",
+  "yt_title": "Roupa para Natal e Réveillon: R$ 300 em 2 noites? #shorts",
+  "yt_desc": "Roupa nova para o Natal e para o Réveillon pesa no orçamento de dezembro. Num cenário de exemplo, duas peças de R$ 150 dão R$ 300. Montando o look com o que já está no guarda-roupa e comprando só uma peça de R$ 60, sobram R$ 240. E sem parcela chegando em janeiro.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economiadomestica #organizacaofinanceira",
+  "pin_title": "Como economizar nas festas de fim de ano: o look que custa R$ 300",
+  "pin": "Roupa nova para o Natal e para o Réveillon parece pouco, mas pesa em dezembro e ainda vira parcela em janeiro. Num cenário de exemplo, montar o look com o que você já tem libera R$ 240. Descubra no site quanto os seus gastos de fim de ano somam, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o look das festas <em>custa de verdade?</em>",
+  "value": "R$ 240",
+  "label": "a menos, num cenário de exemplo",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
