@@ -1,0 +1,65 @@
+{
+ "id": "v3-ferias-criancas-600",
+ "formato": "v3",
+ "pilar": "gastos do dia a dia",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-02-mercado-caixa.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "Lanchonete: <b>R$ 10,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 600",
+   "value_label": "a mais por mês",
+   "tone": "red",
+   "title": "Férias das crianças: <em>o mês que estoura</em>",
+   "say": "Férias das crianças custam seiscentos reais a mais por mês. E não é a viagem.",
+   "show": "Férias das crianças custam R$ 600 a mais por mês. E não é a viagem."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-17-vitrine-tentacao.jpg",
+   "label": "Lanche + passeio",
+   "value": "R$ 600",
+   "tone": "red",
+   "text": "R$ 10 x 30 dias + R$ 75 x 4 fins de semana. <b>Cenário de exemplo.</b>",
+   "say": "Dez reais de lanche por dia, trezentos no mês. Setenta e cinco de passeio por fim de semana, mais trezentos.",
+   "show": "R$ 10 de lanche por dia, R$ 300 no mês. R$ 75 de passeio por fim de semana, mais R$ 300."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Lanche <b>feito em casa</b>, com lista",
+    "Passeio <b>grátis</b>: praça, parque, biblioteca",
+    "Teto <b>por semana</b>, separado no dia 1"
+   ],
+   "say": "Faça assim. Lanche feito em casa, com lista. Passeio grátis na praça, no parque ou na biblioteca. Um teto por semana, separado no começo do mês.",
+   "show": "Faça assim. Lanche feito em casa, com lista. Passeio grátis na praça, no parque ou na biblioteca. Um teto por semana, separado no começo do mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Férias boas <em>cabem no mês</em>.",
+   "say": "Férias boas cabem no mês."
+  }
+ ],
+ "captions": {
+  "ig": "Férias das crianças: R$ 600 a mais por mês. E não é a viagem 🧒💸👇\n\nR$ 10 de lanche por dia = R$ 300 no mês. R$ 75 de passeio por fim de semana = mais R$ 300. Valores de exemplo, mas a conta assusta.\n\nFaça assim:\n1. Lanche feito em casa, com lista de compras\n2. Passeio grátis: praça, parque, biblioteca\n3. Um teto por semana, separado no começo do mês\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem tem criança de férias em casa.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #feriasescolares #maternidade",
+  "tt": "Férias das crianças: R$ 600 a mais por mês, e não é a viagem 🧒💸 Lanche de R$ 10 por dia + passeio de R$ 75 no fim de semana (valores de exemplo). Comenta quanto as férias custam aí 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #feriasescolares #maedefamilia #dinheiro",
+  "yt_title": "Férias das crianças: R$ 600 a mais por mês #shorts",
+  "yt_desc": "Com as crianças em casa, o gasto sobe sem você perceber: R$ 10 de lanche por dia são R$ 300 no mês, e R$ 75 de passeio por fim de semana são mais R$ 300 (valores de exemplo). Faça assim: lanche feito em casa com lista, passeio grátis (praça, parque, biblioteca) e um teto por semana separado no começo do mês.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #feriasescolares #organizacaofinanceira",
+  "pin_title": "Férias escolares sem estourar o orçamento: R$ 600 a mais por mês",
+  "pin": "Nas férias escolares, lanches e passeios somam sem ninguém anotar. Num cenário de exemplo, são R$ 600 a mais por mês. Descubra no site quanto as férias pesam no seu orçamento, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "O gasto das férias que <em>não é a viagem</em>",
+  "value": "R$ 600",
+  "label": "a mais por mês, num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
