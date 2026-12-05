@@ -1,0 +1,66 @@
+{
+ "id": "v3-lava-jato-1080",
+ "formato": "v3",
+ "pilar": "gastos do dia a dia",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-07-cartao-recusado.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "Lava-jato: <b>R$ 50,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 1.080",
+   "value_label": "por ano",
+   "tone": "red",
+   "title": "A lavagem que <em>pesa no mês</em>",
+   "say": "Lavar o carro toda semana no lava-jato custa duzentos reais por mês.",
+   "show": "Lavar o carro toda semana no lava-jato custa R$ 200 por mês."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "label": "De R$ 200 para R$ 110 por mês",
+   "value": "R$ 1.080",
+   "tone": "green",
+   "text": "R$ 90 x 12 meses. <b>Cenário de exemplo.</b>",
+   "say": "Vá a cada quinze dias e lave em casa na outra semana, com dez reais de produto. Sobram noventa por mês. Mil e oitenta no ano.",
+   "show": "Vá a cada 15 dias e lave em casa na outra semana, com R$ 10 de produto. Sobram R$ 90 por mês. R$ 1.080 no ano."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Lava-jato <b>a cada 15 dias</b>",
+    "Na outra semana, <b>balde em casa</b>",
+    "Guarde <b>os R$ 90</b> no dia do salário"
+   ],
+   "say": "Faça assim. Lava-jato a cada quinze dias. Na outra semana, lave em casa com balde. Guarde os noventa reais no dia do salário.",
+   "show": "Faça assim. Lava-jato a cada 15 dias. Na outra semana, lave em casa com balde. Guarde os R$ 90 no dia do salário."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Carro limpo <em>e R$ 90 no bolso</em>.",
+   "say": "Carro limpo e noventa reais no bolso.",
+   "show": "Carro limpo e R$ 90 no bolso."
+  }
+ ],
+ "captions": {
+  "ig": "Quanto você gasta lavando o carro por mês? 🚗👇\n\nNum cenário de exemplo, lava-jato toda semana a R$ 50 dá R$ 200 por mês. Indo a cada 15 dias e lavando em casa na outra semana (R$ 10 de produto), cai para R$ 110. Sobram R$ 90 por mês e R$ 1.080 no ano.\n\nFaça assim:\n1. Lava-jato a cada 15 dias\n2. Na outra semana, balde em casa\n3. Guarde os R$ 90 no dia do salário\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem não fica sem o lava-jato.\n\n#organizacaofinanceira #financaspessoais #economiadomestica #educacaofinanceira #custodevida",
+  "tt": "A lavagem que pesa no mês 🚗 R$ 200 por mês no lava-jato viram R$ 110 e sobram R$ 1.080 no ano (valores de exemplo). Comenta quanto custa a lavagem aí na sua cidade 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #carro #dinheiro",
+  "yt_title": "Lava-jato toda semana: R$ 1.080 por ano? #shorts",
+  "yt_desc": "Lavar o carro toda semana no lava-jato pesa no orçamento. Num cenário de exemplo, R$ 50 por semana dão R$ 200 por mês. Indo a cada 15 dias e lavando em casa na outra semana, com R$ 10 de produto, o gasto cai para R$ 110 e sobram R$ 90 por mês, R$ 1.080 no ano.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economiadomestica #organizacaofinanceira",
+  "pin_title": "Como economizar com o carro: a lavagem que custa R$ 1.080 por ano",
+  "pin": "Lava-jato toda semana parece pouco, mas soma no fim do ano. Num cenário de exemplo, trocar uma lavagem por semana por uma a cada 15 dias libera R$ 1.080 em 12 meses. Descubra no site quanto os seus gastos pequenos somam, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto a lavagem do carro <em>custa por ano?</em>",
+  "value": "R$ 1.080",
+  "label": "num cenário de exemplo",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
