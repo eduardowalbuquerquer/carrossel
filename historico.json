@@ -1695,5 +1695,24 @@
       "facebook_reel": "https://www.facebook.com/reel/4486607184935158",
       "tiktok": "https://tiktok.com/@forjadaalma8/video/7715572414540778759"
     }
+  },
+  {
+    "data": "2026-12-05",
+    "serie": "cena",
+    "titulo": "José: o carpinteiro que protegeu sem fazer barulho",
+    "tema": "José, marido de Maria, justiça com misericórdia, obediência, proteger a família",
+    "versiculos": [
+      "Mateus 1:19",
+      "Mateus 1:24",
+      "Mateus 2:14"
+    ],
+    "foto": "pixabay:4431808",
+    "formato": "carrossel 5 slides + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgkOOEyFO8-/",
+      "instagram_reel": "https://www.instagram.com/reel/DgkOQDYAt-w/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127821127506150",
+      "facebook_reel": "https://www.facebook.com/reel/1146793864724502"
+    }
   }
 ]
