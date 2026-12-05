@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-05",
+  "series": "cena",
+  "series_name": "Homens da Bíblia em 60s",
+  "title": "José: o carpinteiro que protegeu sem fazer barulho",
+  "slides": [
+    {
+      "layout": "photo",
+      "image": "img/foto.jpg",
+      "focus": "center 50%",
+      "tag": "HOMENS DA BÍBLIA EM 60S",
+      "title": "A Bíblia não registra <em style=\"color:#E3B566\">uma única palavra dele</em>.",
+      "body": "José: o carpinteiro que protegeu sem fazer barulho."
+    },
+    {
+      "layout": "text",
+      "theme": "dark",
+      "tag": "O DILEMA",
+      "title": "Ele tinha o direito de expor. Escolheu proteger.",
+      "quote": {
+        "text": "Mas José, seu esposo, sendo justo e não a querendo infamar, resolveu deixá-la secretamente.",
+        "ref": "Mateus 1:19 · ARA"
+      },
+      "body": "Justiça sem crueldade. Antes de entender tudo, José já tinha decidido não humilhar ninguém."
+    },
+    {
+      "layout": "text",
+      "theme": "light",
+      "tag": "A OBEDIÊNCIA",
+      "title": "Deus falou. Ele acordou e fez.",
+      "quote": {
+        "text": "Despertado José do sono, fez como lhe ordenara o anjo do Senhor e recebeu sua mulher.",
+        "ref": "Mateus 1:24 · ARA"
+      },
+      "body": "Sem discurso, sem negociação. Assumiu a responsabilidade e o falatório que viria junto."
+    },
+    {
+      "layout": "text",
+      "theme": "dark",
+      "tag": "A LIÇÃO PARA HOJE",
+      "title": "Homem de verdade <em style=\"color:#E3B566\">protege antes de falar</em>.",
+      "quote": {
+        "text": "Dispondo-se ele, tomou de noite o menino e sua mãe e partiu para o Egito;",
+        "ref": "Mateus 2:14 · ARA"
+      },
+      "body": "De noite, sem plateia, José levantou e levou a família para longe do perigo. A sua casa precisa mais da sua presença do que das suas palavras."
+    },
+    {
+      "layout": "cta",
+      "title": "Homem não nasce pronto.<br>É <em>forjado</em>.",
+      "body": "Todo sábado: um homem da Bíblia em 60 segundos.",
+      "button": "Siga @forjadaalma.oficial",
+      "sub": "Conhece um pai que protege em silêncio? Envie para ele."
+    }
+  ],
+  "caption": "A Bíblia não registra uma única palavra de José. Mas registra o que ele fez: protegeu, obedeceu e levou a família para longe do perigo (Mt 2:14).\n\nHomem de verdade protege antes de falar.\n\nEnvie para um irmão que é pai de família.\n\nSiga @forjadaalma.oficial\n\n#jose #homensdabiblia #homemdedeus #homemcristao #forjadaalma #biblia #paidefamilia",
+  "caption_facebook": "Neste mês muita gente lembra do nascimento de Jesus. Mas pouca gente presta atenção em José. A Bíblia não registra uma única palavra dele, só o que ele fez.\n\nQuando soube que Maria estava grávida, ele tinha o direito de expô-la. Mas \"José, seu esposo, sendo justo e não a querendo infamar, resolveu deixá-la secretamente\" (Mateus 1:19). Quando Deus falou, ele não discutiu: \"Despertado José do sono, fez como lhe ordenara o anjo do Senhor e recebeu sua mulher\" (Mateus 1:24). E quando o perigo veio, \"tomou de noite o menino e sua mãe e partiu para o Egito\" (Mateus 2:14).\n\nJustiça com misericórdia, obediência rápida, proteção sem plateia. A sua casa precisa mais da sua presença do que das suas palavras.\n\nCompartilhe com um pai de família que protege em silêncio.\n\n#jose #homemcristao #forjadaalma",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "HOMENS DA BÍBLIA EM 60S", "text": "A Bíblia não registra <em>uma palavra dele</em>."},
+      {"kicker": "MAS REGISTRA", "text": "Tudo o que ele <em>fez pela família</em>."},
+      {"kicker": "QUEM ERA ELE?", "text": "A história está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "A Bíblia não registra uma palavra dele, mas registra tudo o que ele fez pela família. Quem era ele? O post completo está no perfil 👆\n\n#homensdabiblia #homemdedeus #forjadaalma #biblia",
+    "caption_facebook": "A Bíblia não registra uma palavra dele, mas registra tudo o que ele fez pela família. Quem era ele? A história está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
