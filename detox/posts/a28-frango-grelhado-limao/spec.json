@@ -1,0 +1,59 @@
+{
+ "id": "a28-frango-grelhado-limao",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-13-agua-limao-hortela.jpg",
+   "value": "1/2 limão",
+   "value_label": "no lugar do molho pronto",
+   "tone": "warm",
+   "title": "Frango grelhado <em>sem açúcar</em>.",
+   "say": "Frango grelhado sem molho pronto: só meio limão e alho.",
+   "show": "Frango grelhado sem molho pronto: só 1/2 limão e alho."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-14-mesa-cafe-maca.jpg",
+   "title": "Tempero",
+   "items": [
+    "<b>150 g</b> de peito de frango",
+    "Suco de <b>1/2 limão</b> e <b>1 dente de alho</b>",
+    "<b>Sal</b>, <b>pimenta</b> e <b>azeite</b>"
+   ],
+   "say": "Cento e cinquenta gramas de peito de frango. Suco de meio limão e um dente de alho. Sal, pimenta e azeite."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-18-marmitas-vidro.jpg",
+   "title": "Na frigideira",
+   "items": [
+    "Tempere <b>15 minutos</b> antes",
+    "Grelhe <b>5 a 7 minutos</b> de cada lado",
+    "Sirva com <b>brócolis no vapor</b>"
+   ],
+   "say": "Tempere quinze minutos antes. Grelhe de cinco a sete minutos de cada lado. Sirva com brócolis no vapor."
+  },
+  {
+   "type": "cta",
+   "title": "Salve para <em>o jantar de amanhã</em>.",
+   "say": "Salve para o jantar de amanhã."
+  }
+ ],
+ "captions": {
+  "tt": "Frango grelhado sem molho pronto 🍋 150 g de peito de frango, suco de 1/2 limão, 1 dente de alho, sal, pimenta e azeite. Tempere 15 minutos antes, grelhe 5 a 7 minutos de cada lado, até não ficar rosado por dentro, e sirva com brócolis no vapor. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Frango grelhado sem molho pronto 🍋 150 g de peito de frango, suco de 1/2 limão, 1 dente de alho, sal, pimenta e azeite. Tempere 15 minutos antes, grelhe 5 a 7 minutos de cada lado, até não ficar rosado por dentro, e sirva com brócolis no vapor. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Frango grelhado sem molho pronto 🍋 150 g de peito de frango, suco de 1/2 limão, 1 dente de alho, sal, pimenta e azeite. Tempere 15 minutos antes, grelhe 5 a 7 minutos de cada lado, até não ficar rosado por dentro, e sirva com brócolis no vapor. Conteúdo educativo.",
+  "yt_title": "Frango grelhado com limão, sem molho pronto #shorts",
+  "yt_desc": "5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Frango grelhado: limão e alho no lugar do molho pronto",
+  "pin": "150 g de peito de frango, suco de 1/2 limão, alho, sal, pimenta e azeite. Tempere 15 minutos antes e grelhe 5 a 7 minutos de cada lado. Com brócolis no vapor. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Precisa de <em>molho pronto?</em>",
+  "cta": "Veja o preparo e pegue as receitas →",
+  "kicker": "Jantar sem açúcar",
+  "headline": "Frango grelhado",
+  "accent": "limão e alho"
+ }
+}
