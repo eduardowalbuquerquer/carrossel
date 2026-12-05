@@ -1,0 +1,67 @@
+{
+ "id": "v3-acai-480",
+ "formato": "v3",
+ "pilar": "gastos invisíveis",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "Açaí: <b>R$ 20,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 240",
+   "value_label": "por mês só de açaí",
+   "tone": "red",
+   "title": "O açaí que <em>pesa na fatura</em>",
+   "say": "Esse açaí de vinte reais vira duzentos e quarenta por mês.",
+   "show": "Esse açaí de R$ 20 vira R$ 240 por mês."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "label": "Açaí no verão, por mês",
+   "from": "R$ 240",
+   "to": "R$ 80",
+   "value": "R$ 160",
+   "text": "sobram por mês",
+   "after": "Em 3 meses de verão, R$ 480. Valores de exemplo.",
+   "say": "Três vezes por semana dá duzentos e quarenta. Só no fim de semana, oitenta. Sobram cento e sessenta por mês.",
+   "show": "3 vezes por semana dá R$ 240. Só no fim de semana, R$ 80. Sobram R$ 160 por mês."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Escolha <b>1 dia</b> da semana",
+    "Pague no <b>Pix</b>, não no cartão",
+    "O resto vai para a <b>reserva</b>"
+   ],
+   "say": "Faça assim. Escolha um dia da semana. Pague no Pix e não no cartão. O resto vai para a reserva.",
+   "show": "Faça assim. Escolha 1 dia da semana. Pague no Pix e não no cartão. O resto vai para a reserva."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Prazer pequeno <em>cabe no mês</em>.",
+   "say": "Prazer pequeno cabe no mês quando tem dia certo."
+  }
+ ],
+ "captions": {
+  "ig": "Esse açaí de R$ 20 vira R$ 240 por mês 🍧👇\n\nNum exemplo: 3 vezes por semana, 4 semanas = R$ 240 no mês. Só no fim de semana = R$ 80. Sobram R$ 160 por mês, R$ 480 em 3 meses de verão. Valores de exemplo.\n\nFaça assim:\n1. Escolha 1 dia da semana\n2. Pague no Pix, não no cartão\n3. O resto vai para a reserva\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem não vive sem um açaí.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #gastos",
+  "tt": "Esse açaí de R$ 20 vira R$ 240 por mês 🍧 Só no fim de semana, sobram R$ 160 por mês (valores de exemplo). Comenta quantas vezes por semana você toma 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #dinheiro #gastos",
+  "yt_title": "O açaí de R$ 20 que vira R$ 240 por mês #shorts",
+  "yt_desc": "Um açaí de R$ 20, 3 vezes por semana, dá R$ 240 por mês. Só no fim de semana, R$ 80: sobram R$ 160 por mês, R$ 480 em 3 meses de verão (valores de exemplo). Escolha 1 dia da semana, pague no Pix e não no cartão, e mande o resto para a reserva.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economia #gastos",
+  "pin_title": "Como economizar dinheiro: o açaí que vira R$ 240 por mês",
+  "pin": "Gastos pequenos repetidos pesam no orçamento: num exemplo, um açaí de R$ 20 três vezes por semana custa R$ 240 por mês. Deixando só para o fim de semana, sobram R$ 160 por mês. Descubra no site quanto os seus gastos pequenos somam, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto o seu açaí <em>custa por mês?</em>",
+  "value": "R$ 240",
+  "label": "num cenário de exemplo",
+  "cta": "Descubra quanto é o seu →"
+ }
+}
