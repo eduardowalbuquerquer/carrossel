@@ -1534,6 +1534,18 @@
           "pin_link": "https://www.pinterest.com/pin/264727284345180624"
         },
         "nota": "Buffer recusou na 1ª tentativa (Pages ainda publicando); foi como rascunho para o TikTok. Repetido após o Pages: saiu público. Rascunho duplicado na caixa do TikTok: ignorar/apagar."
+      },
+      "v4": {
+        "pasta": "v3-passagem-360",
+        "tema": "passagem de ônibus de fim de ano em cima da hora: 3 x R$ 300 = R$ 900; antes, 3 x R$ 180 = R$ 540; R$ 360 de diferença (pauta nova, valores de exemplo)",
+        "nota": "Fila sem item: pauta nova v3 criada pela rotina das 21h30 de 05/12/2026. Buffer recusou na 1ª tentativa (Video could not be read from its URL) e mandou rascunho; 2ª tentativa pelo Buffer saiu. TT 24 s, YT 20,6 s.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-05T21:40-03:00",
+        "links": {
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7715985154325400850",
+          "yt_link": "https://youtube.com/shorts/gYvWOI-ozcE",
+          "pin_link": "https://www.pinterest.com/pin/264727284345182161"
+        }
       }
     }
   ]
