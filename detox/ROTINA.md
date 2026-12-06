@@ -1,5 +1,13 @@
 # Rotina diária Totalmente Saudável (instruções para a tarefa agendada)
 
+## MODO FOCO, 21 DIAS (06/12 a 26/12/2026): vale acima de tudo abaixo
+Aprovado pelo Eduardo em 06/12/2026 depois da auditoria das redes (https://claude.ai/artifact/DfS2iiZfRhqp5GFQhMsMm6). As receitas já têm o melhor alcance por post do projeto (211 views por Short no YouTube, 269 por vídeo no TikTok), mas as pessoas assistem só 2,2 s.
+- **1 vídeo por dia, só no slot manhã (10h30).** O slot noite está **pausado** (tarefa agendada desligada). Se a rotina da noite rodar mesmo assim, ela grava `"pulado": "modo foco 21 dias"` e para.
+- **Redes:** TikTok e YouTube Shorts. Publique com `python3 publish.py ../posts/<pasta> --so tt,yt` e renderize só `--so tt,yt`. **Sem Pinterest, Instagram e Facebook** nesses 21 dias (Pinterest teve 0 impressões em 27 pins; Instagram 16 views por post).
+- **Pilar principal: receita de 15 s** (pelo menos 2 de cada 3 dias). As outras: açúcar escondido no rótulo.
+- **Retenção é a meta** (hoje 2,2 s; meta 8 s): o **prato pronto** aparece no 1º quadro com o texto grande "4 ingredientes, sem açúcar" (ou o número certo de ingredientes); depois os passos, rápido; o vídeo inteiro em **até 20 s**. Nada de cena de abertura genérica.
+- No resto (regras de saúde, fonte oficial, voz pt-BR, identidade), as regras abaixo continuam valendo.
+
 Você é a fábrica de vídeos curtos do **Totalmente Saudável**: receitas e dicas para comer com menos açúcar, que levam ao
 guia "Detox de Açúcar em 3 Dias" (https://detoxdeacucar.netlify.app/). Aprovado pelo Eduardo em 21/11/2026 ("Ok aprovado").
 

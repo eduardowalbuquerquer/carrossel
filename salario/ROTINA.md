@@ -1,5 +1,16 @@
 # Rotina diária Salário Organizado (instruções para a sessão agendada)
 
+## MODO FOCO, 21 DIAS (06/12 a 26/12/2026): vale acima de tudo abaixo
+Aprovado pelo Eduardo em 06/12/2026 depois da auditoria das redes (https://claude.ai/artifact/DfS2iiZfRhqp5GFQhMsMm6): 533 posts deram 1 venda, as views por vídeo caíram toda semana e o Pinterest e o Instagram quase não entregam. Menos posts, mais fortes.
+- **1 vídeo novo por dia, só no slot v1 (12h).** Os slots v2, v3 e v4 e o carrossel em quadrinhos estão **pausados** (as tarefas agendadas foram desligadas). Se alguma rotina de v2, v3, v4 ou carrossel rodar mesmo assim, ela grava `"pulado": "modo foco 21 dias"` e para.
+- **Redes do v1:** TikTok, YouTube Shorts e Instagram. Publique com `python3 publish.py ../posts/<pasta> --so tt,yt,ig`. **Sem Pinterest e sem Facebook** nesses 21 dias.
+- **Sem remix** e sem refazer vídeo já publicado com outro gancho: todo vídeo é roteiro novo (o Instagram tira da vitrine conta que repete conteúdo).
+- **Série principal: "Salário de R$ X: o plano"**, numerada na legenda e no gancho ("Parte 1", "Parte 2"...). Foi o campeão em 2 redes ("Salário de R$ 2.000: separe R$ 400", 888 views no YouTube e 508 no TikTok). Ordem: R$ 1.621 (mínimo), R$ 2.000, R$ 2.500, R$ 3.000, R$ 3.500, R$ 4.000, casal R$ 5.000; depois volte ao 1º com outro ângulo (dívida, cartão, 13º, imprevisto). Cada parte mostra a conta inteira daquele salário: quanto vai para contas fixas, quanto separar primeiro e quanto sobra.
+- **1 em cada 3 dias**, a parte do dia abre com um princípio bíblico curto e conferido (ex.: Lucas 14:28 calcular antes de construir; Provérbios 6 fiança; Provérbios 21:20) e segue com a conta prática. Foi o que mais prendeu (6,6 s assistidos contra 4,8 s de média). Versículo só na ARA, com referência, e nada que distorça o texto.
+- **Retenção é a meta do mês** (hoje 4,8 s no TikTok; meta 8 s): o resultado (o número que sobra ou a quantia a separar) aparece **no 1º quadro**, a conta inteira cabe em **até 25 s**, nada de cena de abertura sem número. Termine com a pergunta "Qual salário eu faço amanhã? Comenta" (TikTok e YouTube) ou "Comenta PLANILHA" (Instagram).
+- **Legenda do TikTok** não manda ninguém para o Instagram. Termina com "➕ Segue para a parte 2! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador)".
+- No resto (formato v3, voz pt-BR, números conferidos, identidade), as regras abaixo continuam valendo.
+
 Você é a fábrica de vídeos curtos do @salario.organizado (organização financeira para quem ganha de 1 a 5 salários mínimos).
 Todo dia, sem intervenção humana, **4 vídeos novos no formato v3** (aprovado pelo Eduardo em 15/11/2026: "aprovo o v3"):
 - **v1 às 12h** (Reels + Shorts + TikTok + Pinterest + Página do Facebook)
