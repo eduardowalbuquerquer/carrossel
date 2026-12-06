@@ -1,0 +1,49 @@
+{
+ "id": "a29-brigadeiro-4-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-07-brigadeiro-tamara.jpg",
+   "value": "4 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Brigadeiro <em>sem leite condensado</em>.",
+   "say": "Brigadeiro com quatro ingredientes, sem açúcar.",
+   "show": "Brigadeiro com 4 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Bata e enrole",
+   "items": [
+    "<b>10 tâmaras</b> hidratadas",
+    "<b>2 colheres</b> de cacau e de castanhas",
+    "Enrole no <b>coco ralado</b>"
+   ],
+   "say": "Bata dez tâmaras hidratadas. Junte duas colheres de cacau e duas de castanhas. Enrole no coco ralado.",
+   "show": "Bata 10 tâmaras hidratadas. Junte 2 colheres de cacau e 2 de castanhas. Enrole no coco ralado."
+  },
+  {
+   "type": "cta",
+   "title": "Geladeira por <em>30 minutos</em>.",
+   "say": "Trinta minutos na geladeira e pronto."
+  }
+ ],
+ "captions": {
+  "tt": "Brigadeiro de tâmara com 4 ingredientes, sem açúcar e sem leite condensado 🍫 10 tâmaras sem caroço hidratadas em água morna por 10 minutos, 2 colheres de sopa de cacau em pó 100%, 2 colheres de sopa de castanhas trituradas e coco ralado sem açúcar para enrolar. Bata, faça bolinhas, passe no coco e leve à geladeira por 30 minutos. Tâmara é bem doce: 1 ou 2 por vez bastam. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Brigadeiro de tâmara com 4 ingredientes, sem açúcar e sem leite condensado 🍫 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Brigadeiro de tâmara com 4 ingredientes, sem açúcar e sem leite condensado 🍫 Conteúdo educativo.",
+  "yt_title": "Brigadeiro de tâmara: 4 ingredientes, sem açúcar #shorts",
+  "yt_desc": "10 tâmaras hidratadas, 2 colheres de sopa de cacau 100%, 2 de castanhas trituradas e coco ralado sem açúcar. Bata, enrole e gele 30 minutos. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Brigadeiro sem açúcar: tâmara, cacau, castanhas e coco",
+  "pin": "Brigadeiro de tâmara com 4 ingredientes, sem açúcar e sem leite condensado. Pegue grátis mais 4 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Brigadeiro <em>sem leite condensado?</em>",
+  "cta": "Pegue a receita e mais 4 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Brigadeiro de Tâmara",
+  "accent": "4 ingredientes"
+ }
+}
