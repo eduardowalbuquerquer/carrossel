@@ -37,7 +37,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 
 - 2026-12-06 · Natanael Knabben · O erro mais perigoso com dinheiro acontece no mês bom: guardar enquanto o maná cai (Pv 6:6-8 já usado; buscar outro texto; continuação natural do Manual de 04/12) · https://www.instagram.com/reel/Dgetc_pCRob/ · 
 - 2026-12-06 · Natanael Knabben · Descansar é confiar em quem me sustenta: o maná dobrado da sexta (Êx 16) · https://www.instagram.com/reel/Dgj2___ETmv/ · 
-- 2026-12-06 · Paulo Borges Jr · Amor a Deus que vira cuidado dos irmãos: Jesus não cobrou de Pedro mais devoção, entregou uma missão (Jo 21:15-17; evitar Pedro como personagem até jan/2027) · https://www.instagram.com/paulo.borges.jr/ · 
+- 2026-12-06 · Paulo Borges Jr · Amor a Deus que vira cuidado dos irmãos: Jesus não cobrou de Pedro mais devoção, entregou uma missão (Jo 21:15-17; evitar Pedro como personagem até jan/2027) · https://www.instagram.com/paulo.borges.jr/ · 2026-12-06 (pergunta)
 - 2026-12-06 · Augustus Nicodemus · O pregador não é a autoridade: quem abre a Bíblia se coloca debaixo dela (bom para o homem que lidera o culto doméstico) · https://www.instagram.com/augustusnicodemus/ · 
 - 2026-12-06 · Hernandes Dias Lopes · Gratidão, a rainha das virtudes: reconhecer a bondade de Deus em todas as circunstâncias (gratidão x reclamação usado em nov; usar com outro ângulo, ex.: gratidão no fim de ano) · https://www.instagram.com/hernandesdiaslopes/ · 
 ## Aprendizados da semana (2026-10-18)
