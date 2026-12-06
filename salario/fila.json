@@ -1547,6 +1547,22 @@
           "pin_link": "https://www.pinterest.com/pin/264727284345182161"
         }
       }
+    },
+    {
+      "dia": 42,
+      "formato": "v3",
+      "v1": {
+        "pasta": "plano-1621-parte1",
+        "tema": "Série 'Salário de R$ X: o plano', Parte 1: salário mínimo R$ 1.621 (líquido R$ 1.499): reserva R$ 75 primeiro, aluguel 600, contas e ônibus 310, mercado 400, sobra 114 (valores de exemplo)",
+        "nota": "Modo foco 21 dias (06/12): 1º vídeo da série, criado pela rotina das 12h de 06/12; publicar --so tt,yt,ig. Instagram deu ERROR na 1ª tentativa; 2ª saiu. Lista: sem vírgula no nome do item (o motor troca vírgula por ponto) e cap curto.",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-06T12:20-03:00",
+        "links": {
+          "ig_link": "https://www.instagram.com/reel/DgnI3k-Baoo/",
+          "yt_link": "https://youtube.com/shorts/iJM9dK-xWTY",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7716207987714575636"
+        }
+      }
     }
   ]
 }
