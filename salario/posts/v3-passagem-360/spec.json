@@ -1,0 +1,67 @@
+{
+ "id": "v3-passagem-360",
+ "formato": "v3",
+ "pilar": "gastos de fim de ano",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-05-onibus-cansada.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Compra aprovada",
+    "msg": "3 passagens de ônibus: <b>R$ 900,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 360",
+   "value_label": "a mais por comprar em cima da hora",
+   "tone": "red",
+   "title": "A viagem que <em>custou mais caro</em>",
+   "say": "Deixou a passagem para a última semana? Pagou trezentos e sessenta a mais.",
+   "show": "Deixou a passagem para a última semana? Pagou R$ 360 a mais."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "label": "3 passagens de ônibus, ida",
+   "from": "R$ 900",
+   "to": "R$ 540",
+   "value": "R$ 360",
+   "text": "de diferença",
+   "after": "Valores de exemplo. Compare antes de comprar.",
+   "say": "Três passagens de trezentos na última semana dão novecentos. Compradas antes, a cento e oitenta, dão quinhentos e quarenta.",
+   "show": "3 passagens de R$ 300 na última semana dão R$ 900. Compradas antes, a R$ 180, dão R$ 540."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "Faça assim",
+   "items": [
+    "Compre <b>com antecedência</b>",
+    "Compare <b>dia e horário</b>",
+    "Separe o valor <b>por mês</b>"
+   ],
+   "say": "Faça assim. Compre com antecedência. Compare o dia e o horário. Separe o valor um pouco por mês.",
+   "show": "Faça assim. Compre com antecedência. Compare o dia e o horário. Separe o valor um pouco por mês."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Viagem boa <em>começa no plano</em>.",
+   "say": "Viagem boa começa no plano."
+  }
+ ],
+ "captions": {
+  "ig": "Deixou a passagem para a última semana? Pagou R$ 360 a mais 🚌👇\n\nNum exemplo: 3 passagens de R$ 300 compradas em cima da hora = R$ 900. Compradas antes, a R$ 180 = R$ 540. Diferença de R$ 360. Valores de exemplo: o preço muda por empresa, trecho e data.\n\nFaça assim:\n1. Compre com antecedência\n2. Compare dia e horário\n3. Separe o valor um pouco por mês\n\nComenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vai viajar no fim de ano.\n\n#organizacaofinanceira #financaspessoais #educacaofinanceira #economia #viagem",
+  "tt": "Deixou a passagem para a última semana? Pagou R$ 360 a mais 🚌 Compradas antes, 3 passagens saem R$ 540 em vez de R$ 900 (valores de exemplo). Comenta para onde você vai no fim de ano 👇 ➕ Segue para o próximo! 📸 Tira print do final: planilha grátis em salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #economia #dinheiro #viagem",
+  "yt_title": "Passagem em cima da hora: R$ 360 a mais #shorts",
+  "yt_desc": "Num exemplo, 3 passagens de ônibus de R$ 300 compradas na última semana dão R$ 900. Compradas antes, a R$ 180, dão R$ 540: R$ 360 de diferença (valores de exemplo; o preço muda por empresa, trecho e data). Compre com antecedência, compare dia e horário e separe o valor um pouco por mês.\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #economia #viagem",
+  "pin_title": "Como economizar na viagem de fim de ano: R$ 360 na passagem",
+  "pin": "Passagem comprada em cima da hora pesa no orçamento: num exemplo, 3 passagens de ônibus saem R$ 900 na última semana e R$ 540 compradas antes. Descubra no site como planejar os gastos de fim de ano com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Por que a mesma viagem <em>custou R$ 360 a mais?</em>",
+  "value": "R$ 360",
+  "label": "num cenário de exemplo",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
