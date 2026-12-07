@@ -1765,5 +1765,25 @@
       "facebook_reel": "https://www.facebook.com/reel/1006899542490906",
       "tiktok": "https://tiktok.com/@forjadaalma8/video/7716312789907754248"
     }
+  },
+  {
+    "data": "2026-12-07",
+    "serie": "arquetipo",
+    "titulo": "Barnabé: o homem que apostava nos outros",
+    "tema": "Barnabé, encorajamento, segunda chance, abrir portas para os mais novos",
+    "versiculos": [
+      "Atos 4:36",
+      "Atos 9:27",
+      "Atos 11:24",
+      "2 Timóteo 4:11"
+    ],
+    "foto": "pixabay:4432346",
+    "formato": "carrossel 7 slides (capa com foto) + teaser com foto, TESTE CTA",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgpX5j7lOgn/",
+      "instagram_reel": "https://www.instagram.com/reel/DgpYCrZtOHT/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122128347267506150",
+      "facebook_reel": "https://www.facebook.com/reel/1196986409666519"
+    }
   }
 ]
