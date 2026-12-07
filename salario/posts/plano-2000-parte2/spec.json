@@ -1,0 +1,43 @@
+{
+ "id": "plano-2000-parte2",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 2)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-05-onibus-cansada.jpg",
+   "notif": {"app": "Conta digital", "title": "Salário depositado", "msg": "Valor: <b>R$ 1.844,31</b>", "when": "agora"},
+   "value": "R$ 184",
+   "value_label": "separe antes de tudo",
+   "tone": "green",
+   "title": "Salário de R$ 2.000: <em>o plano</em>",
+   "say": "Salário de dois mil, parte dois. Separe cento e oitenta e quatro reais antes de tudo.",
+   "show": "Salário de R$ 2.000, parte 2. Separe R$ 184 antes de tudo."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "cap": "Sem INSS: R$ 1.844",
+   "items": [["Reserva no dia 1", 184], ["Aluguel", 700], ["Contas e ônibus", 350], ["Mercado", 450], ["Sobra livre", 160]],
+   "say": "Sem o INSS, ficam mil oitocentos e quarenta e quatro. Cento e oitenta e quatro para a reserva, no dia do pagamento. Aluguel, setecentos. Contas e ônibus, trezentos e cinquenta. Mercado, quatrocentos e cinquenta. Sobram cento e sessenta, livres.",
+   "show": "Sem o INSS, ficam R$ 1.844. R$ 184 para a reserva, no dia do pagamento. Aluguel, R$ 700. Contas e ônibus, R$ 350. Mercado, R$ 450. Sobram R$ 160, livres."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Em 1 ano, a reserva vira <em>R$ 2.208</em>.",
+   "say": "Em um ano, a reserva vira dois mil duzentos e oito. Qual salário eu faço amanhã? Me fala nos comentários.",
+   "show": "Em 1 ano, a reserva vira R$ 2.208. Qual salário eu faço amanhã? Me fala nos comentários."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 2.000: o plano. Parte 2 💚👇\n\nSem o INSS (R$ 155,69), ficam R$ 1.844. O plano do mês:\n• Reserva, no dia do pagamento: R$ 184 (10%)\n• Aluguel: R$ 700\n• Luz, água, gás e ônibus: R$ 350\n• Mercado: R$ 450\n• Sobra livre: R$ 160\n\nOs R$ 184 saem primeiro, antes de qualquer conta. Em 1 ano, são R$ 2.208 de reserva.\n\nQual salário eu faço na Parte 3? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem ganha R$ 2.000.\n\n(Cenário de exemplo. INSS pela tabela de 2026; até R$ 5.000 não há desconto de imposto de renda em 2026.)\n\n#organizacaofinanceira #financaspessoais #salario #dinheiro #educacaofinanceira",
+  "tt": "Salário de R$ 2.000: o plano. Parte 2 💚 Sem o INSS ficam R$ 1.844: R$ 184 de reserva no dia do pagamento, aluguel R$ 700, contas e ônibus R$ 350, mercado R$ 450, sobram R$ 160 (cenário de exemplo; INSS pela tabela de 2026). Em 1 ano, R$ 2.208 de reserva. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 3! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #salario #dinheiro",
+  "yt_title": "Salário de R$ 2.000: o plano (Parte 2) #shorts",
+  "yt_desc": "Parte 2 da série \"Salário de R$ X: o plano\". Salário de R$ 2.000: sem o INSS (R$ 155,69 pela tabela de 2026) ficam R$ 1.844. Reserva de R$ 184 no dia do pagamento, aluguel R$ 700, luz, água, gás e ônibus R$ 350, mercado R$ 450, sobram R$ 160 livres. Em 1 ano, a reserva vira R$ 2.208. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário de R$ 2.000: o plano do mês",
+  "pin": "Plano de um salário de R$ 2.000, num cenário de exemplo: R$ 184 de reserva primeiro, contas, mercado e R$ 160 livres. Descubra no site como montar o plano do seu salário, com a planilha grátis."
+ },
+ "pin_card": {"title": "Salário de R$ 2.000: <em>quanto separar primeiro?</em>", "value": "R$ 184", "label": "num cenário de exemplo", "cta": "Faça o seu plano →"}
+}
