@@ -1570,12 +1570,13 @@
       "v1": {
         "pasta": "plano-2000-parte2",
         "tema": "Série 'Salário de R$ X: o plano', Parte 2: salário R$ 2.000 (INSS 2026 R$ 155,69, líquido R$ 1.844): reserva R$ 184 primeiro, aluguel 700, contas e ônibus 350, mercado 450, sobra 160 (valores de exemplo)",
-        "nota": "Modo foco 21 dias; criado pela rotina das 12h de 07/12; --so tt,yt,ig. Instagram: 3 tentativas, containers ficaram IN_PROGRESS por mais de 15 min (sem link). Próxima parte: R$ 2.500, abrir com princípio bíblico (1 em cada 3 dias).",
+        "nota": "Modo foco 21 dias; criado pela rotina das 12h de 07/12; --so tt,yt,ig. Instagram: container ficou IN_PROGRESS ~1h; publicado às 13h23 com media_publish. Próxima parte: R$ 2.500, abrir com princípio bíblico (1 em cada 3 dias).",
         "renderizado": "v3",
         "publicado_em": "2026-12-07T12:45-03:00",
         "links": {
           "yt_link": "https://youtube.com/shorts/3fK9nefO1UM",
-          "tt_link": "https://tiktok.com/@salrio.organizado/video/7716582816674336020"
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7716582816674336020",
+          "ig_link": "https://www.instagram.com/reel/DgpyO67BSXX/"
         }
       }
     }
