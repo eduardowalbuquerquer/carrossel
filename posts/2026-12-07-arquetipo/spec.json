@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "series": "arquetipo",
+  "series_name": "Arquétipos Bíblicos",
+  "title": "Barnabé: o homem que apostava nos outros",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 40%", "tag": "ARQUÉTIPOS BÍBLICOS", "big": true, "title": "Todos tinham medo dele. <em style=\"color:#E3B566\">Um homem apostou nele</em>.", "body": "Barnabé: o homem que acreditava nos outros."},
+    {"layout": "text", "theme": "dark", "tag": "QUEM ERA ELE", "title": "Até o apelido dele era encorajar.", "quote": {"text": "José, a quem os apóstolos deram o sobrenome de Barnabé, que quer dizer filho de exortação…", "ref": "Atos 4:36 · ARA"}, "body": "Os outros olhavam para ele e viam alguém que levantava gente caída."},
+    {"layout": "text", "theme": "light", "tag": "A APOSTA", "title": "Ninguém confiava em Saulo. Barnabé foi buscá-lo.", "quote": {"text": "Mas Barnabé, tomando-o consigo, levou-o aos apóstolos…", "ref": "Atos 9:27 · ARA"}, "body": "O ex-perseguidor virou o apóstolo Paulo. Alguém teve coragem de abrir a porta."},
+    {"layout": "list", "theme": "dark", "tag": "MARCAS DE UM BARNABÉ HOJE", "title": "Você reconhece alguma?", "items": [
+      {"num": "01", "title": "Vê o que Deus está fazendo no outro", "desc": "Antes de apontar o defeito, enxerga a graça."},
+      {"num": "02", "title": "Dá a segunda chance", "desc": "Não descarta quem errou e voltou."},
+      {"num": "03", "title": "Abre portas para os mais novos", "desc": "Apresenta, indica, coloca em posição."},
+      {"num": "04", "title": "Não disputa o primeiro lugar", "desc": "Fica feliz quando o outro cresce mais que ele."}
+    ]},
+    {"layout": "text", "theme": "light", "tag": "O HOMEM BOM", "title": "A Bíblia resume a vida dele em uma frase.", "quote": {"text": "…porque era homem bom, cheio do Espírito Santo e de fé.", "ref": "Atos 11:24 · ARA"}, "body": "Ele chegou, viu a graça de Deus nas pessoas e se alegrou. Não foi lá para procurar erro."},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA HOJE", "title": "Quem você está <em style=\"color:#E3B566\">ajudando a se levantar</em>?", "quote": {"text": "…Toma contigo Marcos e traze-o, pois me é útil para o ministério.", "ref": "2 Timóteo 4:11 · ARA"}, "body": "Marcos tinha desistido no meio do caminho. Barnabé não desistiu dele. Anos depois, até Paulo reconheceu o valor de Marcos."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Comente TESTE e descubra qual homem da Bíblia você é hoje."}
+  ],
+  "caption": "Todos tinham medo de Saulo. Barnabé foi buscá-lo (At 9:27). Era \"homem bom, cheio do Espírito Santo e de fé\" (At 11:24).\n\nQuem você está ajudando a se levantar?\n\nComente TESTE e descubra qual homem da Bíblia você é hoje.\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#homemdedeus #masculinidadebiblica #homemcristao #barnabe #forjadaalma #biblia #discipulado",
+  "caption_facebook": "Quando Saulo, o perseguidor da igreja, se converteu, ninguém acreditou. Os discípulos tinham medo dele. Mas um homem teve coragem: \"Mas Barnabé, tomando-o consigo, levou-o aos apóstolos…\" (Atos 9:27). Aquele Saulo se tornou o apóstolo Paulo.\n\nO nome Barnabé quer dizer \"filho de exortação\" (Atos 4:36). E a Bíblia resume a vida dele assim: \"era homem bom, cheio do Espírito Santo e de fé\" (Atos 11:24). Ele também não desistiu de Marcos, o jovem que tinha abandonado a missão. Anos depois, até Paulo escreveu: \"Toma contigo Marcos e traze-o, pois me é útil para o ministério\" (2 Timóteo 4:11).\n\nTodo homem precisa de um Barnabé. E todo homem pode ser um. Quem você está ajudando a se levantar?\n\nTeste grátis \"Qual homem da Bíblia você é hoje?\": link no perfil do Instagram @forjadaalma.oficial.\n\n#homemcristao #forjadaalma #barnabe",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ CONHECE ESSE HOMEM", "text": "Todos tinham medo. <em>Ele apostou</em>."},
+      {"kicker": "A BÍBLIA TEM O NOME DELE", "text": "Ajudou a levantar <em>o apóstolo Paulo</em>."},
+      {"kicker": "QUEM É ELE?", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Todos tinham medo. Ele apostou. Quem é ele? O post completo está no perfil 👆\n\n#homemdedeus #forjadaalma #masculinidadebiblica #homemcristao",
+    "caption_facebook": "Todos tinham medo. Ele apostou. Quem é ele? O post completo está na Página.\n\n#homemcristao #forjadaalma"
+  }
+}
