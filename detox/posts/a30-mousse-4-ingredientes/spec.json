@@ -1,0 +1,49 @@
+{
+ "id": "a30-mousse-4-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-08-mousse-cacau.jpg",
+   "value": "4 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Mousse de chocolate <em>com abacate</em>.",
+   "say": "Mousse de chocolate com quatro ingredientes, sem açúcar.",
+   "show": "Mousse de chocolate com 4 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Bata tudo",
+   "items": [
+    "<b>1 abacate</b> pequeno maduro",
+    "<b>1 banana</b> bem madura",
+    "<b>2 colheres</b> de cacau 100%"
+   ],
+   "say": "Bata um abacate pequeno maduro. Junte uma banana bem madura. Duas colheres de cacau e uma pitada de sal.",
+   "show": "Bata 1 abacate pequeno maduro. Junte 1 banana bem madura. 2 colheres de cacau e uma pitada de sal."
+  },
+  {
+   "type": "cta",
+   "title": "Geladeira por <em>1 hora</em>.",
+   "say": "Uma hora na geladeira e pronto."
+  }
+ ],
+ "captions": {
+  "tt": "Mousse de chocolate com abacate, 4 ingredientes e sem açúcar 🍫🥑 1 abacate pequeno maduro, 1 banana bem madura, 2 colheres de sopa de cacau em pó 100%, gotas de baunilha e uma pitada de sal. Bata tudo até ficar liso. Se quiser mais doce, junte mais banana. Geladeira por 1 hora. O abacate dá a textura e quase não aparece no sabor. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Mousse de chocolate com abacate, 4 ingredientes e sem açúcar 🍫🥑 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Mousse de chocolate com abacate, 4 ingredientes e sem açúcar 🍫🥑 Conteúdo educativo.",
+  "yt_title": "Mousse de chocolate com abacate: 4 ingredientes, sem açúcar #shorts",
+  "yt_desc": "1 abacate pequeno maduro, 1 banana bem madura, 2 colheres de sopa de cacau 100%, baunilha e uma pitada de sal. Bata até ficar liso e gele 1 hora. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Mousse sem açúcar: chocolate com abacate e banana",
+  "pin": "Mousse de chocolate com abacate, 4 ingredientes e sem açúcar. Pegue grátis mais 4 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Mousse de chocolate <em>com abacate?</em>",
+  "cta": "Pegue a receita e mais 4 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Mousse de Abacate",
+  "accent": "4 ingredientes"
+ }
+}
