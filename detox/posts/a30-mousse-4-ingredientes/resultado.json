@@ -1,4 +1,5 @@
 {
   "yt_id": "KyoG5YkYD8Q",
-  "yt_link": "https://youtube.com/shorts/KyoG5YkYD8Q"
+  "yt_link": "https://youtube.com/shorts/KyoG5YkYD8Q",
+  "tt_erro": "Buffer recusou o post (InvalidInputError): Invalid post: Video could not be read from its URL."
 }
