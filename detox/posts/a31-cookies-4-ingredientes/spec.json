@@ -1,0 +1,49 @@
+{
+ "id": "a31-cookies-4-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-09-cookies-aveia.jpg",
+   "value": "4 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Cookies de <em>aveia e banana</em>.",
+   "say": "Cookies de aveia com quatro ingredientes, sem açúcar.",
+   "show": "Cookies de aveia com 4 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Misture tudo",
+   "items": [
+    "<b>2 bananas</b> maduras amassadas",
+    "<b>1 xícara</b> de aveia em flocos",
+    "<b>Uva-passa</b> e canela a gosto"
+   ],
+   "say": "Amasse duas bananas maduras. Junte uma xícara de aveia. Uva-passa e canela a gosto.",
+   "show": "Amasse 2 bananas maduras. Junte 1 xícara de aveia. Uva-passa e canela a gosto."
+  },
+  {
+   "type": "cta",
+   "title": "Forno a <em>180 graus</em>, 15 minutos.",
+   "say": "Forno a cento e oitenta graus, quinze minutos."
+  }
+ ],
+ "captions": {
+  "tt": "Cookies de aveia e banana, 4 ingredientes e sem açúcar 🍪🍌 2 bananas maduras amassadas, 1 xícara de aveia em flocos, 2 colheres de sopa de uva-passa ou castanhas picadas e canela a gosto. Misture, faça bolinhas achatadas e asse a 180 °C por 15 a 18 minutos. Espere esfriar para firmar. Rende cerca de 10 cookies. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Cookies de aveia e banana, 4 ingredientes e sem açúcar 🍪🍌 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Cookies de aveia e banana, 4 ingredientes e sem açúcar 🍪🍌 Conteúdo educativo.",
+  "yt_title": "Cookies de aveia e banana: 4 ingredientes, sem açúcar #shorts",
+  "yt_desc": "2 bananas maduras amassadas, 1 xícara de aveia em flocos, 2 colheres de sopa de uva-passa ou castanhas e canela. Faça bolinhas achatadas e asse a 180 °C por 15 a 18 minutos. Rende cerca de 10. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Cookies sem açúcar: aveia e banana com 4 ingredientes",
+  "pin": "Cookies de aveia e banana, 4 ingredientes e sem açúcar. Pegue grátis mais 4 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Cookies de aveia <em>sem açúcar?</em>",
+  "cta": "Pegue a receita e mais 4 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Cookies de Aveia",
+  "accent": "4 ingredientes"
+ }
+}
