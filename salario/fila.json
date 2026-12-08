@@ -1579,6 +1579,22 @@
           "ig_link": "https://www.instagram.com/reel/DgpyO67BSXX/"
         }
       }
+    },
+    {
+      "dia": 44,
+      "formato": "v3",
+      "v1": {
+        "pasta": "plano-2500-parte3",
+        "tema": "Série 'Salário de R$ X: o plano', Parte 3: salário R$ 2.500 (INSS 2026 R$ 200,69, líquido R$ 2.299), abre com Provérbios 21:20: reserva R$ 230 primeiro, aluguel 800, contas e ônibus 400, mercado 550, sobra 319 (valores de exemplo)",
+        "nota": "Modo foco 21 dias; criado pela rotina das 12h de 08/12; --so tt,yt,ig. 1ª versão deu 31,7 s, encurtada para 24,8 s. 1ª tentativa: IG ERROR e Buffer 'Video could not be read' (Pages em deploy) -> rascunho duplicado no TikTok; 2ª após URL 200 saiu tudo. Próxima parte: R$ 3.000 (sem versículo; o próximo versículo é na Parte 6).",
+        "renderizado": "v3",
+        "publicado_em": "2026-12-08T12:35-03:00",
+        "links": {
+          "yt_link": "https://youtube.com/shorts/vbTTCyUBFhs",
+          "tt_link": "https://tiktok.com/@salrio.organizado/video/7716951750120426758",
+          "ig_link": "https://www.instagram.com/reel/DgsTLH_h4v7/"
+        }
+      }
     }
   ]
 }
