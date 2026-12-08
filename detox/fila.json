@@ -435,5 +435,16 @@
   "redes": "tt,yt",
   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7716556977492593921",
   "yt_link": "https://youtube.com/shorts/KyoG5YkYD8Q"
+ },
+ {
+  "dia": 31,
+  "data": "2026-12-08",
+  "slot": "manha",
+  "pasta": "posts/a31-cookies-4-ingredientes",
+  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (cookies de aveia e banana da isca, prato pronto no 1o quadro, 16,5 s, so TT+YT). TT 1a tentativa: Pages ainda sem o video; apos curl 200, 2a ok.",
+  "publicado_em": "2026-12-08 10:55 (BRT)",
+  "redes": "tt,yt",
+  "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7716928734179200277",
+  "yt_link": "https://youtube.com/shorts/R81Geo3vMn8"
  }
 ]
