@@ -1819,5 +1819,22 @@
       "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128688331506150",
       "facebook_reel": "https://www.facebook.com/reel/1209176011437885"
     }
+  },
+  {
+    "data": "2026-12-08",
+    "serie": "reels",
+    "titulo": "Com quem você mais andou esta semana?",
+    "tema": "companhias / amizades que moldam",
+    "versiculos": [
+      "Provérbios 13:20",
+      "1 Coríntios 15:33"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 7 quadros só texto + TESTE",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DgtA_spuid4/",
+      "facebook_reel": "https://www.facebook.com/reel/1716757756822711",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7717055083078241588"
+    }
   }
 ]
