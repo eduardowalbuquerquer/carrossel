@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "series": "versiculo",
+  "series_name": "Versículo Forjado",
+  "title": "O vosso trabalho não é vão",
+  "slides": [
+    {
+      "layout": "verse",
+      "theme": "dark",
+      "image": "img/foto.jpg",
+      "focus": "center 45%",
+      "tag": "VERSÍCULO FORJADO",
+      "text": "Portanto, meus amados irmãos, sede firmes, inabaláveis e sempre abundantes na obra do Senhor, sabendo que, no Senhor, o vosso trabalho não é vão.",
+      "ref": "1 Coríntios 15:58 · ARA",
+      "body": "Fim de ano cansa. Parece que você plantou muito e colheu pouco. Mas nada do que é feito no Senhor se perde."
+    }
+  ],
+  "caption": "Fim de ano. Cansaço. A sensação de que você plantou muito e colheu pouco.\n\nMas \"no Senhor, o vosso trabalho não é vão\" (1Co 15:58). Fique firme.\n\nSalve e envie para um irmão que está cansado de remar.\n\nSiga @forjadaalma.oficial\n\n#versiculododia #homemdedeus #homemcristao #firmeza #forjadaalma #biblia #fecrista",
+  "caption_facebook": "Dezembro chega e muito homem faz a conta do ano: trabalhou, orou, serviu, segurou a família de pé... e parece que quase nada mudou.\n\nPaulo escreveu para irmãos que também sentiam isso: \"Portanto, meus amados irmãos, sede firmes, inabaláveis e sempre abundantes na obra do Senhor, sabendo que, no Senhor, o vosso trabalho não é vão.\" (1 Coríntios 15:58)\n\nO que você faz para Deus, no lar, no trabalho e na igreja, não se perde. Às vezes a colheita demora, mas ela é garantida por quem prometeu. Fique firme, inabalável, e continue.\n\nO que você fez este ano que parece não ter dado fruto? Conta aqui.\n\n#homemcristao #forjadaalma #firmeza",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VERSÍCULO FORJADO", "text": "Plantou muito e colheu pouco <em>este ano</em>?"},
+      {"kicker": "A BÍBLIA RESPONDE", "text": "No Senhor, o seu trabalho <em>não é vão</em>."},
+      {"kicker": "O VERSÍCULO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Plantou muito e colheu pouco este ano? No Senhor, o seu trabalho não é vão. O versículo de hoje está no perfil 👆\n\n#versiculododia #homemdedeus #forjadaalma #homemcristao",
+    "caption_facebook": "Plantou muito e colheu pouco este ano? No Senhor, o seu trabalho não é vão. O versículo de hoje está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
