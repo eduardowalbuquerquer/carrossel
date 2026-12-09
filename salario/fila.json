@@ -1602,8 +1602,14 @@
    "v1": {
     "pasta": "plano-3000-parte4",
     "tema": "Série 'Salário de R$ X: o plano', Parte 4: salário R$ 3.000 (INSS 2026 R$ 248,60, líquido R$ 2.751): reserva R$ 275 primeiro, aluguel 900, contas e ônibus 450, mercado 650, sobra 476 (valores de exemplo)",
-    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 09/12; --so tt,yt,ig. 22 s. Próxima parte: R$ 3.500 (com versículo é a Parte 6).",
-    "renderizado": "v3"
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 09/12; --so tt,yt,ig. 22 s. Próxima parte: R$ 3.500 (com versículo é a Parte 6). GitHub Pages falhou 2x no deploy (timeout); IG e TT saíram com PAGES_BASE_URL=https://cdn.jsdelivr.net/gh/eduardowalbuquerquer/carrossel@{sha} (funcionou). Ficou 1 rascunho duplicado no TikTok.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-09T13:30-03:00",
+    "links": {
+     "yt_link": "https://youtube.com/shorts/59erAZnSccM",
+     "ig_link": "https://www.instagram.com/reel/Dgu7uNogVKL/",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7717332866140540161"
+    }
    }
   }
  ]
