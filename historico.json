@@ -1856,5 +1856,22 @@
       "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128972773506150",
       "facebook_reel": "https://www.facebook.com/reel/4392626540881320"
     }
+  },
+  {
+    "data": "2026-12-09",
+    "serie": "reels",
+    "titulo": "Você sabe o nome do seu vizinho?",
+    "tema": "amor ao próximo / vizinho / missão no portão (Natal)",
+    "versiculos": [
+      "Lucas 10:27",
+      "Provérbios 27:10"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 7 quadros só texto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dgvl2-lhMVi/",
+      "facebook_reel": "https://www.facebook.com/reel/1725861732278142",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7717426302319398151"
+    }
   }
 ]
