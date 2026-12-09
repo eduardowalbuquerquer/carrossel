@@ -1,0 +1,49 @@
+{
+ "id": "a32-sorvete-1-ingrediente-15s",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-06-sorvete-banana.jpg",
+   "value": "1 ingrediente",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Sorvete de <em>banana</em>.",
+   "say": "Sorvete cremoso com um ingrediente só, sem açúcar.",
+   "show": "Sorvete cremoso com 1 ingrediente só, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "Só isso",
+   "items": [
+    "<b>2 bananas</b> maduras em rodelas",
+    "Congele por <b>6 horas</b>",
+    "Bata até ficar <b>cremoso</b>"
+   ],
+   "say": "Corte duas bananas maduras em rodelas. Congele por seis horas. Bata até ficar cremoso.",
+   "show": "Corte 2 bananas maduras em rodelas. Congele por 6 horas. Bata até ficar cremoso."
+  },
+  {
+   "type": "cta",
+   "title": "Canela ou <em>cacau</em> por cima.",
+   "say": "Se quiser, canela ou cacau por cima."
+  }
+ ],
+ "captions": {
+  "tt": "Sorvete de banana com 1 ingrediente e sem açúcar 🍌🍨 2 bananas maduras em rodelas, congeladas por 6 horas. Bata no processador ou liquidificador potente, raspe as laterais e bata de novo até ficar cremoso. Sirva na hora ou congele 30 minutos para firmar. Canela ou cacau 100% a gosto. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Sorvete de banana com 1 ingrediente e sem açúcar 🍌🍨 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Sorvete de banana com 1 ingrediente e sem açúcar 🍌🍨 Conteúdo educativo.",
+  "yt_title": "Sorvete de banana: 1 ingrediente, sem açúcar #shorts",
+  "yt_desc": "2 bananas maduras em rodelas, congeladas por 6 horas. Bata no processador ou liquidificador potente até ficar cremoso. Sirva na hora ou congele 30 minutos para firmar. Canela ou cacau 100% a gosto. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Sorvete sem açúcar: banana com 1 ingrediente",
+  "pin": "Sorvete cremoso só com banana congelada, sem açúcar. Pegue grátis mais 4 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O sorvete que leva <em>só 1 ingrediente</em>",
+  "cta": "Pegue a receita e mais 4 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Sorvete de Banana",
+  "accent": "1 ingrediente só"
+ }
+}
