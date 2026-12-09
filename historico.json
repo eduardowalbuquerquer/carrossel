@@ -1836,5 +1836,25 @@
       "facebook_reel": "https://www.facebook.com/reel/1716757756822711",
       "tiktok": "https://tiktok.com/@forjadaalma8/video/7717055083078241588"
     }
+  },
+  {
+    "data": "2026-12-09",
+    "serie": "mito",
+    "titulo": "Cristão de verdade nunca causa conflito?",
+    "tema": "paz x firmeza / seguir Cristo divide, com mansidão",
+    "versiculos": [
+      "Mateus 10:34",
+      "Atos 5:29",
+      "1 Pedro 3:16",
+      "João 15:18"
+    ],
+    "foto": "pixabay:1125155",
+    "formato": "carrossel 6 slides, capa com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DguhIE7G103/",
+      "instagram_reel": "https://www.instagram.com/reel/DguhNR1BYKZ/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128972773506150",
+      "facebook_reel": "https://www.facebook.com/reel/4392626540881320"
+    }
   }
 ]
