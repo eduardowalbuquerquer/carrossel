@@ -1,0 +1,59 @@
+{
+ "id": "plano-3000-parte4",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 4)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "notif": {
+    "app": "Conta digital",
+    "title": "Salário depositado",
+    "msg": "Valor: <b>R$ 2.751,40</b>",
+    "when": "agora"
+   },
+   "value": "R$ 275",
+   "value_label": "separe antes de tudo",
+   "tone": "green",
+   "title": "Salário de R$ 3.000: <em>o plano</em>",
+   "say": "Salário de três mil, parte quatro. Separe duzentos e setenta e cinco primeiro.",
+   "show": "Salário de R$ 3.000, parte 4. Separe R$ 275 primeiro."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "cap": "Sem INSS: R$ 2.751",
+   "items": [
+    ["Reserva no dia 1", 275],
+    ["Aluguel", 900],
+    ["Contas e ônibus", 450],
+    ["Mercado", 650],
+    ["Sobra livre", 476]
+   ],
+   "say": "Sem o INSS, ficam dois mil setecentos e cinquenta e um. Reserva, duzentos e setenta e cinco. Aluguel, novecentos. Contas e ônibus, quatrocentos e cinquenta. Mercado, seiscentos e cinquenta. Sobram quatrocentos e setenta e seis.",
+   "show": "Sem o INSS, ficam R$ 2.751. Reserva, R$ 275. Aluguel, R$ 900. Contas e ônibus, R$ 450. Mercado, R$ 650. Sobram R$ 476."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Em 1 ano, a reserva vira <em>R$ 3.300</em>.",
+   "say": "Em um ano, três mil e trezentos guardados. Qual salário eu faço amanhã? Comenta.",
+   "show": "Em 1 ano, R$ 3.300 guardados. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 3.000: o plano. Parte 4 💚👇\n\nSem o INSS (R$ 248,60 pela tabela de 2026), ficam R$ 2.751. O plano do mês:\n• Reserva, no dia do pagamento: R$ 275 (10%)\n• Aluguel: R$ 900\n• Luz, água, gás e ônibus: R$ 450\n• Mercado: R$ 650\n• Sobra livre: R$ 476\n\nOs R$ 275 saem primeiro, antes de qualquer conta. Em 1 ano, são R$ 3.300 de reserva.\n\nQual salário eu faço na Parte 5? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem ganha R$ 3.000.\n\n(Cenário de exemplo. INSS pela tabela de 2026; até R$ 5.000 não há desconto de imposto de renda em 2026.)\n\n#organizacaofinanceira #financaspessoais #salario #dinheiro #educacaofinanceira",
+  "tt": "Salário de R$ 3.000: o plano. Parte 4 💚 Sem o INSS (R$ 248,60) ficam R$ 2.751: R$ 275 de reserva no dia do pagamento, aluguel R$ 900, contas e ônibus R$ 450, mercado R$ 650, sobram R$ 476 (cenário de exemplo; INSS pela tabela de 2026). Em 1 ano, R$ 3.300 de reserva. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 5! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #salario #dinheiro",
+  "yt_title": "Salário de R$ 3.000: o plano (Parte 4) #shorts",
+  "yt_desc": "Parte 4 da série \"Salário de R$ X: o plano\". Salário de R$ 3.000: sem o INSS (R$ 248,60 pela tabela de 2026) ficam R$ 2.751. Reserva de R$ 275 no dia do pagamento, aluguel R$ 900, luz, água, gás e ônibus R$ 450, mercado R$ 650, sobram R$ 476 livres. Em 1 ano, a reserva vira R$ 3.300. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário de R$ 3.000: o plano do mês",
+  "pin": "Plano de um salário de R$ 3.000, num cenário de exemplo: R$ 275 de reserva primeiro, contas, mercado e R$ 476 livres. Descubra no site como montar o plano do seu salário, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Salário de R$ 3.000: <em>quanto separar primeiro?</em>",
+  "value": "R$ 275",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
