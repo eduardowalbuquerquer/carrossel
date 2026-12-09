@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-09",
+  "series": "mito",
+  "series_name": "Mito x Verdade",
+  "title": "Cristão de verdade nunca causa conflito?",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 40%", "tag": "MITO X VERDADE", "big": true, "title": "\"Cristão de verdade <em style=\"color:#E3B566\">nunca causa conflito</em>.\"", "body": "Será? 4 mentiras sobre paz e firmeza →"},
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 01",
+      "title": "\"Se deu conflito, você errou.\"",
+      "left": {"label": "MITO", "text": "Seguir Jesus deixa todo mundo feliz com você."},
+      "right": {"label": "VERDADE", "text": "\"Não penseis que vim trazer paz à terra; não vim trazer paz, mas espada.\" Mateus 10:34"},
+      "body": "Jesus avisou: a verdade divide, às vezes dentro de casa."
+    },
+    {
+      "layout": "compare",
+      "theme": "light",
+      "tag": "MENTIRA 02",
+      "title": "\"Paz é concordar com tudo.\"",
+      "left": {"label": "MITO", "text": "Para manter a paz, cede e fica quieto."},
+      "right": {"label": "VERDADE", "text": "\"…Antes, importa obedecer a Deus do que aos homens.\" Atos 5:29"},
+      "body": "Paz que custa a obediência a Deus é só silêncio."
+    },
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 03",
+      "title": "\"Firmeza é falta de amor.\"",
+      "left": {"label": "MITO", "text": "Quem se posiciona é arrogante."},
+      "right": {"label": "VERDADE", "text": "\"…fazendo-o, todavia, com mansidão e temor…\" 1 Pedro 3:16"},
+      "body": "Firme no conteúdo. Manso no tom."
+    },
+    {
+      "layout": "big",
+      "theme": "light",
+      "big": "4",
+      "tag": "A MAIS PERIGOSA",
+      "title": "\"Rejeitado? Então<br>você falhou.\"",
+      "quote": {"text": "Se o mundo vos odeia, sabei que, primeiro do que a vós outros, me odiou a mim.", "ref": "João 15:18 · ARA"},
+      "body": "Ser rejeitado por causa de Cristo não é fracasso. Mas se rejeitam pela sua grosseria, aí o problema é você, não o evangelho."
+    },
+    {
+      "layout": "cta",
+      "title": "Homem não nasce pronto.<br>É <em>forjado</em>.",
+      "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.",
+      "button": "Siga @forjadaalma.oficial",
+      "sub": "Qual dessas você já ouviu? Comente o número."
+    }
+  ],
+  "caption": "\"Cristão de verdade nunca causa conflito.\" Será?\n\n1. \"Se deu conflito, você errou.\"\n2. \"Paz é concordar com tudo.\"\n3. \"Firmeza é falta de amor.\"\n4. \"Rejeitado? Então você falhou.\"\n\nQual você já ouviu? Comente o número 👇\nEnvie para um irmão.\n\n#homemdedeus #masculinidadebiblica #homemcristao #coragem #forjadaalma #biblia #fecrista",
+  "caption_facebook": "Muito homem cristão aprendeu que ser crente é nunca incomodar ninguém. Mas Jesus foi claro: \"Não penseis que vim trazer paz à terra; não vim trazer paz, mas espada\" (Mateus 10:34). Seguir Cristo às vezes divide, até dentro de casa.\n\nIsso não é licença para briga. Paz verdadeira não é concordar com tudo, porque \"importa obedecer a Deus do que aos homens\" (Atos 5:29). E firmeza não é arrogância: respondemos \"com mansidão e temor\" (1 Pedro 3:16). Firme no conteúdo, manso no tom.\n\nSe alguém te rejeitar por causa de Cristo, lembre: \"Se o mundo vos odeia, sabei que, primeiro do que a vós outros, me odiou a mim\" (João 15:18). Mas se rejeitam pela sua grosseria, o problema não é o evangelho.\n\nQual dessas mentiras você já ouviu? Conta aqui.\n\n#homemcristao #forjadaalma #coragem",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ JÁ OUVIU ISSO", "text": "\"Cristão de verdade <em>nunca causa conflito</em>.\""},
+      {"kicker": "SERÁ?", "text": "Jesus disse: <em>não vim trazer paz, mas espada</em>."},
+      {"kicker": "4 MENTIRAS SOBRE PAZ", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "\"Cristão de verdade nunca causa conflito.\" Será? As 4 mentiras estão no post do perfil 👆\n\n#homemdedeus #forjadaalma #coragem #homemcristao",
+    "caption_facebook": "\"Cristão de verdade nunca causa conflito.\" Será? As 4 mentiras estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
