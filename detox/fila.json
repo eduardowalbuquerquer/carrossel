@@ -457,5 +457,14 @@
   "redes": "tt,yt",
   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7717299108142206215",
   "yt_link": "https://youtube.com/shorts/86VqUT2HDeA"
+ },
+ {
+  "dia": 33,
+  "data": "2026-12-10",
+  "slot": "manha",
+  "pasta": "posts/a33-maca-assada-3-ingredientes",
+  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (maca assada da isca, prato pronto no 1o quadro, 16,8 s, so TT+YT). TT 1a tentativa: deploy do Pages falhou (video 404); novo push para redeploy.",
+  "redes": "tt,yt",
+  "yt_link": "https://youtube.com/shorts/ZW5kEO2gfGY"
  }
 ]
