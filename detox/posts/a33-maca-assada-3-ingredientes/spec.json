@@ -1,0 +1,49 @@
+{
+ "id": "a33-maca-assada-3-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-10-maca-assada.jpg",
+   "value": "3 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Maçã assada <em>com canela</em>.",
+   "say": "Maçã assada com três ingredientes, sem açúcar.",
+   "show": "Maçã assada com 3 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Só isso",
+   "items": [
+    "<b>2 maçãs</b> sem o miolo",
+    "Recheie com <b>nozes e canela</b>",
+    "<b>180 °C</b> por 25 minutos"
+   ],
+   "say": "Tire o miolo de duas maçãs. Recheie com nozes e canela. Asse a cento e oitenta graus por vinte e cinco minutos.",
+   "show": "Tire o miolo de 2 maçãs. Recheie com nozes e canela. Asse a 180 °C por 25 minutos."
+  },
+  {
+   "type": "cta",
+   "title": "Sirva <em>morna</em>.",
+   "say": "Sirva morna, com iogurte natural se quiser."
+  }
+ ],
+ "captions": {
+  "tt": "Maçã assada com 3 ingredientes e sem açúcar 🍎 2 maçãs sem o miolo, recheadas com 2 colheres de sopa de nozes picadas e canela em pó. Asse a 180 °C por 25 a 30 minutos. Sirva morna, com iogurte natural se quiser. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Maçã assada com 3 ingredientes e sem açúcar 🍎 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Maçã assada com 3 ingredientes e sem açúcar 🍎 Conteúdo educativo.",
+  "yt_title": "Maçã assada: 3 ingredientes, sem açúcar #shorts",
+  "yt_desc": "2 maçãs sem o miolo, recheadas com 2 colheres de sopa de nozes picadas e canela em pó. Asse a 180 °C por 25 a 30 minutos. Sirva morna, com iogurte natural se quiser. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Sobremesa sem açúcar: maçã assada com 3 ingredientes",
+  "pin": "Maçã assada com nozes e canela, sem açúcar. Pegue grátis mais 4 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "A sobremesa morna com <em>só 3 ingredientes</em>",
+  "cta": "Pegue a receita e mais 4 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Maçã Assada",
+  "accent": "3 ingredientes só"
+ }
+}
