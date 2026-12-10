@@ -463,8 +463,10 @@
   "data": "2026-12-10",
   "slot": "manha",
   "pasta": "posts/a33-maca-assada-3-ingredientes",
-  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (maca assada da isca, prato pronto no 1o quadro, 16,8 s, so TT+YT). TT 1a tentativa: deploy do Pages falhou (video 404); novo push para redeploy.",
+  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (maca assada da isca, prato pronto no 1o quadro, 16,8 s, so TT+YT). TT 1a tentativa: deploy do Pages falhou (video 404); apos novo push e URL 200, 2a ok.",
   "redes": "tt,yt",
-  "yt_link": "https://youtube.com/shorts/ZW5kEO2gfGY"
+  "yt_link": "https://youtube.com/shorts/ZW5kEO2gfGY",
+  "publicado_em": "2026-12-10 11:00 (BRT)",
+  "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7717673830143085845"
  }
 ]
