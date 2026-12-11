@@ -1627,6 +1627,22 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7717696674251984134"
     }
    }
+  },
+  {
+   "dia": 47,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-4000-parte6",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 6: salário R$ 4.000 (INSS 2026 R$ 368,60, líquido R$ 3.631), abre com Lucas 14:28-30 (torre, paráfrase 'Em resumo'): reserva R$ 363 primeiro, aluguel 1.100, contas e ônibus 550, mercado 850, sobra 768 (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 11/12; --so tt,yt,ig. IG 23,9 s, TT 27,1 s. Pages não publicou a tempo (deploy cancelado): IG deu ERROR e Buffer recusou a URL -> 1 rascunho duplicado no TikTok; 2ª tentativa com PAGES_BASE_URL raw.githubusercontent.com/{sha} saiu IG e TT. Próxima: Parte 7 casal R$ 5.000 (sem versículo; versículo de novo na Parte 9).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-11T12:35-03:00",
+    "links": {
+     "yt_link": "https://youtube.com/shorts/AYH0Nurmywo",
+     "ig_link": "https://www.instagram.com/reel/Dg0AXQpPx9_/",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7718062463035395346"
+    }
+   }
   }
  ]
 }
