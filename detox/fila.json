@@ -474,8 +474,10 @@
   "data": "2026-12-11",
   "slot": "manha",
   "pasta": "posts/a34-refrigerante-lata-15s",
-  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (pilar rotulo/acucar escondido apos 5 receitas seguidas; refrigerante 10 colheres, OMS 2015; 16,5 s; so TT+YT). TT 1a tentativa: deploy do Pages falhou (video 404).",
+  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (pilar rotulo/acucar escondido apos 5 receitas seguidas; refrigerante 10 colheres, OMS 2015; 16,5 s; so TT+YT). TT 1a tentativa: deploy do Pages falhou (video 404). Deploy do Pages falhou 2x (timeout de 10 min no job deploy) e o rerun ficou na fila; TT saiu usando PAGES_BASE_URL=https://raw.githubusercontent.com/eduardowalbuquerquer/carrossel/{sha} (Buffer leu o raw sem problema).",
   "redes": "tt,yt",
-  "yt_link": "https://youtube.com/shorts/foLLBlrIdpY"
+  "yt_link": "https://youtube.com/shorts/foLLBlrIdpY",
+  "publicado_em": "2026-12-11 11:24 (BRT)",
+  "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7718053577545239814"
  }
 ]
