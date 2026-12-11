@@ -468,5 +468,14 @@
   "yt_link": "https://youtube.com/shorts/ZW5kEO2gfGY",
   "publicado_em": "2026-12-10 10:57 (BRT)",
   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7717673830143085845"
+ },
+ {
+  "dia": 34,
+  "data": "2026-12-11",
+  "slot": "manha",
+  "pasta": "posts/a34-refrigerante-lata-15s",
+  "obs": "Modo foco: fila da manha vazia, roteiro criado pela rotina (pilar rotulo/acucar escondido apos 5 receitas seguidas; refrigerante 10 colheres, OMS 2015; 16,5 s; so TT+YT). TT 1a tentativa: deploy do Pages falhou (video 404).",
+  "redes": "tt,yt",
+  "yt_link": "https://youtube.com/shorts/foLLBlrIdpY"
  }
 ]
