@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "series": "manual",
+  "series_name": "Manual do Homem",
+  "title": "Como revisar o seu ano com Deus",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 35%", "tag": "MANUAL DO HOMEM", "big": true, "title": "Antes de planejar 2027, <em style=\"color:#E3B566\">revise 2026 com Deus</em>.", "body": "4 perguntas para fechar o ano de pé. Salve →"},
+    {"layout": "text", "theme": "dark", "tag": "A BASE", "title": "Não é balanço de metas. <em style=\"color:#E3B566\">É exame diante de Deus</em>.",
+      "quote": {"text": "Esquadrinhemos os nossos caminhos, provemo-los e voltemo-nos para o SENHOR.", "ref": "Lamentações 3:40 · ARA"},
+      "body": "Olhar para trás não é para se condenar nem para se gabar. É para voltar para Deus."},
+    {"layout": "list", "theme": "light", "tag": "AS 4 PERGUNTAS", "title": "Responda por escrito", "items": [
+      {"num": "01", "title": "Onde eu vi a mão de Deus?", "desc": "Anote 3 orações respondidas. Gratidão com nome."},
+      {"num": "02", "title": "Onde eu falhei?", "desc": "Sem desculpa e sem drama. Confesse a Deus."},
+      {"num": "03", "title": "Quem eu feri ou esqueci?", "desc": "Uma ligação ou um pedido de perdão antes do Natal."},
+      {"num": "04", "title": "O que fica em 2026?", "desc": "Um hábito que não vai entrar no ano novo."}
+    ]},
+    {"layout": "text", "theme": "dark", "tag": "COMO FAZER", "title": "Uma noite. Uma Bíblia. <em style=\"color:#E3B566\">Um caderno</em>.",
+      "quote": {"text": "Examinai-vos a vós mesmos se realmente estais na fé…", "ref": "2 Coríntios 13:5 · ARA"},
+      "body": "Escolha uma noite desta semana, celular longe. Ore, leia o Salmo 139 e responda as 4 perguntas. Se for casado, depois converse com a esposa."},
+    {"layout": "text", "theme": "light", "tag": "DEPOIS", "title": "Olhe para trás <em style=\"color:#C8892C\">para seguir em frente</em>.",
+      "quote": {"text": "…esquecendo-me das coisas que para trás ficam e avançando para as que diante de mim estão, prossigo para o alvo…", "ref": "Filipenses 3:13-14 · ARA"},
+      "body": "Falha revisada vira confissão. Vitória revisada vira gratidão. As duas te empurram para frente."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Qual pergunta é mais difícil para você? Comente o número."}
+  ],
+  "caption": "Antes de planejar 2027, revise 2026 com Deus.\n\n1. Onde eu vi a mão de Deus?\n2. Onde eu falhei?\n3. Quem eu feri ou esqueci?\n4. O que fica em 2026?\n\n\"Esquadrinhemos os nossos caminhos… e voltemo-nos para o SENHOR\" (Lm 3:40).\n\nSalve e envie para um irmão.\n\n#homemdedeus #homemcristao #fimdeano #reflexao #forjadaalma #biblia #devocional",
+  "caption_facebook": "Dezembro é mês de fazer planos para o ano que vem. Mas antes de planejar 2027, vale olhar para 2026 diante de Deus. Não como balanço de metas, mas como exame do coração.\n\nO profeta escreveu em meio às ruínas: \"Esquadrinhemos os nossos caminhos, provemo-los e voltemo-nos para o SENHOR\" (Lamentações 3:40).\n\nEscolha uma noite desta semana, deixe o celular longe, ore, leia o Salmo 139 e responda por escrito quatro perguntas: Onde eu vi a mão de Deus? Onde eu falhei? Quem eu feri ou esqueci? O que fica em 2026?\n\nDepois, olhe para frente, como Paulo: \"…esquecendo-me das coisas que para trás ficam e avançando para as que diante de mim estão, prossigo para o alvo…\" (Filipenses 3:13-14). Falha revisada vira confissão. Vitória revisada vira gratidão.\n\nQual dessas perguntas é mais difícil para você? Conta aqui.\n\n#homemcristao #forjadaalma #fimdeano",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "MANUAL DO HOMEM", "text": "Antes de planejar 2027, <em>revise 2026</em>."},
+      {"kicker": "4 PERGUNTAS", "text": "Para fechar o ano <em>diante de Deus</em>."},
+      {"kicker": "O ROTEIRO COMPLETO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Antes de planejar 2027, revise 2026 com Deus. As 4 perguntas estão no perfil 👆\n\n#homemdedeus #forjadaalma #fimdeano #homemcristao",
+    "caption_facebook": "Antes de planejar 2027, revise 2026 com Deus. As 4 perguntas estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
