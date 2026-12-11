@@ -1,0 +1,58 @@
+{
+ "id": "a34-refrigerante-lata-15s",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-04-refrigerante-acucar.jpg",
+   "value": "10 colheres",
+   "value_label": "de açúcar em 1 lata",
+   "tone": "red",
+   "title": "Uma lata. <em>10 colheres.</em>",
+   "say": "Uma lata de refrigerante pode ter dez colheres de açúcar.",
+   "show": "Uma lata de refrigerante pode ter 10 colheres de açúcar."
+  },
+  {
+   "type": "number",
+   "bg": "cenas/cena-01-suco-caixa.jpg",
+   "label": "Ideal da OMS por dia",
+   "value": "6 colheres",
+   "tone": "warm",
+   "text": "Uma lata já passa do <b>dia inteiro</b>.",
+   "source": "OMS, 2015",
+   "say": "O ideal da OMS é menos de seis colheres no dia inteiro.",
+   "show": "O ideal da OMS é menos de 6 colheres no dia inteiro."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-13-agua-limao-hortela.jpg",
+   "title": "A troca",
+   "items": [
+    "Água com gás e <b>limão</b>",
+    "Folhas de <b>hortelã</b>"
+   ],
+   "say": "Troque por água com gás e limão. Folhas de hortelã."
+  },
+  {
+   "type": "cta",
+   "title": "Gelada, <em>sem açúcar</em>.",
+   "say": "Gelada e sem açúcar."
+  }
+ ],
+ "captions": {
+  "tt": "Uma lata de refrigerante pode ter 10 colheres de açúcar, e o ideal da OMS é menos de 6 colheres no dia inteiro (OMS, 2015) 🥤 A troca: água com gás, limão e hortelã, bem gelada. Comenta quantas latas você toma por semana 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Uma lata de refrigerante pode ter 10 colheres de açúcar (OMS, 2015) 🥤 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Uma lata de refrigerante pode ter 10 colheres de açúcar (OMS, 2015) 🥤 Conteúdo educativo.",
+  "yt_title": "Refrigerante: 10 colheres de açúcar numa lata #shorts",
+  "yt_desc": "Uma lata de refrigerante pode ter até 40 g de açúcar, cerca de 10 colheres de chá. O ideal da OMS é menos de 25 g (6 colheres) por dia (OMS, 2015). A troca: água com gás, limão e hortelã. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Açúcar no refrigerante: 10 colheres numa lata",
+  "pin": "Uma lata de refrigerante pode ter 10 colheres de açúcar, mais que o ideal da OMS para o dia todo. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Quantas colheres <em>cabem numa lata?</em>",
+  "cta": "Veja e pegue as receitas grátis →",
+  "kicker": "Açúcar escondido",
+  "headline": "Refrigerante",
+  "accent": "até 10 colheres"
+ }
+}
