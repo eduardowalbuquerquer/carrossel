@@ -1,0 +1,74 @@
+{
+ "id": "plano-casal-5000-parte7",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 7)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-14-casal-discussao.jpg",
+   "notif": {
+    "app": "Conta digital",
+    "title": "2 salários depositados",
+    "msg": "Valor: <b>R$ 4.598,62</b>",
+    "when": "agora"
+   },
+   "value": "R$ 460",
+   "value_label": "separe antes de tudo",
+   "tone": "green",
+   "title": "Casal com R$ 5.000: <em>o plano</em>",
+   "say": "Casal com cinco mil, parte sete. Separem quatrocentos e sessenta primeiro.",
+   "show": "Casal com R$ 5.000, parte 7. Separem R$ 460 primeiro."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "cap": "Sem INSS: R$ 4.598",
+   "items": [
+    [
+     "Reserva no dia 1",
+     460
+    ],
+    [
+     "Aluguel",
+     1200
+    ],
+    [
+     "Contas e ônibus",
+     700
+    ],
+    [
+     "Mercado",
+     1100
+    ],
+    [
+     "Sobra livre",
+     1138
+    ]
+   ],
+   "say": "Dois salários de dois mil e quinhentos. Sem o INSS, ficam quatro mil quinhentos e noventa e oito. Reserva, quatrocentos e sessenta. Aluguel, mil e duzentos. Contas e ônibus, setecentos. Mercado, mil e cem. Sobram mil cento e trinta e oito.",
+   "show": "Dois salários de R$ 2.500. Sem o INSS, ficam R$ 4.598. Reserva, R$ 460. Aluguel, R$ 1.200. Contas e ônibus, R$ 700. Mercado, R$ 1.100. Sobram R$ 1.138."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Em 1 ano, a reserva vira <em>R$ 5.520</em>.",
+   "say": "Em um ano, cinco mil quinhentos e vinte guardados. Qual salário eu faço amanhã? Comenta.",
+   "show": "Em 1 ano, R$ 5.520 guardados. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Casal com R$ 5.000: o plano. Parte 7 💚👇\n\nDois salários de R$ 2.500. Sem o INSS (R$ 200,69 de cada um pela tabela de 2026), ficam R$ 4.598 para a casa. O plano do mês:\n• Reserva, no dia do pagamento: R$ 460 (10%)\n• Aluguel: R$ 1.200\n• Luz, água, gás e ônibus: R$ 700\n• Mercado: R$ 1.100\n• Sobra livre: R$ 1.138\n\nOs R$ 460 saem primeiro, antes de qualquer conta. Em 1 ano, são R$ 5.520 de reserva do casal.\n\nQual salário eu faço na Parte 8? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para o seu amor.\n\n(Cenário de exemplo. INSS pela tabela de 2026; até R$ 5.000 por pessoa não há desconto de imposto de renda em 2026.)\n\n#organizacaofinanceira #financaspessoais #casal #salario #dinheiro",
+  "tt": "Casal com R$ 5.000: o plano. Parte 7 💚 Dois salários de R$ 2.500; sem o INSS (R$ 200,69 de cada) ficam R$ 4.598: R$ 460 de reserva no dia do pagamento, aluguel R$ 1.200, contas e ônibus R$ 700, mercado R$ 1.100, sobram R$ 1.138 (cenário de exemplo; INSS pela tabela de 2026). Em 1 ano, R$ 5.520 de reserva. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 8! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #casal #salario #dinheiro",
+  "yt_title": "Casal com R$ 5.000: o plano (Parte 7) #shorts",
+  "yt_desc": "Parte 7 da série \"Salário de R$ X: o plano\". Casal com dois salários de R$ 2.500: sem o INSS (R$ 200,69 de cada um pela tabela de 2026) ficam R$ 4.598. Reserva de R$ 460 no dia do pagamento, aluguel R$ 1.200, luz, água, gás e ônibus R$ 700, mercado R$ 1.100, sobram R$ 1.138 livres. Em 1 ano, a reserva vira R$ 5.520. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Organização financeira para casal: o plano de R$ 5.000",
+  "pin": "Plano de um casal com R$ 5.000, num cenário de exemplo: R$ 460 de reserva primeiro, contas, mercado e R$ 1.138 livres. Descubra no site como montar o plano de vocês, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Casal com R$ 5.000: <em>quanto separar primeiro?</em>",
+  "value": "R$ 460",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
