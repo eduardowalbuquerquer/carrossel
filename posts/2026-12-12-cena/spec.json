@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-12",
+  "series": "cena",
+  "series_name": "Homens da Bíblia em 60s",
+  "title": "Simeão: o homem que esperou a vida inteira",
+  "slides": [
+    {
+      "layout": "photo",
+      "image": "img/foto.jpg",
+      "focus": "center 35%",
+      "tag": "HOMENS DA BÍBLIA EM 60S",
+      "title": "Ele esperou a vida inteira <em style=\"color:#E3B566\">por um único encontro</em>.",
+      "body": "Simeão: o homem que não desistiu da promessa."
+    },
+    {
+      "layout": "text",
+      "theme": "dark",
+      "tag": "QUEM ERA ELE",
+      "title": "Não era sacerdote nem rei. Era fiel.",
+      "quote": {
+        "text": "Havia em Jerusalém um homem chamado Simeão; homem este justo e piedoso que esperava a consolação de Israel; e o Espírito Santo estava sobre ele.",
+        "ref": "Lucas 2:25 · ARA"
+      },
+      "body": "Justo com as pessoas, piedoso com Deus, e esperando. Anos e anos esperando."
+    },
+    {
+      "layout": "text",
+      "theme": "light",
+      "tag": "A PROMESSA",
+      "title": "Deus prometeu. Ele envelheceu crendo.",
+      "quote": {
+        "text": "Revelara-lhe o Espírito Santo que não passaria pela morte antes de ver o Cristo do Senhor.",
+        "ref": "Lucas 2:26 · ARA"
+      },
+      "body": "Cabelo branco, corpo cansado, e a promessa ainda de pé. Ele não largou a esperança no meio do caminho."
+    },
+    {
+      "layout": "text",
+      "theme": "dark",
+      "tag": "A LIÇÃO PARA HOJE",
+      "title": "Quem espera em Deus <em style=\"color:#E3B566\">não espera à toa</em>.",
+      "quote": {
+        "text": "…porque os meus olhos já viram a tua salvação,",
+        "ref": "Lucas 2:30 · ARA"
+      },
+      "body": "Quando viu o menino Jesus, Simeão o tomou nos braços e louvou a Deus. A espera terminou num encontro. A sua oração também está nas mãos de quem cumpre o que promete."
+    },
+    {
+      "layout": "cta",
+      "title": "Homem não nasce pronto.<br>É <em>forjado</em>.",
+      "body": "Todo sábado: um homem da Bíblia em 60 segundos.",
+      "button": "Siga @forjadaalma.oficial",
+      "sub": "Conhece um irmão que está esperando há anos? Envie para ele."
+    }
+  ],
+  "caption": "Simeão esperou a vida inteira por um único encontro. Envelheceu crendo na promessa, até que seus olhos viram Jesus: \"…os meus olhos já viram a tua salvação\" (Lc 2:30).\n\nQuem espera em Deus não espera à toa.\n\nEnvie para um irmão que está esperando há anos.\n\nSiga @forjadaalma.oficial\n\n#simeao #homensdabiblia #homemdedeus #homemcristao #natal #forjadaalma #biblia",
+  "caption_facebook": "No Natal a gente lembra de Maria, José, dos pastores e dos magos. Mas tem um homem que quase ninguém lembra: Simeão.\n\n\"Havia em Jerusalém um homem chamado Simeão; homem este justo e piedoso que esperava a consolação de Israel; e o Espírito Santo estava sobre ele\" (Lucas 2:25). Deus tinha prometido a ele: \"não passaria pela morte antes de ver o Cristo do Senhor\" (Lucas 2:26). E ele esperou. Envelheceu esperando.\n\nQuando Maria e José levaram o menino ao templo, Simeão o tomou nos braços e louvou a Deus: \"Agora, Senhor, podes despedir em paz o teu servo, segundo a tua palavra; porque os meus olhos já viram a tua salvação\" (Lucas 2:29-30).\n\nTalvez você esteja esperando há anos por uma resposta de Deus. Continue justo, continue piedoso, continue esperando. Quem espera em Deus não espera à toa.\n\nPor qual promessa você está esperando? Conta aqui, e vamos orar.\n\n#simeao #homemcristao #forjadaalma",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "HOMENS DA BÍBLIA EM 60S", "text": "Ele esperou <em>a vida inteira</em>."},
+      {"kicker": "ATÉ QUE UM DIA", "text": "Segurou a promessa <em>nos braços</em>."},
+      {"kicker": "QUEM ERA ELE?", "text": "A história está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Ele esperou a vida inteira, até segurar a promessa nos braços. Quem era ele? O post completo está no perfil 👆\n\n#homensdabiblia #homemdedeus #forjadaalma #natal",
+    "caption_facebook": "Ele esperou a vida inteira, até segurar a promessa nos braços. Quem era ele? A história está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
