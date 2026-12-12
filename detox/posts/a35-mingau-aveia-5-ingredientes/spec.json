@@ -1,0 +1,50 @@
+{
+ "id": "a35-mingau-aveia-5-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-mingau-aveia.jpg",
+   "value": "5 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Mingau de aveia <em>em 5 minutos</em>.",
+   "say": "Mingau de aveia com cinco ingredientes, sem açúcar.",
+   "show": "Mingau de aveia com 5 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "title": "Só isso",
+   "items": [
+    "<b>Meia xícara</b> de aveia",
+    "<b>1 xícara</b> de leite ou água",
+    "Cozinhe de <b>3 a 5 minutos</b>",
+    "Maçã, <b>castanhas e canela</b>"
+   ],
+   "say": "Meia xícara de aveia. Uma xícara de leite ou água. Cozinhe de três a cinco minutos. Cubra com maçã, castanhas e canela.",
+   "show": "Meia xícara de aveia. 1 xícara de leite ou água. Cozinhe de 3 a 5 minutos. Cubra com maçã, castanhas e canela."
+  },
+  {
+   "type": "cta",
+   "title": "Sem <em>adoçar</em>.",
+   "say": "A fruta e a canela adoçam."
+  }
+ ],
+ "captions": {
+  "tt": "Mingau de aveia com 5 ingredientes e sem açúcar 🥣 Meia xícara de aveia em flocos e 1 xícara de água ou leite (vegetal sem açúcar, se preferir). Cozinhe de 3 a 5 minutos, mexendo. Desligue e cubra com meia maçã picada, 1 colher de sopa de castanhas picadas e canela. Não adoce: a fruta e a canela fazem esse papel. Comenta se você comeria no café da manhã 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Mingau de aveia com 5 ingredientes e sem açúcar 🥣 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Mingau de aveia com 5 ingredientes e sem açúcar 🥣 Conteúdo educativo.",
+  "yt_title": "Mingau de aveia: 5 ingredientes, sem açúcar #shorts",
+  "yt_desc": "Meia xícara de aveia em flocos e 1 xícara de água ou leite (vegetal sem açúcar, se preferir). Cozinhe de 3 a 5 minutos, mexendo. Cubra com meia maçã picada, 1 colher de sopa de castanhas picadas e canela. Não adoce. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Mingau sem açúcar: aveia com maçã e canela em 5 minutos",
+  "pin": "Mingau de aveia com maçã, castanhas e canela, sem açúcar. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O café da manhã quentinho <em>sem adoçar</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Receita sem açúcar",
+  "headline": "Mingau de Aveia",
+  "accent": "5 ingredientes"
+ }
+}
