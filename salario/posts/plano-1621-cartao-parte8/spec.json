@@ -1,0 +1,74 @@
+{
+ "id": "plano-1621-cartao-parte8",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 8)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Fatura parcelada: 1 de 6",
+    "msg": "Valor: <b>R$ 150,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 150",
+   "value_label": "da fatura, antes de tudo",
+   "tone": "red",
+   "title": "Salário mínimo com <em>fatura parcelada</em>",
+   "say": "Salário mínimo com fatura parcelada, parte oito. Cento e cinquenta saem primeiro.",
+   "show": "Salário mínimo com fatura parcelada, parte 8. R$ 150 saem primeiro."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-09-mae-conta-luz.jpg",
+   "cap": "Sem INSS: R$ 1.499",
+   "items": [
+    [
+     "Parcela da fatura",
+     150
+    ],
+    [
+     "Aluguel",
+     600
+    ],
+    [
+     "Contas e ônibus",
+     310
+    ],
+    [
+     "Mercado",
+     400
+    ],
+    [
+     "Sobra livre",
+     39
+    ]
+   ],
+   "say": "Sem o INSS, ficam mil quatrocentos e noventa e nove. Parcela da fatura, cento e cinquenta. Aluguel, seiscentos. Contas e ônibus, trezentos e dez. Mercado, quatrocentos. Sobram trinta e nove.",
+   "show": "Sem o INSS, ficam R$ 1.499. Parcela da fatura, R$ 150. Aluguel, R$ 600. Contas e ônibus, R$ 310. Mercado, R$ 400. Sobram R$ 39."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Depois da 6ª parcela, <em>R$ 150 viram reserva</em>.",
+   "say": "Depois da última parcela, os cento e cinquenta viram reserva. Qual salário eu faço amanhã? Comenta.",
+   "show": "Depois da última parcela, os R$ 150 viram reserva. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário mínimo com fatura parcelada: o plano. Parte 8 💚👇\n\nSalário de R$ 1.621. Sem o INSS (7,5% pela tabela de 2026), ficam R$ 1.499. Com a fatura do cartão parcelada em 6x de R$ 150, o plano do mês fica assim:\n• Parcela da fatura, no dia do pagamento: R$ 150\n• Aluguel: R$ 600\n• Luz, água, gás e ônibus: R$ 310\n• Mercado: R$ 400\n• Sobra livre: R$ 39\n\nA parcela sai primeiro, e o cartão fica guardado até a última. Quando a fatura acaba, os R$ 150 continuam saindo no dia do pagamento, só que agora para a sua reserva.\n\nQual salário eu faço na Parte 9? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem está com a fatura apertada.\n\n(Cenário de exemplo. Parcela fixa combinada no parcelamento da fatura; confira juros e total no seu app antes de aceitar.)\n\n#organizacaofinanceira #financaspessoais #cartaodecredito #salariominimo #dinheiro",
+  "tt": "Salário mínimo com fatura parcelada: o plano. Parte 8 💚 Salário de R$ 1.621; sem o INSS ficam R$ 1.499: parcela da fatura R$ 150 primeiro (6x), aluguel R$ 600, contas e ônibus R$ 310, mercado R$ 400, sobram R$ 39 (cenário de exemplo; INSS pela tabela de 2026). Cartão guardado até a última parcela; depois os R$ 150 viram reserva. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 9! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #cartaodecredito #salariominimo #dinheiro",
+  "yt_title": "Salário mínimo com fatura parcelada (Parte 8) #shorts",
+  "yt_desc": "Parte 8 da série \"Salário de R$ X: o plano\". Salário mínimo de R$ 1.621: sem o INSS (7,5% pela tabela de 2026) ficam R$ 1.499. Com a fatura do cartão parcelada em 6x de R$ 150: parcela primeiro, aluguel R$ 600, luz, água, gás e ônibus R$ 310, mercado R$ 400, sobram R$ 39. Cartão guardado até a última parcela; depois, os R$ 150 viram reserva. Cenário de exemplo; confira juros e total do parcelamento no seu app antes de aceitar.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Fatura do cartão parcelada: o plano do salário mínimo",
+  "pin": "Plano de um salário mínimo com a fatura parcelada, num cenário de exemplo: R$ 150 da parcela primeiro, contas, mercado e o que sobra. Descubra no site como montar o seu plano, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Salário mínimo com fatura: <em>o que pagar primeiro?</em>",
+  "value": "R$ 150",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
