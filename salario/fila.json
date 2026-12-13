@@ -1659,6 +1659,22 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7718433138917051669"
     }
    }
+  },
+  {
+   "dia": 49,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-1621-cartao-parte8",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 8: salário mínimo R$ 1.621 (líquido R$ 1.499) com fatura do cartão parcelada em 6x de R$ 150: parcela primeiro, aluguel 600, contas e ônibus 310, mercado 400, sobra 39; depois da 6ª parcela os R$ 150 viram reserva (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 13/12; --so tt,yt,ig. IG 22,8 s, YT 19,9 s, TT 26,3 s. Sem versículo (versículo nas partes 3, 6: o próximo é a Parte 9). Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 9 R$ 2.000 com outro ângulo (13º, imprevisto), abrindo com princípio bíblico.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-13T12:30-03:00",
+    "links": {
+     "ig_link": "https://www.instagram.com/reel/Dg5JyOru-CQ/",
+     "yt_link": "https://youtube.com/shorts/P_OHddC81G4",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7718804149864860929"
+    }
+   }
   }
  ]
 }
