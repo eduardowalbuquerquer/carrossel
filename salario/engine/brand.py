@@ -26,3 +26,16 @@ CTA = {
     "yt": {"kw": "LINK NO PERFIL", "line": "A planilha grátis está no <b>link do perfil</b>.",
            "say": "A planilha grátis está no link do perfil. Se inscreve para o próximo."},
 }
+
+# CTA de VENDA (laudo 11/12/2026, regra "3 dá, 1 pede"): usado quando o spec tem "venda": true.
+# Mostra a Planilha completa (R$ 27) e o endereço da página de vendas. Só promete o que acontece:
+# IG = Zorcha manda a grátis no direct (a /mini tem o botão da completa); TT = endereço na tela (sem link clicável);
+# YT = link do perfil leva à /mini, que leva à completa.
+CTA_VENDA = {
+    "ig": {"kw": "PLANILHA", "line": "Comenta <b>PLANILHA</b>: te mando a grátis no direct.<br>A completa: <b class=\"url\">salarioorganizado.netlify.app</b>",
+           "say": "Comenta planilha que eu te mando a grátis no direct. A completa está no site da tela."},
+    "tt": {"kw": "TIRA PRINT", "line": "Planilha completa, R$ 27:<br><b class=\"url\">salarioorganizado.netlify.app</b>",
+           "say": "Tira print: o endereço da planilha completa está aqui. E segue o perfil."},
+    "yt": {"kw": "LINK NO PERFIL", "line": "No <b>link do perfil</b>: comece pela grátis e veja a completa.",
+           "say": "No link do perfil você começa pela grátis e vê a completa."},
+}

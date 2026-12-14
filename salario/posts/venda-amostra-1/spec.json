@@ -1,0 +1,44 @@
+{
+ "id": "venda-amostra-1",
+ "formato": "v3",
+ "venda": true,
+ "pilar": "venda-planilha",
+ "nota": "1º vídeo de VENDA (regra 3 dá, 1 pede; laudo de 11/12/2026). Telas reais da Planilha Salário Organizado com os valores de exemplo que vêm nela. AMOSTRA: só publicar com OK do Eduardo.",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-06-insonia.jpg",
+   "value": "mai/2028",
+   "value_label": "livre das dívidas em",
+   "tone": "green",
+   "title": "Em que mês <em>você</em> sai das dívidas?",
+   "say": "Em que mês você sai das dívidas? Essa planilha te diz."
+  },
+  {
+   "type": "print",
+   "img": "prints/dividas-lista.jpg",
+   "label": "Passo 1",
+   "title": "Você lista cada dívida",
+   "say": "Você lista cada dívida, quanto deve e os juros."
+  },
+  {
+   "type": "print",
+   "img": "prints/painel-kpis.jpg",
+   "label": "Passo 2",
+   "title": "Ela mostra a ordem e <em>o mês</em>",
+   "say": "Ela mostra a ordem certa de pagar e o mês em que você fica livre."
+  },
+  {
+   "type": "cta",
+   "title": "Planilha completa: <em>R$&nbsp;27</em>, pagamento único",
+   "say": "Custa vinte e sete reais, pagamento único.",
+   "show": "Custa R$ 27, pagamento único."
+  }
+ ],
+ "captions": {
+  "ig": "Em que mês você sai das dívidas? 📅\n\nA Planilha Salário Organizado faz a conta por você:\n1️⃣ Você lista cada dívida (quanto deve e os juros)\n2️⃣ Ela mostra a ordem certa de pagar e o mês em que você fica livre\n\nNo vídeo, a tela real da planilha com os valores de exemplo que vêm nela. Com os seus números, o mês muda.\n\nCusta R$ 27, pagamento único. Quer testar antes? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 A completa está em salarioorganizado.netlify.app\n\n#organizacaofinanceira #dividas #financaspessoais #planilha #educacaofinanceira",
+  "tt": "Em que mês você sai das dívidas? 📅 A Planilha Salário Organizado pega cada dívida (quanto deve e os juros), mostra a ordem certa de pagar e o mês em que você fica livre. Na tela, os valores de exemplo que vêm nela. R$ 27, pagamento único. 📸 Tira print: salarioorganizado.netlify.app (digite no navegador) ➕ Segue para mais contas reais #dividas #organizacaofinanceira #financaspessoais #planilha",
+  "yt_title": "Em que mês você sai das dívidas? A planilha diz #shorts",
+  "yt_desc": "A Planilha Salário Organizado pega cada dívida (quanto deve e os juros), mostra a ordem certa de pagar e o mês em que você fica livre. No vídeo, a tela real com os valores de exemplo que vêm na planilha.\n\nPlanilha completa (R$ 27, pagamento único): https://salarioorganizado.netlify.app/?utm_source=youtube&utm_medium=shorts&utm_content=venda-amostra-1\nMini-planilha grátis: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #dividas #planilha"
+ }
+}
