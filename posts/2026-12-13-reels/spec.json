@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "series": "reels",
+  "series_name": "Reels da Noite",
+  "title": "Qual palavra sua ainda dói em alguém?",
+  "slides": [],
+  "reel": {
+    "image": "img/foto.jpg",
+    "focus": "center 35%",
+    "scene_seconds": 3.0,
+    "last_seconds": 4.2,
+    "cover_scene": 0,
+    "frames": [
+      {"kicker": "REELS DA NOITE", "text": "Qual palavra sua <em>ainda dói</em> em alguém?"},
+      {"kicker": "SEJA HONESTO", "text": "Um grito com o filho. Uma ironia com a esposa. <em>Um “tanto faz”</em>."},
+      {"kicker": "O PROBLEMA", "text": "Você esqueceu. <em>Quem ouviu, não</em>."},
+      {"kicker": "MATEUS 12:36 · ARA", "text": "“Digo-vos que de toda palavra frívola que proferirem os homens, <em>dela darão conta no Dia do Juízo</em>…”"},
+      {"kicker": "PROVÉRBIOS 15:4 · ARA", "text": "“A língua serena é árvore de vida, <em>mas a perversa quebranta o espírito</em>.”"},
+      {"kicker": "HOJE AINDA DÁ", "text": "Antes de dormir, <em>peça perdão</em> por uma palavra."},
+      {"kicker": "FORJA DA ALMA", "text": "Homem não nasce pronto. <em>É forjado</em>.", "cta": "Siga @forjadaalma.oficial"}
+    ],
+    "caption": "Qual palavra sua ainda dói em alguém?\n\nVocê esqueceu. Quem ouviu, não.\n\nJesus disse que de toda palavra frívola daremos conta (Mt 12:36). \"A língua serena é árvore de vida\" (Pv 15:4).\n\nAntes de dormir, peça perdão por uma palavra.\n\nEnvie para um irmão.\n\n#homemdedeus #homemcristao #familiacrista #perdao #forjadaalma #biblia",
+    "caption_facebook": "Qual palavra sua ainda dói em alguém? Um grito com o filho, uma ironia com a esposa, um \"tanto faz\" na hora em que alguém precisava de você. A gente esquece rápido. Quem ouviu, não.\n\nJesus levou isso a sério: \"Digo-vos que de toda palavra frívola que proferirem os homens, dela darão conta no Dia do Juízo\" (Mateus 12:36). E Provérbios mostra o peso que nossa boca tem dentro de casa: \"A língua serena é árvore de vida, mas a perversa quebranta o espírito\" (Provérbios 15:4).\n\nO homem forjado por Deus não finge que não falou. Ele volta, olha nos olhos e pede perdão. Hoje ainda dá tempo: antes de dormir, conserte uma palavra.\n\n#homemcristao #forjadaalma #familiacrista",
+    "caption_tiktok": "Qual palavra sua ainda dói em alguém? Mateus 12:36 e Provérbios 15:4. #biblia #homemcristao #familiacrista #forjadaalma"
+  }
+}
