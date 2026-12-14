@@ -43,7 +43,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-12-13 · Hernandes Dias Lopes · Você tem dedicado seu melhor tempo à sua família? O lar como tesouro que precisa de cuidado (16 mil curtidas) · https://www.instagram.com/reel/Dg0OuOwRhdK/ · 
 - 2026-12-13 · Hernandes Dias Lopes · Gente precisa de Deus, mas gente também precisa de gente: a família como oásis no deserto · https://www.instagram.com/p/DgsZFI5DFiA/ · 
 - 2026-12-13 · Hernandes Dias Lopes · Nossas palavras nos julgarão (Mt 12:36-37): cuidado com o que o homem fala em casa e no trabalho · https://www.instagram.com/p/Dg18xUnAfP9/ · 
-- 2026-12-13 · Augustus Nicodemus · Perguntas práticas de consciência ("é pecado assistir...?"): bom formato para Mito x Verdade sobre entretenimento · https://www.instagram.com/reel/Dg3AmE4Bi8o/ · 
+- 2026-12-13 · Augustus Nicodemus · Perguntas práticas de consciência ("é pecado assistir...?"): bom formato para Mito x Verdade sobre entretenimento · https://www.instagram.com/reel/Dg3AmE4Bi8o/ ·  → usada 2026-12-14 (reels)
 - 2026-12-13 · Augustus Nicodemus · Deus castiga os filhos pelos pecados dos pais? (Ez 18:20; continuação do Reels "Que pai você teve?" de 12/12) · https://www.instagram.com/reel/DgtM0A1xX4U/ · 
 - 2026-12-13 · Natanael Knabben · A viúva e o azeite (2 Rs 4): o que você já tem em casa antes de pedir mais · https://www.instagram.com/reel/DgxX2evnIeF/ · 
 
