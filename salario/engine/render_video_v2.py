@@ -144,6 +144,10 @@ def _scene_html(s, k, cta):
         rows = "".join(f'<li class="st" data-i="{i}"><span>{html.escape(n)}</span><b>R$ {v:,}</b></li>'.replace(",", ".")
                        for i, (n, v) in enumerate(s["items"]))
         return f'<section class="scene" data-k="{k}"><div class="in"><h2>{s.get("cap","")}</h2><ol class="lst">{rows}</ol></div></section>'
+    if t == "print":  # tela real de um produto (sem selo de IA): {"img": "prints/x.png", "label", "title"}
+        lbl = f'<div class="lbl warm">{s.get("label","")}</div>' if s.get("label") else ""
+        return (f'<section class="scene print" data-k="{k}"><div class="in">{lbl}<h2 class="pt">{s.get("title","")}</h2>'
+                f'<img class="shot" src="{s.get("img_uri","")}"><div class="src">{s.get("note","Tela real · valores de exemplo")}</div></div></section>')
     if t == "cta":
         return f'''<section class="scene cta" data-k="{k}"><div class="in"><h2>{s.get("title","Quer fazer a sua conta?")}</h2>
 <div class="kw">{cta["kw"]}</div><p class="txt">{cta["line"]}</p><div class="down">↓</div></div></section>'''
@@ -199,6 +203,7 @@ ol{{list-style:none;margin-top:44px;display:flex;flex-direction:column;gap:24px}
 .st b{{color:{B.YELLOW}}} .lst .st{{justify-content:space-between}} .lst .st b{{font-family:'JetBrains Mono',monospace}}
 .st i{{flex:none;width:78px;height:78px;border-radius:50%;background:{B.YELLOW};color:{B.INK};font-style:normal;font-family:'JetBrains Mono',monospace;font-weight:800;font-size:40px;display:grid;place-items:center}}
 .kw{{display:inline-block;align-self:flex-start;background:{B.YELLOW};color:{B.INK};font-family:'JetBrains Mono',monospace;font-weight:800;font-size:120px;padding:18px 44px;border-radius:30px;margin:40px 0 16px;box-shadow:0 20px 60px rgba(0,0,0,.3)}}
+.print .pt{{font-size:66px;margin:8px 0 26px}} .shot{{display:block;width:100%;max-height:560px;object-fit:contain;object-position:left top;background:#fff;border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.5);border:6px solid #fff}}
 .cta .txt b{{color:#fff}} .cta .txt b.url{{display:inline-block;margin-top:14px;background:#fff;color:#0b5d46;padding:10px 18px;border-radius:14px;font-size:.92em;word-break:break-all}} .down{{font-size:120px;font-weight:800;margin-top:10px;color:{B.YELLOW}}}
 .top{{position:absolute;left:84px;right:84px;top:70px;z-index:6;display:flex;align-items:center;gap:20px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:38px}}
 .logo{{width:62px;height:62px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.14)}} .logo svg{{width:38px;height:38px}}
@@ -323,20 +328,27 @@ def speak_all(says, tmp):
     return out
 
 
+def cta_say(spec, variant):
+    """Fala final: CTA de venda (spec "venda": true) ou a da planilha grátis."""
+    if spec.get("venda"):
+        return B.CTA_VENDA[variant]["say"]
+    return CTA_SAY.get(variant, B.CTA[variant]["say"])
+
+
 def build_timeline(spec, variant, tmp):
     scenes, audios, t = [], [], 0.0
     says = []
     for s in spec["scenes"]:
         x = s.get("say", "")
         if s["type"] == "cta":
-            x = (x + " " + CTA_SAY.get(variant, B.CTA[variant]["say"])).strip()
+            x = (x + " " + cta_say(spec, variant)).strip()
         says.append(x)
     pre = speak_all(says, tmp) if os.environ.get("SO_TTS_POR_CENA") != "1" else None
     for k, s in enumerate(spec["scenes"]):
         say = s.get("say", "")
         show = s.get("show", say)
         if s["type"] == "cta":
-            extra = CTA_SAY.get(variant, B.CTA[variant]["say"])
+            extra = cta_say(spec, variant)
             say = (say + " " + extra).strip()
             show = (show + " " + extra).strip() if s.get("show") else say
         wav = (pre[k] if pre else speak(say)) if say else None
@@ -528,7 +540,13 @@ def render(spec_path, variants, name="video"):
             tmp = Path(td)
             tl, audios = build_timeline(spec, v, tmp)
             resolve_bg(spec, tl, folder, tmp)
-            page = tmp / "v.html"; page.write_text(build_html(spec, tl, B.CTA[v]))
+            for s in spec["scenes"]:
+                if s["type"] == "print":
+                    p = next((c for c in (folder / s["img"], ASSETS / s["img"]) if c.exists()), None)
+                    if not p:
+                        raise SystemExit(f"print {s['img']} não encontrado")
+                    s["img_uri"] = p.as_uri()
+            page = tmp / "v.html"; page.write_text(build_html(spec, tl, (B.CTA_VENDA if spec.get("venda") else B.CTA)[v]))
             fr = tmp / "f"; fr.mkdir()
             capture(page, fr, tl["total"])
             aud = tmp / "a.m4a"; build_audio(aud, tl, audios, spec.get("id", folder.name), tmp)
