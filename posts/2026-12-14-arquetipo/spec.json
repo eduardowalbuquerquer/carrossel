@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "series": "arquetipo",
+  "series_name": "Arquétipos Bíblicos",
+  "title": "Uzias: o homem que o sucesso derrubou",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 30%", "tag": "ARQUÉTIPOS BÍBLICOS", "big": true, "title": "Deus o fez forte. <em style=\"color:#E3B566\">O orgulho o derrubou</em>.", "body": "Uzias: o homem que o sucesso derrubou."},
+    {"layout": "text", "theme": "dark", "tag": "QUEM ERA ELE", "title": "Rei aos 16 anos. E começou bem.", "quote": {"text": "…nos dias em que buscou ao SENHOR, Deus o fez prosperar.", "ref": "2 Crônicas 26:5 · ARA"}, "body": "Venceu guerras, construiu torres, cavou poços, organizou um exército. Tudo dava certo."},
+    {"layout": "text", "theme": "light", "tag": "O SEGREDO", "title": "A força dele tinha origem.", "quote": {"text": "…porque foi maravilhosamente ajudado, até que se tornou forte.", "ref": "2 Crônicas 26:15 · ARA"}, "body": "Uzias era forte porque era ajudado. O perigo começa quando o homem esquece disso."},
+    {"layout": "text", "theme": "dark", "tag": "A VIRADA", "title": "O sucesso subiu à cabeça.", "quote": {"text": "Mas, havendo-se já fortificado, exaltou-se o seu coração para a sua própria ruína…", "ref": "2 Crônicas 26:16 · ARA"}, "body": "Entrou no templo para fazer o que só os sacerdotes podiam fazer. Foi advertido, se irou, e saiu de lá leproso."},
+    {"layout": "list", "theme": "light", "tag": "SINAIS DE UM UZIAS HOJE", "title": "Você reconhece algum?", "items": [
+      {"num": "01", "title": "Ora menos quando tudo vai bem", "desc": "Deus vira socorro de emergência, não fonte."},
+      {"num": "02", "title": "Acha que as regras são para os outros", "desc": "Cargo, salário ou fama viram licença."},
+      {"num": "03", "title": "Se irrita com correção", "desc": "Quem o adverte vira inimigo."},
+      {"num": "04", "title": "Fala \"eu conquistei\"", "desc": "E esquece quem o ajudou a chegar."}
+    ]},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA HOJE", "title": "O maior perigo não é a crise. <em style=\"color:#E3B566\">É o topo</em>.", "quote": {"text": "Aquele, pois, que pensa estar em pé veja que não caia.", "ref": "1 Coríntios 10:12 · ARA"}, "body": "Se hoje tudo vai bem, agradeça, continue buscando a Deus e deixe alguém te corrigir."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Comente TESTE e descubra qual homem da Bíblia você é hoje."}
+  ],
+  "caption": "Uzias venceu tudo. \"Mas, havendo-se já fortificado, exaltou-se o seu coração para a sua própria ruína\" (2Cr 26:16).\n\nO maior perigo não é a crise. É o topo.\n\nComente TESTE e descubra qual homem da Bíblia você é hoje.\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#homemdedeus #masculinidadebiblica #homemcristao #humildade #forjadaalma #biblia #uzias",
+  "caption_facebook": "Uzias virou rei com 16 anos e começou bem. A Bíblia diz que \"nos dias em que buscou ao SENHOR, Deus o fez prosperar\" (2 Crônicas 26:5). Venceu guerras, construiu, organizou um exército, e sua fama se espalhou, \"porque foi maravilhosamente ajudado, até que se tornou forte\" (2 Crônicas 26:15).\n\nMas veio a virada: \"Mas, havendo-se já fortificado, exaltou-se o seu coração para a sua própria ruína\" (2 Crônicas 26:16). Ele invadiu o lugar que Deus não tinha dado a ele, se irou com quem o corrigiu e terminou a vida leproso e isolado.\n\nMuitos homens resistem à crise e caem no sucesso. Se hoje tudo vai bem, lembre: \"Aquele, pois, que pensa estar em pé veja que não caia\" (1 Coríntios 10:12).\n\nTeste grátis \"Qual homem da Bíblia você é hoje?\": link no perfil do Instagram @forjadaalma.oficial.\n\n#homemcristao #forjadaalma #humildade",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ CONHECE ESSE HOMEM", "text": "Deus o fez forte. <em>Ele esqueceu quem o ajudou</em>."},
+      {"kicker": "A BÍBLIA TEM O NOME DELE", "text": "O sucesso <em>subiu à cabeça</em>."},
+      {"kicker": "QUEM É ELE?", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Deus o fez forte. Ele esqueceu quem o ajudou. Quem é ele? O post completo está no perfil 👆\n\n#homemdedeus #forjadaalma #masculinidadebiblica #homemcristao",
+    "caption_facebook": "Deus o fez forte. Ele esqueceu quem o ajudou. Quem é ele? O post completo está na Página.\n\n#homemcristao #forjadaalma"
+  }
+}
