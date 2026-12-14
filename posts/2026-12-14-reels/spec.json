@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-14",
+  "series": "reels",
+  "series_name": "Reels da Noite",
+  "title": "Você assistiria isso com Jesus do seu lado?",
+  "slides": [],
+  "reel": {
+    "image": "img/foto.jpg",
+    "focus": "center 40%",
+    "scene_seconds": 3.0,
+    "last_seconds": 4.2,
+    "cover_scene": 0,
+    "frames": [
+      {"kicker": "REELS DA NOITE", "text": "Você assistiria isso <em>com Jesus do seu lado</em>?"},
+      {"kicker": "SEJA HONESTO", "text": "A série. O vídeo. A piada. <em>O que entrou hoje?</em>"},
+      {"kicker": "O PROBLEMA", "text": "O que diverte você <em>também forma você</em>."},
+      {"kicker": "SALMOS 101:3 · ARA", "text": "“Não porei coisa injusta <em>diante dos meus olhos</em>…”"},
+      {"kicker": "1 CORÍNTIOS 10:31 · ARA", "text": "“…fazei tudo <em>para a glória de Deus</em>.”"},
+      {"kicker": "A DECISÃO", "text": "Se precisa esconder, <em>você já sabe a resposta</em>."},
+      {"kicker": "FORJA DA ALMA", "text": "Homem não nasce pronto. <em>É forjado</em>.", "cta": "Siga @forjadaalma.oficial"}
+    ],
+    "caption": "Você assistiria isso com Jesus do seu lado?\n\nO que diverte você também forma você.\n\n\"Não porei coisa injusta diante dos meus olhos\" (Sl 101:3). \"Fazei tudo para a glória de Deus\" (1Co 10:31).\n\nSe precisa esconder, você já sabe a resposta.\n\nEnvie para um irmão.\n\n#homemdedeus #homemcristao #pureza #santidade #forjadaalma #biblia",
+    "caption_facebook": "Você assistiria isso com Jesus do seu lado? A série da noite, o vídeo que apareceu no feed, a piada que todo mundo compartilhou. A gente acha que é só passatempo, mas o que diverte você também forma você.\n\nDavi fez uma decisão firme: \"Não porei coisa injusta diante dos meus olhos\" (Salmos 101:3). E Paulo dá a régua para tudo, inclusive para o controle remoto: \"Portanto, quer comais, quer bebais ou façais outra coisa qualquer, fazei tudo para a glória de Deus\" (1 Coríntios 10:31).\n\nNão é sobre viver com medo de tudo. É sobre não deixar qualquer coisa moldar o seu coração. Se você precisa esconder o que está assistindo, já sabe a resposta.\n\n#homemcristao #forjadaalma #santidade",
+    "caption_tiktok": "Você assistiria isso com Jesus do seu lado? Salmos 101:3 e 1 Coríntios 10:31. #biblia #homemcristao #santidade #forjadaalma"
+  }
+}
