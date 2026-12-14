@@ -1,0 +1,67 @@
+{
+ "id": "plano-2000-13-parte9",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 9)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-08-salario-caiu.jpg",
+   "notif": {
+    "app": "Conta digital",
+    "title": "13º salário: 2ª parcela",
+    "msg": "Valor: <b>R$ 844,31</b>",
+    "when": "agora"
+   },
+   "value": "R$ 844",
+   "value_label": "e não R$ 1.000",
+   "tone": "red",
+   "title": "13º de R$ 2.000: <em>o plano</em>",
+   "say": "Décimo terceiro de dois mil, parte nove. A segunda parcela é oitocentos e quarenta e quatro.",
+   "show": "13º de R$ 2.000, parte 9. A segunda parcela é R$ 844."
+  },
+  {
+   "type": "fact",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "label": "A Bíblia ensina",
+   "value": "A formiga",
+   "tone": "warm",
+   "text": "Em resumo: sem ninguém mandar, a formiga prepara a comida no verão e junta na colheita.",
+   "source": "Provérbios 6:6-8",
+   "say": "A formiga junta comida na colheita, sem ninguém mandar."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "cap": "2ª parcela: R$ 844",
+   "items": [
+    ["Contas de janeiro", 400],
+    ["Festas", 144],
+    ["Reserva", 300]
+   ],
+   "say": "O INSS do décimo terceiro inteiro sai agora. Contas de janeiro, quatrocentos. Festas, cento e quarenta e quatro. Reserva, trezentos.",
+   "show": "O INSS do 13º inteiro sai agora. Contas de janeiro, R$ 400. Festas, R$ 144. Reserva, R$ 300."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Janeiro chega com <em>R$ 400 já guardados</em>.",
+   "say": "Janeiro chega com as contas guardadas. Qual salário eu faço amanhã? Comenta.",
+   "show": "Janeiro chega com as contas guardadas. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "13º de quem ganha R$ 2.000: o plano. Parte 9 💚👇\n\nEm Provérbios 6:6-8, a formiga, sem ninguém mandar, prepara a comida no verão e junta na colheita. O 13º é a nossa colheita do ano.\n\nA conta de um salário de R$ 2.000:\n• 1ª parcela (até 30/11): R$ 1.000, sem desconto\n• 2ª parcela (até 20/12): R$ 1.000 menos o INSS do 13º inteiro (R$ 155,69 pela tabela de 2026) = R$ 844,31\n\nO plano para os R$ 844:\n• Contas de janeiro (IPTU, material, matrícula): R$ 400\n• Festas: R$ 144\n• Reserva: R$ 300\n\nAssim janeiro chega com as contas já guardadas.\n\nQual salário eu faço na Parte 10? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem ganha R$ 2.000.\n\n(Cenário de exemplo, para quem trabalhou o ano inteiro. Prazo da 2ª parcela: Lei 4.749/1965, art. 1º. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #decimoterceiro #salario #dinheiro",
+  "tt": "13º de quem ganha R$ 2.000: o plano. Parte 9 💚 Em Provérbios 6:6-8, a formiga junta comida na colheita, sem ninguém mandar. A 2ª parcela do 13º (até 20/12) é R$ 1.000 menos o INSS do 13º inteiro (R$ 155,69 pela tabela de 2026) = R$ 844. Plano: contas de janeiro R$ 400, festas R$ 144, reserva R$ 300 (cenário de exemplo). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 10! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #decimoterceiro #salario #dinheiro",
+  "yt_title": "13º de quem ganha R$ 2.000: o plano (Parte 9) #shorts",
+  "yt_desc": "Parte 9 da série \"Salário de R$ X: o plano\". Provérbios 6:6-8: a formiga, sem ninguém mandar, prepara a comida no verão e junta na colheita. Salário de R$ 2.000: a 1ª parcela do 13º (até 30/11) é R$ 1.000; a 2ª (até 20/12, Lei 4.749/1965) é R$ 1.000 menos o INSS do 13º inteiro (R$ 155,69 pela tabela de 2026) = R$ 844,31. Plano: contas de janeiro R$ 400, festas R$ 144, reserva R$ 300. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #decimoterceiro",
+  "pin_title": "Décimo terceiro: o plano de quem ganha R$ 2.000",
+  "pin": "Por que a 2ª parcela do 13º de um salário de R$ 2.000 é R$ 844 e não R$ 1.000, e como dividir: contas de janeiro, festas e reserva. Descubra no site como montar o seu plano, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "13º de R$ 2.000: <em>por que vem R$ 844?</em>",
+  "value": "R$ 844",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
