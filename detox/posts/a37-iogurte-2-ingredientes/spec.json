@@ -1,0 +1,59 @@
+{
+ "id": "a37-iogurte-2-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-02-iogurte-acucar.jpg",
+   "value": "2 ingredientes",
+   "value_label": "é tudo que o iogurte natural tem",
+   "tone": "red",
+   "title": "Iogurte de fruta? <em>Vira o pote.</em>",
+   "say": "Iogurte natural de verdade tem só dois ingredientes.",
+   "show": "Iogurte natural de verdade tem só 2 ingredientes."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "No mercado",
+   "items": [
+    "Só <b>leite e fermento</b>",
+    "Tem <b>açúcar</b>? Deixa lá"
+   ],
+   "say": "Na lista, só leite e fermento. Tem açúcar? Deixa na prateleira."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "Em casa",
+   "items": [
+    "<b>1 pote</b> de iogurte natural",
+    "<b>1 colher</b> de chia",
+    "Fruta picada por cima"
+   ],
+   "say": "Um pote de iogurte natural. Uma colher de chia. Fruta picada por cima.",
+   "show": "1 pote de iogurte natural. 1 colher de chia. Fruta picada por cima."
+  },
+  {
+   "type": "cta",
+   "title": "A fruta <em>adoça pra você</em>.",
+   "say": "A fruta adoça pra você."
+  }
+ ],
+ "captions": {
+  "tt": "Iogurte natural de verdade tem só 2 ingredientes: leite e fermento 🥄 Vira o pote antes de comprar. Em casa: 1 pote de iogurte natural, 1 colher de chia e fruta picada por cima. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Iogurte natural de verdade tem só 2 ingredientes: leite e fermento 🥄 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Iogurte natural de verdade tem só 2 ingredientes: leite e fermento 🥄 Em casa: 1 colher de chia e fruta picada por cima. Conteúdo educativo.",
+  "yt_title": "Iogurte natural: só 2 ingredientes (vira o pote) #shorts",
+  "yt_desc": "Iogurte natural de verdade tem só leite e fermento na lista de ingredientes. Em casa: 1 pote de iogurte natural, 1 colher de chia e fruta picada por cima. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Iogurte natural: só 2 ingredientes no rótulo",
+  "pin": "Iogurte natural tem só leite e fermento. Junte 1 colher de chia e fruta picada. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Seu iogurte <em>passa no teste?</em>",
+  "cta": "Veja e pegue as receitas grátis →",
+  "kicker": "Açúcar escondido",
+  "headline": "Iogurte natural",
+  "accent": "só 2 ingredientes"
+ }
+}
