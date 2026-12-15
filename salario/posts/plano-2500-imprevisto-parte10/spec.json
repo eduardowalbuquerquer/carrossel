@@ -1,0 +1,59 @@
+{
+ "id": "plano-2500-imprevisto-parte10",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 10)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-06-insonia.jpg",
+   "notif": {
+    "app": "Assistência técnica",
+    "title": "Orçamento do conserto",
+    "msg": "Valor: <b>R$ 900,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 300",
+   "value_label": "por mês, para o imprevisto",
+   "tone": "red",
+   "title": "Salário de R$ 2.500 e <em>o imprevisto</em>",
+   "say": "Dois mil e quinhentos e o imprevisto, parte dez. Trezentos por mês saem primeiro.",
+   "show": "R$ 2.500 e o imprevisto, parte 10. R$ 300 por mês saem primeiro."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "cap": "Sem INSS: R$ 2.299",
+   "items": [
+    ["Caixa do imprevisto", 300],
+    ["Aluguel", 800],
+    ["Contas e ônibus", 400],
+    ["Mercado", 550],
+    ["Sobra livre", 249]
+   ],
+   "say": "Sem o INSS, ficam dois mil duzentos e noventa e nove. Imprevisto, trezentos. Aluguel, oitocentos. Contas e ônibus, quatrocentos. Mercado, quinhentos e cinquenta. Sobram duzentos e quarenta e nove.",
+   "show": "Sem o INSS, ficam R$ 2.299. Imprevisto, R$ 300. Aluguel, R$ 800. Contas e ônibus, R$ 400. Mercado, R$ 550. Sobram R$ 249."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Em 3 meses, <em>R$ 900</em> à vista, sem cartão.",
+   "say": "Em três meses, novecentos guardados. O conserto sai à vista, sem cartão. Qual salário eu faço amanhã? Comenta.",
+   "show": "Em 3 meses, R$ 900 guardados. O conserto sai à vista, sem cartão. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 2.500 e o imprevisto: o plano. Parte 10 💚👇\n\nGeladeira, dentista, conserto da moto: o imprevisto sempre chega. Sem dinheiro guardado, ele vai para o cartão e vira juros.\n\nSalário de R$ 2.500. Sem o INSS (R$ 200,69 pela tabela de 2026), ficam R$ 2.299. O plano do mês:\n• Caixa do imprevisto, no dia do pagamento: R$ 300\n• Aluguel: R$ 800\n• Luz, água, gás e ônibus: R$ 400\n• Mercado: R$ 550\n• Sobra livre: R$ 249\n\nEm 3 meses, são R$ 900 guardados: um conserto desse tamanho sai à vista, sem parcelar e sem juros.\n\nQual salário eu faço na Parte 11? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem já pagou um imprevisto no cartão.\n\n(Cenário de exemplo. INSS pela tabela de 2026; até R$ 5.000 não há desconto de imposto de renda em 2026.)\n\n#organizacaofinanceira #financaspessoais #reservadeemergencia #salario #dinheiro",
+  "tt": "Salário de R$ 2.500 e o imprevisto: o plano. Parte 10 💚 Sem o INSS ficam R$ 2.299: R$ 300 para o caixa do imprevisto no dia do pagamento, aluguel R$ 800, contas e ônibus R$ 400, mercado R$ 550, sobram R$ 249 (cenário de exemplo; INSS pela tabela de 2026). Em 3 meses, R$ 900 guardados: o conserto sai à vista, sem cartão e sem juros. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 11! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #reservadeemergencia #salario #dinheiro",
+  "yt_title": "Salário de R$ 2.500 e o imprevisto (Parte 10) #shorts",
+  "yt_desc": "Parte 10 da série \"Salário de R$ X: o plano\". Salário de R$ 2.500: sem o INSS (R$ 200,69 pela tabela de 2026) ficam R$ 2.299. Caixa do imprevisto de R$ 300 no dia do pagamento, aluguel R$ 800, luz, água, gás e ônibus R$ 400, mercado R$ 550, sobram R$ 249 livres. Em 3 meses, R$ 900 guardados: o conserto sai à vista, sem cartão e sem juros. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Reserva de emergência: o plano do salário de R$ 2.500",
+  "pin": "Plano de um salário de R$ 2.500, num cenário de exemplo: R$ 300 por mês para o imprevisto, contas, mercado e o que sobra. Descubra no site como montar o seu plano, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "O conserto de R$ 900: <em>cartão ou à vista?</em>",
+  "value": "R$ 300",
+  "label": "por mês, num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
