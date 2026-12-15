@@ -1,0 +1,50 @@
+{
+ "id": "a38-ovos-espinafre-4-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-20-cafe-manha-ovos.jpg",
+   "value": "4 ingredientes",
+   "value_label": "sem açúcar, em 5 minutos",
+   "tone": "green",
+   "title": "Café da manhã <em>salgado</em>.",
+   "say": "Ovos com espinafre: quatro ingredientes, sem açúcar.",
+   "show": "Ovos com espinafre: 4 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "Na frigideira",
+   "items": [
+    "<b>2 ovos</b> batidos com sal e pimenta",
+    "<b>1 colher de chá</b> de azeite",
+    "<b>Espinafre</b> e tomate-cereja, 1 a 2 min",
+    "Junte os ovos e <b>mexa devagar</b>"
+   ],
+   "say": "Bata dois ovos com sal e pimenta. Uma colher de chá de azeite em fogo médio. Espinafre e tomate-cereja por um a dois minutos. Junte os ovos e mexa devagar.",
+   "show": "Bata 2 ovos com sal e pimenta. 1 colher de chá de azeite em fogo médio. Espinafre e tomate-cereja por 1 a 2 minutos. Junte os ovos e mexa devagar."
+  },
+  {
+   "type": "cta",
+   "title": "Comece o dia <em>no salgado</em>.",
+   "say": "Comece o dia no salgado."
+  }
+ ],
+ "captions": {
+  "tt": "Ovos mexidos com espinafre: 4 ingredientes e zero açúcar 🍳 Bata 2 ovos com sal e pimenta, aqueça 1 colher de chá de azeite em fogo médio, refogue espinafre e tomate-cereja por 1 a 2 minutos, junte os ovos e mexa devagar. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Ovos mexidos com espinafre: 4 ingredientes e zero açúcar 🍳 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Ovos mexidos com espinafre: 4 ingredientes e zero açúcar 🍳 2 ovos, 1 colher de chá de azeite, espinafre e tomate-cereja. Conteúdo educativo.",
+  "yt_title": "Ovos mexidos com espinafre: 4 ingredientes, sem açúcar #shorts",
+  "yt_desc": "Bata 2 ovos com sal e pimenta, aqueça 1 colher de chá de azeite em fogo médio, refogue espinafre e tomate-cereja por 1 a 2 minutos, junte os ovos e mexa devagar. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Ovos mexidos com espinafre: café da manhã sem açúcar",
+  "pin": "2 ovos, 1 colher de chá de azeite, espinafre e tomate-cereja. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Café da manhã <em>sem açúcar</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Café da manhã",
+  "headline": "Ovos com espinafre",
+  "accent": "4 ingredientes"
+ }
+}
