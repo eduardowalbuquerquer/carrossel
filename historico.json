@@ -2067,5 +2067,22 @@
       "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130520527506150",
       "facebook_reel": "https://www.facebook.com/reel/1930141415095889"
     }
+  },
+  {
+    "data": "2026-12-15",
+    "serie": "reels",
+    "titulo": "Vai prometer de novo o que não cumpriu este ano?",
+    "tema": "promessas de ano novo / votos a Deus / obediência pequena hoje",
+    "versiculos": [
+      "Eclesiastes 5:4",
+      "Eclesiastes 5:5"
+    ],
+    "foto": null,
+    "formato": "reels 6 quadros só texto, TESTE",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dg_C9cEpfjC/",
+      "facebook": "https://www.facebook.com/reel/1248260020964812",
+      "tiktok": "FALHOU: Buffer 401 Access token is not valid"
+    }
   }
 ]
