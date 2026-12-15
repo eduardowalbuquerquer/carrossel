@@ -1691,6 +1691,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7719172347315506438"
     }
    }
+  },
+  {
+   "dia": 51,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-2500-imprevisto-parte10",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 10: salário R$ 2.500 e o imprevisto (INSS 2026 R$ 200,69, líquido R$ 2.299): caixa do imprevisto R$ 300 primeiro, aluguel 800, contas e ônibus 400, mercado 550, sobra 249; em 3 meses R$ 900 pagam o conserto à vista (notif 'Orçamento do conserto R$ 900') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 15/12; --so tt,yt,ig. IG 24,5 s, TT 25,4 s, YT 24,4 s. Sem versículo (próximo na Parte 12). Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 11 R$ 3.000 com outro ângulo (dívida/cartão).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-15T12:30-03:00",
+    "links": {
+     "ig_id": "17901025827418095",
+     "ig_link": "https://www.instagram.com/reel/Dg-Sv-Ssdp2/",
+     "yt_id": "97CZzOBtrDk",
+     "yt_link": "https://youtube.com/shorts/97CZzOBtrDk",
+     "tt_id": "6b21552d8829b86a3c07de9e",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7719544870595022088"
+    }
+   }
   }
  ]
 }
