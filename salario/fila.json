@@ -1711,6 +1711,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7719544870595022088"
     }
    }
+  },
+  {
+   "dia": 54,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-3000-divida-parte11",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 11: salário R$ 3.000 com acordo de dívida (INSS 2026 R$ 248,60, líquido R$ 2.751): parcela do acordo R$ 280 primeiro (10x), aluguel 900, contas e ônibus 450, mercado 650, sobra 471; em 10 meses os R$ 280 viram reserva (notif 'Acordo fechado: parcela 1 de 10') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 18/12 (16 e 17/12 ficaram sem v1 do Salário, dias 52-53 vazios); --so tt,yt,ig. IG 26,5 s, TT 25,0 s, YT 25,8 s. Sem versículo (próximo na Parte 12). Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 12 R$ 3.500 com princípio bíblico.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-18T12:40-03:00",
+    "links": {
+     "ig_id": "18460191835120801",
+     "ig_link": "https://www.instagram.com/reel/DhGAppEvX77/",
+     "yt_id": "o-2Tt2jEYck",
+     "yt_link": "https://youtube.com/shorts/o-2Tt2jEYck",
+     "tt_id": "6b2548b1409cda5916673f49",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7720657018675023156"
+    }
+   }
   }
  ]
 }
