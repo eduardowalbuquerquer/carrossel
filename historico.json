@@ -2101,5 +2101,24 @@
       "facebook": "https://www.facebook.com/reel/1202648218797499",
       "tiktok": "FALHOU: Buffer 401 Access token is not valid"
     }
+  },
+  {
+    "data": "2026-12-18",
+    "serie": "manual",
+    "titulo": "Como passar pela ceia de Natal sem brigar",
+    "tema": "pacificador na ceia / conflito familiar / falar com sal",
+    "versiculos": [
+      "Mateus 5:9",
+      "Colossenses 4:6",
+      "Provérbios 17:14"
+    ],
+    "foto": "pixabay:5041357",
+    "formato": "carrossel 6 slides (capa com foto) + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DhFsSO6FS8Z/",
+      "instagram_reel": "https://www.instagram.com/reel/DhFsUGRth5n/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122131266063506150",
+      "facebook_reel": "https://www.facebook.com/reel/5691297144428103"
+    }
   }
 ]
