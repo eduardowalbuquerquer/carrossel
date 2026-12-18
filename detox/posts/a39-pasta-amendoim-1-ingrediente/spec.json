@@ -1,0 +1,50 @@
+{
+ "id": "a39-pasta-amendoim-1-ingrediente",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "value": "1 ingrediente",
+   "value_label": "na lista: amendoim",
+   "tone": "red",
+   "title": "Pasta de amendoim <em>tem açúcar?</em>",
+   "say": "Pasta de amendoim boa tem um ingrediente: amendoim.",
+   "show": "Pasta de amendoim boa tem 1 ingrediente: amendoim."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "Vira o pote",
+   "items": [
+    "Leia a <b>lista de ingredientes</b>",
+    "Só <b>amendoim</b>, ou amendoim e sal",
+    "Tem <b>açúcar</b>? Volta pra prateleira",
+    "Lanche: <b>maçã</b> + 1 colher"
+   ],
+   "say": "Vire o pote e leia a lista. Só amendoim, ou amendoim e sal. Tem açúcar? Volta pra prateleira. Lanche: maçã em fatias com uma colher.",
+   "show": "Vire o pote e leia a lista. Só amendoim, ou amendoim e sal. Tem açúcar? Volta pra prateleira. Lanche: maçã em fatias com 1 colher."
+  },
+  {
+   "type": "cta",
+   "title": "Leia antes <em>de comprar</em>.",
+   "say": "Leia antes de comprar."
+  }
+ ],
+ "captions": {
+  "tt": "Pasta de amendoim boa tem 1 ingrediente: amendoim 🥜 Vire o pote e leia a lista: só amendoim, ou amendoim e sal. Tem açúcar? Volta pra prateleira. Lanche pronto: maçã em fatias com 1 colher. Comenta se a sua passa no teste 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Pasta de amendoim boa tem 1 ingrediente: amendoim 🥜 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Pasta de amendoim boa tem 1 ingrediente: amendoim 🥜 Vire o pote e leia a lista: só amendoim, ou amendoim e sal. Conteúdo educativo.",
+  "yt_title": "Pasta de amendoim tem açúcar? Leia a lista #shorts",
+  "yt_desc": "Pasta de amendoim boa tem 1 ingrediente: amendoim (ou amendoim e sal). Se a lista tiver açúcar, volta pra prateleira. Lanche: maçã em fatias com 1 colher. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Pasta de amendoim sem açúcar: como ler o rótulo",
+  "pin": "Pasta de amendoim boa tem só amendoim (e sal) na lista. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Pasta de amendoim <em>tem açúcar?</em>",
+  "cta": "Veja e pegue as receitas grátis →",
+  "kicker": "Açúcar escondido",
+  "headline": "Pasta de amendoim",
+  "accent": "1 ingrediente"
+ }
+}
