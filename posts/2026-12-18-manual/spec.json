@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-18",
+  "series": "manual",
+  "series_name": "Manual do Homem",
+  "title": "Como passar pela ceia de Natal sem brigar",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 45%", "tag": "MANUAL DO HOMEM", "big": true, "title": "A ceia vai ter política, cunhado e indireta. <em style=\"color:#E3B566\">Vá preparado</em>.", "body": "4 regras para sair da ceia em paz. Salve →"},
+    {"layout": "text", "theme": "dark", "tag": "A MISSÃO", "title": "Você não vai à ceia para ganhar discussão. <em style=\"color:#E3B566\">Vai para fazer paz</em>.",
+      "quote": {"text": "Bem-aventurados os pacificadores, porque serão chamados filhos de Deus.", "ref": "Mateus 5:9 · ARA"},
+      "body": "O homem de Deus entra na casa como embaixador de Cristo, não como juiz da família."},
+    {"layout": "list", "theme": "light", "tag": "AS 4 REGRAS", "title": "Leve na cabeça", "items": [
+      {"num": "01", "title": "Chegue orado", "desc": "Ore no carro pela família, pelo nome."},
+      {"num": "02", "title": "Escolha suas batalhas", "desc": "Nem toda provocação merece resposta."},
+      {"num": "03", "title": "Fale com sal", "desc": "Verdade sem deboche, firmeza sem grito."},
+      {"num": "04", "title": "Saia cedo da briga", "desc": "Mude de assunto ou vá ajudar na cozinha."}
+    ]},
+    {"layout": "text", "theme": "dark", "tag": "A RESPOSTA CERTA", "title": "Antes de rebater, <em style=\"color:#E3B566\">tempere</em>.",
+      "quote": {"text": "A vossa palavra seja sempre agradável, temperada com sal, para saberdes como deveis responder a cada um.", "ref": "Colossenses 4:6 · ARA"},
+      "body": "Você não precisa concordar com tudo. Precisa responder de um jeito que aponte para Cristo."},
+    {"layout": "text", "theme": "light", "tag": "QUANDO ESQUENTAR", "title": "Feche a represa <em style=\"color:#C8892C\">enquanto é pequena</em>.",
+      "quote": {"text": "Como o abrir-se da represa, assim é o começo da contenda; desiste, pois, antes que haja rixas.", "ref": "Provérbios 17:14 · ARA"},
+      "body": "Sair de uma discussão não é fraqueza. É domínio próprio. A conversa séria pode ficar para outro dia, a sós."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Qual regra vai ser mais difícil para você? Comente o número."}
+  ],
+  "caption": "A ceia vai ter política, cunhado e indireta. Vá preparado.\n\n1. Chegue orado\n2. Escolha suas batalhas\n3. Fale com sal (Cl 4:6)\n4. Saia cedo da briga (Pv 17:14)\n\n\"Bem-aventurados os pacificadores\" (Mt 5:9).\n\nSalve e envie para um irmão.\n\n#homemdedeus #homemcristao #natal #familia #forjadaalma #biblia #paz",
+  "caption_facebook": "Toda ceia de Natal tem aquele momento: alguém fala de política, o cunhado solta uma indireta, um assunto antigo volta à mesa. E muito homem cristão sai da festa com a consciência pesada por ter perdido a cabeça.\n\nVocê não vai à ceia para ganhar discussão. Vai para fazer paz: \"Bem-aventurados os pacificadores, porque serão chamados filhos de Deus\" (Mateus 5:9).\n\nQuatro regras simples: chegue orado, orando pela família no caminho. Escolha suas batalhas. Fale com sal: \"A vossa palavra seja sempre agradável, temperada com sal, para saberdes como deveis responder a cada um\" (Colossenses 4:6). E saia cedo da briga: \"Como o abrir-se da represa, assim é o começo da contenda; desiste, pois, antes que haja rixas\" (Provérbios 17:14).\n\nFirmeza na verdade não precisa de grito. Qual dessas regras vai ser mais difícil para você?\n\n#homemcristao #forjadaalma #natal",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "MANUAL DO HOMEM", "text": "A ceia vai ter política e indireta. <em>Vá preparado</em>."},
+      {"kicker": "4 REGRAS", "text": "Para sair da ceia <em>em paz</em>."},
+      {"kicker": "O MANUAL COMPLETO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "A ceia vai ter política e indireta. Vá preparado. As 4 regras estão no perfil 👆\n\n#homemdedeus #forjadaalma #natal #homemcristao",
+    "caption_facebook": "A ceia vai ter política e indireta. Vá preparado. As 4 regras estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
