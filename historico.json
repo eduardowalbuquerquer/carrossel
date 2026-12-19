@@ -2137,5 +2137,24 @@
       "facebook": "https://www.facebook.com/reel/1499194629010399",
       "tiktok": "FALHOU: Buffer 401 Access token is not valid"
     }
+  },
+  {
+    "data": "2026-12-19",
+    "serie": "cena",
+    "titulo": "Moisés: o homem que tinha desculpa para tudo",
+    "tema": "Moisés, chamado, desculpas, Deus vai junto",
+    "versiculos": [
+      "Êxodo 4:10",
+      "Êxodo 4:11",
+      "Êxodo 4:12"
+    ],
+    "foto": "pixabay:4944897",
+    "formato": "carrossel 5 slides (capa com foto) + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DhIRGD7Feo7/",
+      "instagram_reel": "https://www.instagram.com/reel/DhIRIPpP-o4/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122131550661506150",
+      "facebook_reel": "https://www.facebook.com/reel/1718136789894456"
+    }
   }
 ]
