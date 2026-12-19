@@ -1731,6 +1731,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7720657018675023156"
     }
    }
+  },
+  {
+   "dia": 55,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-3500-natal-parte12",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 12: salário R$ 3.500 no Natal (INSS 2026 R$ 308,60, líquido R$ 3.191), abre com Provérbios 22:7 (ARA 'o que toma emprestado é servo do que empresta'): presentes à vista com teto R$ 300 primeiro, aluguel 1.000, contas e ônibus 500, mercado 750, sobra 641; em janeiro zero parcela de Natal (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 19/12; --so tt,yt,ig. IG 24,9 s, TT 27,3 s, YT 21,1 s. Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 13 R$ 4.000 com outro ângulo (sem versículo; próximo versículo na Parte 15).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-19T12:35-03:00",
+    "links": {
+     "ig_id": "17918417664591496",
+     "ig_link": "https://www.instagram.com/reel/DhIlW6cx4vQ/",
+     "yt_id": "BdSL5246Ssg",
+     "yt_link": "https://youtube.com/shorts/BdSL5246Ssg",
+     "tt_id": "6b269a043f69accb1ccf136f",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7721027945468579078"
+    }
+   }
   }
  ]
 }
