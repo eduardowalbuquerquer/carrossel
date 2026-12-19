@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-19",
+  "series": "reels",
+  "series_name": "Reels da Noite",
+  "title": "Você é o mesmo homem no sábado à noite e no domingo de manhã?",
+  "slides": [],
+  "reel": {
+    "image": "img/foto.jpg",
+    "focus": "center 60%",
+    "scene_seconds": 3.0,
+    "last_seconds": 4.2,
+    "cover_scene": 0,
+    "frames": [
+      {"kicker": "REELS DA NOITE", "text": "Você é o mesmo homem <em>hoje à noite e amanhã no culto</em>?"},
+      {"kicker": "SEJA HONESTO", "text": "Uma conversa no bar. Outra na igreja. <em>Duas caras</em>."},
+      {"kicker": "TIAGO 1:8 · ARA", "text": "“…homem de ânimo dobre, <em>inconstante em todos os seus caminhos</em>.”"},
+      {"kicker": "SALMOS 15:1-2 · ARA", "text": "“Quem, SENHOR, habitará no teu tabernáculo? … <em>O que vive com integridade</em>…”"},
+      {"kicker": "A DECISÃO", "text": "Um homem só. <em>Em todo lugar</em>."},
+      {"kicker": "FORJA DA ALMA", "text": "Homem não nasce pronto. <em>É forjado</em>.", "cta": "Siga @forjadaalma.oficial"}
+    ],
+    "caption": "Você é o mesmo homem hoje à noite e amanhã no culto?\n\n\"…homem de ânimo dobre, inconstante em todos os seus caminhos\" (Tg 1:8). Quem habita com Deus é \"o que vive com integridade\" (Sl 15:2).\n\nUm homem só. Em todo lugar.\n\nEnvie para um irmão.\n\n#homemdedeus #homemcristao #integridade #carater #forjadaalma #biblia",
+    "caption_facebook": "Você é o mesmo homem no sábado à noite e no domingo de manhã? Muitos de nós temos uma conversa na roda de amigos e outra na igreja, um jeito no trabalho e outro em casa. Duas caras, e nenhuma paz.\n\nTiago chama isso de \"homem de ânimo dobre, inconstante em todos os seus caminhos\" (Tiago 1:8). E Davi pergunta quem pode morar perto de Deus: \"Quem, SENHOR, habitará no teu tabernáculo? Quem há de morar no teu santo monte? O que vive com integridade, e pratica a justiça, e, de coração, fala a verdade\" (Salmos 15:1-2).\n\nIntegridade é ser um homem só, em todo lugar. Onde você está sendo um homem diferente do que é no culto?\n\n#homemcristao #forjadaalma #integridade",
+    "caption_tiktok": "Você é o mesmo homem no sábado à noite e no domingo? Tiago 1:8 e Salmos 15:1-2. #biblia #homemcristao #integridade #forjadaalma"
+  }
+}
