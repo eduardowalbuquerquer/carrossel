@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-19",
+  "series": "cena",
+  "series_name": "Homens da Bíblia em 60s",
+  "title": "Moisés: o homem que tinha desculpa para tudo",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 45%", "tag": "HOMENS DA BÍBLIA EM 60S", "title": "Deus o chamou. <em style=\"color:#E3B566\">Ele respondeu com desculpas</em>.", "body": "Moisés: o homem que achava que não servia."},
+    {"layout": "text", "theme": "dark", "tag": "QUEM ERA ELE", "title": "Quarenta anos no deserto, cuidando de ovelhas.", "quote": {"text": "Então, disse Moisés ao SENHOR: Ah! Senhor! Eu nunca fui eloquente, nem outrora, nem depois que falaste a teu servo; pois sou pesado de boca e pesado de língua.", "ref": "Êxodo 4:10 · ARA"}, "body": "Tinha fugido do Egito, carregava um passado pesado e se achava a pessoa errada para a missão."},
+    {"layout": "text", "theme": "light", "tag": "A RESPOSTA DE DEUS", "title": "Deus não discutiu o currículo. Lembrou quem Ele é.", "quote": {"text": "Respondeu-lhe o SENHOR: Quem fez a boca do homem? Ou quem faz o mudo, ou o surdo, ou o que vê, ou o cego? Não sou eu, o SENHOR?", "ref": "Êxodo 4:11 · ARA"}, "body": "A fraqueza de Moisés não era surpresa para Deus. Foi Ele quem o fez."},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA HOJE", "title": "Deus não chama os prontos. <em style=\"color:#E3B566\">Vai junto com os chamados</em>.", "quote": {"text": "Vai, pois, agora, e eu serei com a tua boca e te ensinarei o que hás de falar.", "ref": "Êxodo 4:12 · ARA"}, "body": "Liderar a casa, falar de Cristo, assumir a responsabilidade: qual desculpa você ainda dá a Deus?"},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Todo sábado: um homem da Bíblia em 60 segundos.", "button": "Siga @forjadaalma.oficial", "sub": "Qual desculpa você precisa largar? Envie para um irmão."}
+  ],
+  "caption": "Deus chamou Moisés. Ele respondeu com desculpas: \"sou pesado de boca e pesado de língua\" (Êx 4:10).\n\nDeus respondeu: \"Vai, pois, agora, e eu serei com a tua boca\" (Êx 4:12).\n\nDeus não chama os prontos. Vai junto com os chamados.\n\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#moises #homensdabiblia #homemdedeus #homemcristao #chamado #forjadaalma #biblia",
+  "caption_facebook": "Moisés passou quarenta anos no deserto cuidando de ovelhas. Tinha fugido do Egito, carregava um passado pesado, e quando Deus o chamou para libertar o povo, ele respondeu com desculpas: \"Ah! Senhor! Eu nunca fui eloquente, nem outrora, nem depois que falaste a teu servo; pois sou pesado de boca e pesado de língua\" (Êxodo 4:10).\n\nDeus não discutiu o currículo de Moisés. Lembrou quem Ele mesmo é: \"Quem fez a boca do homem? (...) Não sou eu, o SENHOR?\" (Êxodo 4:11). E prometeu: \"Vai, pois, agora, e eu serei com a tua boca e te ensinarei o que hás de falar\" (Êxodo 4:12).\n\nTalvez você também tenha desculpas prontas para não liderar sua casa, não falar de Cristo, não assumir o que Deus te deu. Deus não chama os prontos. Ele vai junto com os chamados.\n\nQual desculpa você precisa largar? Conta aqui.\n\n#moises #homemcristao #forjadaalma",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "HOMENS DA BÍBLIA EM 60S", "text": "Deus o chamou. <em>Ele deu desculpas</em>."},
+      {"kicker": "MAS DEUS RESPONDEU", "text": "“…eu serei <em>com a tua boca</em>…”"},
+      {"kicker": "QUEM ERA ELE?", "text": "A história está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Deus o chamou. Ele deu desculpas. Quem era ele? O post completo está no perfil 👆\n\n#homensdabiblia #homemdedeus #forjadaalma #homemcristao",
+    "caption_facebook": "Deus o chamou. Ele deu desculpas. Quem era ele? A história está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
