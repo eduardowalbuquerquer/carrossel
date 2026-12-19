@@ -1,0 +1,69 @@
+{
+ "id": "plano-3500-natal-parte12",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 12)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-17-vitrine-tentacao.jpg",
+   "notif": {
+    "app": "Conta digital",
+    "title": "Salário depositado",
+    "msg": "Valor: <b>R$ 3.191,40</b>",
+    "when": "agora"
+   },
+   "value": "R$ 300",
+   "value_label": "de presentes, à vista",
+   "tone": "green",
+   "title": "Salário de R$ 3.500 no <em>Natal</em>",
+   "say": "Três mil e quinhentos no Natal, parte doze. Presentes: trezentos, à vista.",
+   "show": "R$ 3.500 no Natal, parte 12. Presentes: R$ 300, à vista."
+  },
+  {
+   "type": "fact",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "label": "A Bíblia ensina",
+   "value": "Emprestado",
+   "tone": "warm",
+   "text": "Em resumo: quem toma emprestado fica servo de quem empresta.",
+   "source": "Provérbios 22:7",
+   "say": "O que toma emprestado é servo do que empresta."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "cap": "Sem INSS: R$ 3.191",
+   "items": [
+    ["Presentes à vista", 300],
+    ["Aluguel", 1000],
+    ["Contas e ônibus", 500],
+    ["Mercado", 750],
+    ["Sobra livre", 641]
+   ],
+   "say": "Sem o INSS, ficam três mil cento e noventa e um. Presentes, trezentos. Aluguel, mil. Contas e ônibus, quinhentos. Mercado, setecentos e cinquenta. Sobram seiscentos e quarenta e um.",
+   "show": "Sem o INSS, ficam R$ 3.191. Presentes, R$ 300. Aluguel, R$ 1.000. Contas e ônibus, R$ 500. Mercado, R$ 750. Sobram R$ 641."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Em janeiro, <em>zero parcela</em> de Natal.",
+   "say": "Em janeiro, zero parcela de Natal. Qual salário eu faço amanhã? Comenta.",
+   "show": "Em janeiro, zero parcela de Natal. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 3.500 no Natal: o plano. Parte 12 🎄💚👇\n\nProvérbios 22:7 diz: \"o que toma emprestado é servo do que empresta\". Presente parcelado no cartão é isso: o Natal acaba e a parcela continua chegando em janeiro, fevereiro, março...\n\nSalário de R$ 3.500. Sem o INSS (R$ 308,60 pela tabela de 2026), ficam R$ 3.191. O plano do mês:\n• Presentes, à vista e com teto: R$ 300\n• Aluguel: R$ 1.000\n• Luz, água, gás e ônibus: R$ 500\n• Mercado (com a ceia): R$ 750\n• Sobra livre: R$ 641\n\nO teto dos presentes sai primeiro. Acabou o valor, acabaram as compras. Em janeiro, zero parcela de Natal.\n\nQual salário eu faço na Parte 13? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem ainda vai comprar presente.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #natal #salario #dinheiro",
+  "tt": "Salário de R$ 3.500 no Natal: o plano. Parte 12 🎄 Provérbios 22:7: o que toma emprestado é servo do que empresta. Sem o INSS (R$ 308,60) ficam R$ 3.191: presentes R$ 300 à vista, aluguel R$ 1.000, contas e ônibus R$ 500, mercado R$ 750, sobram R$ 641 (cenário de exemplo; INSS pela tabela de 2026). Em janeiro, zero parcela de Natal. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 13! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #natal #salario #dinheiro",
+  "yt_title": "Salário de R$ 3.500 no Natal (Parte 12) #shorts",
+  "yt_desc": "Parte 12 da série \"Salário de R$ X: o plano\". Provérbios 22:7: o que toma emprestado é servo do que empresta. Salário de R$ 3.500: sem o INSS (R$ 308,60 pela tabela de 2026) ficam R$ 3.191. Presentes à vista com teto de R$ 300, aluguel R$ 1.000, luz, água, gás e ônibus R$ 500, mercado R$ 750, sobram R$ 641 livres. Em janeiro, zero parcela de Natal. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Presentes de Natal sem dívida: o plano do salário de R$ 3.500",
+  "pin": "Plano de um salário de R$ 3.500 no Natal, num cenário de exemplo: teto de R$ 300 para presentes à vista, contas, mercado e o que sobra. Descubra no site como montar o seu plano, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Natal sem parcela: <em>quanto gastar?</em>",
+  "value": "R$ 300",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
