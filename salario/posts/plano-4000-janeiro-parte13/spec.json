@@ -1,0 +1,59 @@
+{
+ "id": "plano-4000-janeiro-parte13",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 13) #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-09-mae-conta-luz.jpg",
+   "notif": {
+    "app": "Lembrete",
+    "title": "Contas de janeiro chegando",
+    "msg": "Separar: <b>R$ 400,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 400",
+   "value_label": "para janeiro, antes de tudo",
+   "tone": "warm",
+   "title": "Salário de R$ 4.000 e as <em>contas de janeiro</em>",
+   "say": "Quatro mil e as contas de janeiro, parte treze. Quatrocentos saem primeiro.",
+   "show": "R$ 4.000 e as contas de janeiro, parte 13. R$ 400 saem primeiro."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "cap": "Sem INSS: R$ 3.631",
+   "items": [
+    ["Caixa de janeiro", 400],
+    ["Aluguel", 1100],
+    ["Contas e ônibus", 550],
+    ["Mercado", 850],
+    ["Sobra livre", 731]
+   ],
+   "say": "Sem o INSS, ficam três mil seiscentos e trinta e um. Caixa de janeiro, quatrocentos. Aluguel, mil e cem. Contas e ônibus, quinhentos e cinquenta. Mercado, oitocentos e cinquenta. Sobram setecentos e trinta e um.",
+   "show": "Sem o INSS, ficam R$ 3.631. Caixa de janeiro, R$ 400. Aluguel, R$ 1.100. Contas e ônibus, R$ 550. Mercado, R$ 850. Sobram R$ 731."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Material escolar e IPTU <em>sem cartão</em>.",
+   "say": "Janeiro chega, e o material escolar e o IPTU saem do caixa, sem cartão. Qual salário eu faço amanhã? Comenta.",
+   "show": "Janeiro chega, e o material escolar e o IPTU saem do caixa, sem cartão. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 4.000 e as contas de janeiro: o plano. Parte 13 📅💚👇\n\nJaneiro é o mês que mais aperta: material escolar, IPTU, IPVA, tudo junto. Quem não separa antes acaba pagando no cartão e começa o ano parcelado.\n\nSalário de R$ 4.000. Sem o INSS (R$ 368,60 pela tabela de 2026), ficam R$ 3.631. O plano do mês:\n• Caixa de janeiro (sai primeiro): R$ 400\n• Aluguel: R$ 1.100\n• Luz, água, gás e ônibus: R$ 550\n• Mercado: R$ 850\n• Sobra livre: R$ 731\n\nOs R$ 400 vão para uma conta separada antes de qualquer gasto. Janeiro chega, e o material escolar e o IPTU saem do caixa, sem cartão.\n\nQual salário eu faço na Parte 14? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vai ter material escolar para comprar.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #janeiro #salario #dinheiro",
+  "tt": "Salário de R$ 4.000 e as contas de janeiro: o plano. Parte 13 📅 Sem o INSS (R$ 368,60) ficam R$ 3.631: caixa de janeiro R$ 400 primeiro, aluguel R$ 1.100, contas e ônibus R$ 550, mercado R$ 850, sobram R$ 731 (cenário de exemplo; INSS pela tabela de 2026). Janeiro chega, e o material escolar e o IPTU saem do caixa, sem cartão. Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 14! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #janeiro #salario #dinheiro",
+  "yt_title": "Salário de R$ 4.000 e as contas de janeiro (Parte 13) #shorts",
+  "yt_desc": "Parte 13 da série \"Salário de R$ X: o plano\". Salário de R$ 4.000: sem o INSS (R$ 368,60 pela tabela de 2026) ficam R$ 3.631. Caixa de janeiro R$ 400 primeiro, aluguel R$ 1.100, luz, água, gás e ônibus R$ 550, mercado R$ 850, sobram R$ 731 livres. Janeiro chega, e o material escolar e o IPTU saem do caixa, sem cartão. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Contas de janeiro: o plano do salário de R$ 4.000",
+  "pin": "Plano de um salário de R$ 4.000 antes de janeiro, num cenário de exemplo: R$ 400 separados para material escolar e IPTU, contas, mercado e o que sobra. Descubra no site como montar o seu plano, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Janeiro sem cartão: <em>quanto separar?</em>",
+  "value": "R$ 400",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
