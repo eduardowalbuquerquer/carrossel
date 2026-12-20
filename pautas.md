@@ -46,6 +46,10 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-12-13 · Augustus Nicodemus · Perguntas práticas de consciência ("é pecado assistir...?"): bom formato para Mito x Verdade sobre entretenimento · https://www.instagram.com/reel/Dg3AmE4Bi8o/ ·  → usada 2026-12-14 (reels)
 - 2026-12-13 · Augustus Nicodemus · Deus castiga os filhos pelos pecados dos pais? (Ez 18:20; continuação do Reels "Que pai você teve?" de 12/12) · https://www.instagram.com/reel/DgtM0A1xX4U/ · 
 - 2026-12-13 · Natanael Knabben · A viúva e o azeite (2 Rs 4): o que você já tem em casa antes de pedir mais · https://www.instagram.com/reel/DgxX2evnIeF/ · 
+- 2026-12-20 · Adriano Propósito · O ladrão na cruz: sem tempo para nenhuma boa obra, ouviu "hoje estarás comigo no paraíso" (Lc 23:43): salvação pela graça, não por mérito (Mito x Verdade "preciso merecer") · https://www.instagram.com/adriano.proposito/ · 
+- 2026-12-20 · Hernandes Dias Lopes · Deus não faz remendos, faz vaso novo (Jr 18:4; Frase de Ferro ou Versículo) · https://www.instagram.com/hernandesdiaslopes/ · 
+- 2026-12-20 · Hernandes Dias Lopes · Honrar o homem de Deus mais velho (homenagem ao sogro de 92 anos): quem foi o seu exemplo de fé? (Lv 19:32; Pergunta ou Reels de noite forte) · https://www.instagram.com/hernandesdiaslopes/ · 
+- 2026-12-20 · Natanael Knabben · O meu trabalho é altar, não ídolo: quem não descansa transforma o trabalho em deus (descanso usado em 28/10; usar ângulo de idolatria) · https://www.instagram.com/reel/DhH6HVxCak4/ · 
 
 ## Aprendizados da semana (2026-10-18)
 1. Alcance ainda muito baixo (0 a 12 views por peça). Reels rendem 3 a 5x o feed; o Reels da Noite de 17/10 (trabalho) teve 8 views e o primeiro envio. Manter 2 Reels/dia e priorizar temas práticos do dia a dia do homem (trabalho, decisões).
@@ -91,3 +95,8 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 1. Capa de carrossel com foto funcionou: Mito de 09/12 (52 views, 1 salvamento, 1 envio) e Manual de 11/12 (37 views, 13 envios, recorde de envios) foram os melhores feeds desde o começo. Antes da mudança, os carrosséis ficavam entre 0 e 4. Manter capa com foto e frase curta; o Manual "salvável" (passos e perguntas) é o formato que mais gera envio.
 2. Reels perderam força: de 06 a 12/12, 8 dos 14 Reels tiveram 0 views e nenhum passou de 4, inclusive os de sábado e domingo com foto e os de terça e sexta com TESTE (0 comentários). Teasers das 9h também ficaram entre 0 e 4. O alcance hoje vem do feed; o Facebook segue sem nenhuma interação.
 3. Referências (97 posts): política de novo no topo (fora do escopo). No escopo, engajaram família e tempo do pai em casa (Hernandes, 16 mil), perguntas doutrinárias e de consciência com CTA "Comente X" (Augustus, 4 a 12 mil) e a série diária "Dia X de 31" (Natanael, 4 mil por vídeo).
+
+## Aprendizados da semana (2026-12-20)
+1. Carrossel com capa de foto virou o motor do alcance: Mito 09/12 (52 views), Cena 12/12 (42, 8 envios), Manual 18/12 (39, 1 salvamento, 2 envios), Manual 11/12 (37, 13 envios) e Arquétipo 14/12 (31). Os posts de 1 slide (Versículo 15/12: 3; Pergunta 13/12: 5; Frase 10/12: 0) ficaram para trás nesta quinzena. Manter capa com foto e o Manual "salvável"; nos dias de 1 slide, caprichar na frase e no pedido de envio.
+2. Vídeo segue fraco: o melhor Reels da Noite foi o de domingo 13/12 (21 views, 2 curtidas); os demais ficaram entre 0 e 6, e os teasers das 9h entre 0 e 5. Facebook: 0 reações em todos os Reels dos 14 dias. TikTok sem envio desde 15/12 porque a chave do Buffer (FA_BUFFER_KEY) expirou.
+3. Referências (106 posts): política e atualidades de novo no topo (fora do escopo). No escopo, engajaram o ladrão na cruz e a graça (Adriano, 7,7 mil), "Comente NATAL" para receber devocional (Augustus, 15 a 23 mil), a morte para quem está em Cristo (Augustus, 8 mil) e a série "Dia X de 31" (Natanael, 3 a 4 mil por vídeo, todo dia).
