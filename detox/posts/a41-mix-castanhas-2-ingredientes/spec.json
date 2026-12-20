@@ -1,0 +1,49 @@
+{
+ "id": "a41-mix-castanhas-2-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-17-pote-castanhas.jpg",
+   "value": "2 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Lanche pronto <em>em 1 pote</em>.",
+   "say": "Bateu a fome da tarde? Lanche de dois ingredientes, sem açúcar.",
+   "show": "Bateu a fome da tarde? Lanche de 2 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "No potinho",
+   "items": [
+    "Um punhado de <b>castanhas e nozes</b>",
+    "<b>Sem sal</b> e sem cobertura",
+    "Junte <b>frutas vermelhas</b>",
+    "Congeladas valem, <b>sem açúcar</b>"
+   ],
+   "say": "Um punhado de castanhas e nozes. Sem sal e sem cobertura. Junte morango, amora ou mirtilo. Congeladas valem, se forem sem açúcar."
+  },
+  {
+   "type": "cta",
+   "title": "Deixe o pote <em>na bolsa</em>.",
+   "say": "Deixe o pote na bolsa."
+  }
+ ],
+ "captions": {
+  "tt": "Lanche pronto em 1 pote, 2 ingredientes e sem açúcar 🥜🍓 Um punhado (cerca de 30 g) de castanhas e nozes sem sal e sem cobertura + morango, amora ou mirtilo. Congeladas também valem, desde que sem açúcar. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Lanche pronto em 1 pote, 2 ingredientes e sem açúcar 🥜🍓 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Lanche pronto em 1 pote, 2 ingredientes e sem açúcar 🥜🍓 Castanhas e nozes sem sal + frutas vermelhas. Conteúdo educativo.",
+  "yt_title": "Lanche sem açúcar: castanhas e frutas vermelhas #shorts",
+  "yt_desc": "Um punhado (cerca de 30 g) de castanhas e nozes sem sal e sem cobertura, com morango, amora ou mirtilo. Congeladas também valem, desde que sem açúcar. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Lanche sem açúcar: castanhas e frutas vermelhas no pote",
+  "pin": "Lanche sem açúcar com 2 ingredientes: castanhas e nozes sem sal + frutas vermelhas. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "O lanche que <em>cabe na bolsa</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Lanche sem açúcar",
+  "headline": "Mix de Castanhas",
+  "accent": "2 ingredientes"
+ }
+}
