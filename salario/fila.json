@@ -1751,6 +1751,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7721027945468579078"
     }
    }
+  },
+  {
+   "dia": 56,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-4000-janeiro-parte13",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 13: salário R$ 4.000 e as contas de janeiro (INSS 2026 R$ 368,60, líquido R$ 3.631): caixa de janeiro R$ 400 primeiro, aluguel 1.100, contas e ônibus 550, mercado 850, sobra 731; material escolar e IPTU saem do caixa, sem cartão (notif 'Contas de janeiro chegando') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 20/12; --so tt,yt,ig. IG 25,0 s, TT 27,5 s, YT 23,5 s. Sem versículo (próximo na Parte 15). Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 14 casal R$ 5.000 com outro ângulo.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-20T12:30-03:00",
+    "links": {
+     "ig_id": "17919554490657289",
+     "ig_link": "https://www.instagram.com/reel/DhLKIHGhpJ8/",
+     "yt_id": "t7IJXiTR9gU",
+     "yt_link": "https://youtube.com/shorts/t7IJXiTR9gU",
+     "tt_id": "6b27eb751ade8fa540a0c2bf",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7721398967946398982"
+    }
+   }
   }
  ]
 }
