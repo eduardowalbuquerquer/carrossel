@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "series": "pergunta",
+  "series_name": "Pergunta de Domingo",
+  "title": "Na sua casa, quem vai contar por que existe o Natal?",
+  "slides": [
+    {
+      "layout": "photo",
+      "image": "img/foto.jpg",
+      "focus": "60% 50%",
+      "tag": "PERGUNTA DE DOMINGO",
+      "big": true,
+      "title": "Na sua casa, quem vai contar <em style=\"color:#E3B566\">por que existe o Natal</em>?",
+      "body": "“…hoje vos nasceu, na cidade de Davi, o Salvador, que é Cristo, o Senhor.” Lucas 2:11 · ARA"
+    }
+  ],
+  "caption": "Ceia, presente, viagem. Tudo pronto para sexta.\n\nMas alguém na sua casa vai abrir a Bíblia e ler: \"hoje vos nasceu… o Salvador\" (Lc 2:11)?\n\nQuem vai contar por que existe o Natal? Responda 👇\n\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#homemdedeus #homemcristao #natal #paidefamilia #forjadaalma #biblia #fecrista",
+  "caption_facebook": "Faltam cinco dias para o Natal. A ceia está encomendada, os presentes estão quase todos comprados, a viagem está marcada. Mas tem uma pergunta que quase ninguém faz: na sua casa, quem vai contar por que existe o Natal?\n\nNa primeira noite, um anjo apareceu a pastores comuns e disse: \"hoje vos nasceu, na cidade de Davi, o Salvador, que é Cristo, o Senhor\" (Lucas 2:11). A notícia veio para gente simples, no meio do trabalho.\n\nHomem, não espere o pastor ou a igreja fazer isso por você. Antes da ceia, junte a família, abra Lucas 2, leia em voz alta e ore. São dez minutos que a sua casa pode lembrar para sempre.\n\nQuem vai ler Lucas 2 na sua casa este ano? Conta aqui.\n\n#homemcristao #forjadaalma #natal",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "PERGUNTA DE DOMINGO", "text": "A ceia está pronta. <em>E a Bíblia?</em>"},
+      {"kicker": "LUCAS 2:11", "text": "“…hoje vos nasceu… <em>o Salvador</em>…”"},
+      {"kicker": "SÓ UMA PERGUNTA", "text": "Ela está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "A ceia está pronta. E a Bíblia? A pergunta de hoje está no perfil 👆\n\n#homemdedeus #homemcristao #natal #forjadaalma",
+    "caption_facebook": "A ceia está pronta. E a Bíblia? A pergunta de hoje está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
