@@ -2194,5 +2194,25 @@
    "fb_reel_id": "1085480361220497",
    "fb_reel_link": "https://www.facebook.com/reel/1085480361220497"
   }
+ },
+ {
+  "data": "2026-12-20",
+  "serie": "reels",
+  "titulo": "Você acha que precisa merecer o perdão de Deus?",
+  "tema": "o ladrão na cruz: salvação pela graça, não por mérito",
+  "versiculos": [
+   "Lucas 23:42",
+   "Lucas 23:43",
+   "Efésios 2:8"
+  ],
+  "foto": "pixabay:4777866",
+  "formato": "Reels da Noite 7 quadros com foto",
+  "links": {
+   "reel_id": "18136912621690492",
+   "reel_link": "https://www.instagram.com/reel/DhL6pctCySv/",
+   "fb_reel_id": "1645994190125668",
+   "fb_reel_link": "https://www.facebook.com/reel/1645994190125668",
+   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+  }
  }
 ]
