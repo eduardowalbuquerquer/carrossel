@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-21",
+  "series": "reels",
+  "series_name": "Reels da Noite",
+  "title": "Quem foi o homem que te mostrou a fé?",
+  "slides": [],
+  "reel": {
+    "image": "img/foto.jpg",
+    "focus": "center 35%",
+    "scene_seconds": 3.0,
+    "last_seconds": 4.2,
+    "cover_scene": 0,
+    "frames": [
+      {"kicker": "REELS DA NOITE", "text": "Quem foi o homem que <em>te mostrou a fé</em>?"},
+      {"kicker": "PENSE NELE", "text": "Um avô, um pai, um pastor. <em>Alguém que não desistiu</em>."},
+      {"kicker": "LEVÍTICO 19:32 · ARA", "text": "“Diante das cãs te levantarás, e <em>honrarás o ancião</em>…”"},
+      {"kicker": "HEBREUS 13:7 · ARA", "text": "“…considerando atentamente o fim da sua vida, <em>imitai a fé que tiveram</em>.”"},
+      {"kicker": "NESTE NATAL", "text": "Ligue para ele. <em>Diga obrigado</em>."},
+      {"kicker": "E DEPOIS", "text": "Seja esse homem <em>para alguém</em>."},
+      {"kicker": "FORJA DA ALMA", "text": "Homem não nasce pronto. <em>É forjado</em>.", "cta": "Siga @forjadaalma.oficial"}
+    ],
+    "caption": "Quem foi o homem que te mostrou a fé?\n\n\"…considerando atentamente o fim da sua vida, imitai a fé que tiveram\" (Hb 13:7).\n\nNeste Natal, ligue para ele e diga obrigado. Depois, seja esse homem para alguém.\n\nEnvie para um irmão.\n\n#homemdedeus #homemcristao #fe #gratidao #forjadaalma #biblia",
+    "caption_facebook": "Todo homem que hoje anda com Deus teve alguém na frente. Um avô que orava antes do almoço, um pai que não faltava ao culto, um pastor ou um irmão mais velho que não desistiu de você.\n\nA Bíblia manda honrar essas pessoas: \"Diante das cãs te levantarás, e honrarás o ancião, e temerás o teu Deus. Eu sou o SENHOR\" (Levítico 19:32). E manda imitar: \"Lembrai-vos dos vossos guias, os quais vos pregaram a palavra de Deus; e, considerando atentamente o fim da sua vida, imitai a fé que tiveram\" (Hebreus 13:7).\n\nNeste Natal, ligue para ele, ou visite, e diga obrigado. Se ele já está com o Senhor, agradeça a Deus pela vida dele. E depois, seja esse homem para alguém.\n\nQuem foi o homem que te mostrou a fé? Escreva o nome dele aqui.\n\n#homemcristao #forjadaalma #gratidao",
+    "caption_tiktok": "Quem foi o homem que te mostrou a fé? Levítico 19:32 e Hebreus 13:7. #biblia #homemcristao #fe #gratidao #forjadaalma"
+  }
+}
