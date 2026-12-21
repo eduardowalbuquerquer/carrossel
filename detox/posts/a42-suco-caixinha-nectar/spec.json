@@ -1,0 +1,50 @@
+{
+ "id": "a42-suco-caixinha-nectar",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-suco-caixa.jpg",
+   "value": "Néctar",
+   "value_label": "na caixa quer dizer",
+   "tone": "red",
+   "title": "Água, fruta <em>e açúcar</em>",
+   "say": "Néctar na caixa quer dizer: água, fruta e açúcar.",
+   "show": "Néctar na caixa quer dizer: água, fruta e açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "Vira a caixa",
+   "items": [
+    "<b>Néctar</b>: leva açúcar",
+    "Suco <b>adoçado</b>: leva açúcar",
+    "<b>Integral</b>: sem açúcar adicionado",
+    "Melhor ainda: <b>fruta inteira</b>"
+   ],
+   "say": "Néctar leva açúcar. Suco adoçado também. Integral não tem açúcar adicionado. Melhor ainda: a fruta inteira.",
+   "show": "Néctar leva açúcar. Suco adoçado também. Integral não tem açúcar adicionado. Melhor ainda: a fruta inteira."
+  },
+  {
+   "type": "cta",
+   "title": "Vira a caixa <em>no mercado</em>.",
+   "say": "Vira a caixa no mercado."
+  }
+ ],
+ "captions": {
+  "tt": "Néctar na caixa quer dizer: água, fruta e açúcar 🧃 Pela lei das bebidas (Decreto 6.871/2009), néctar leva açúcar, suco \"adoçado\" também, e só o \"integral\" vem sem açúcar adicionado. Melhor ainda: a fruta inteira. Comenta qual tem aí na sua geladeira 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #docesemacucar #reeducacaoalimentar",
+  "ig": "Néctar na caixa quer dizer: água, fruta e açúcar 🧃 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Néctar na caixa quer dizer: água, fruta e açúcar 🧃 Néctar e suco adoçado levam açúcar; integral vem sem açúcar adicionado (Decreto 6.871/2009). Conteúdo educativo.",
+  "yt_title": "Suco de caixinha: néctar tem açúcar? #shorts",
+  "yt_desc": "Néctar é água, fruta e açúcar. Suco adoçado também leva açúcar. Só o suco integral vem sem açúcar adicionado (Decreto 6.871/2009, lei das bebidas). Melhor ainda: a fruta inteira. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Suco de caixinha: néctar, adoçado ou integral?",
+  "pin": "Néctar leva açúcar; só o integral vem sem açúcar adicionado. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Néctar <em>tem açúcar?</em>",
+  "cta": "Veja e pegue as receitas grátis →",
+  "kicker": "Açúcar escondido",
+  "headline": "Suco de caixinha",
+  "accent": "Néctar = açúcar"
+ }
+}
