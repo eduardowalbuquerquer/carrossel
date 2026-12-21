@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-21",
+  "series": "arquetipo",
+  "series_name": "Arquétipos Bíblicos",
+  "title": "Zacarias: o homem que orou e depois duvidou",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 30%", "tag": "ARQUÉTIPOS BÍBLICOS", "big": true, "title": "Orou por um milagre. <em style=\"color:#E3B566\">Quando veio, duvidou</em>.", "body": "Zacarias: o homem que ficou mudo."},
+    {"layout": "text", "theme": "dark", "tag": "QUEM ERA ELE", "title": "Sacerdote, justo e fiel por anos.", "quote": {"text": "Ambos eram justos diante de Deus, vivendo irrepreensivelmente em todos os preceitos e mandamentos do Senhor.", "ref": "Lucas 1:6 · ARA"}, "body": "Ele e Isabel já eram idosos e não tinham filhos. Mesmo assim, continuaram servindo."},
+    {"layout": "text", "theme": "light", "tag": "A RESPOSTA", "title": "Deus respondeu a oração.", "quote": {"text": "…Zacarias, não temas, porque a tua oração foi ouvida…", "ref": "Lucas 1:13 · ARA"}, "body": "Um anjo, dentro do templo, trouxe a resposta que ele tinha pedido por anos: um filho, João."},
+    {"layout": "text", "theme": "dark", "tag": "A DÚVIDA", "title": "E ele pediu prova.", "quote": {"text": "…Como saberei isto? Pois eu sou velho, e minha mulher, avançada em dias.", "ref": "Lucas 1:18 · ARA"}, "body": "Olhou para a própria idade, não para quem prometia. Ficou mudo até a promessa se cumprir (Lc 1:20)."},
+    {"layout": "list", "theme": "light", "tag": "SINAIS DE UM ZACARIAS HOJE", "title": "Você reconhece algum?", "items": [
+      {"num": "01", "title": "Ora, mas não espera resposta", "desc": "A oração virou costume, não confiança."},
+      {"num": "02", "title": "Mede Deus pelo problema", "desc": "Idade, dinheiro e saúde parecem maiores que Ele."},
+      {"num": "03", "title": "Pede prova do que Deus já disse", "desc": "A Palavra não basta, quer um sinal."},
+      {"num": "04", "title": "Serve na igreja e duvida em casa", "desc": "Fiel por fora, descrente por dentro."}
+    ]},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA HOJE", "title": "O silêncio <em style=\"color:#E3B566\">não foi o fim</em>.", "quote": {"text": "Imediatamente, a boca se lhe abriu, e, desimpedida a língua, falava louvando a Deus.", "ref": "Lucas 1:64 · ARA"}, "body": "Deus corrigiu, mas não descartou. A primeira palavra de Zacarias foi louvor. Se você duvidou, volte: Deus ainda cumpre."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Comente TESTE e descubra qual homem da Bíblia você é hoje."}
+  ],
+  "caption": "Zacarias orou anos por um filho. Quando o anjo disse \"a tua oração foi ouvida\", ele respondeu: \"Como saberei isto?\" (Lc 1:13, 18).\n\nFicou mudo. Mas o silêncio não foi o fim.\n\nComente TESTE e descubra qual homem da Bíblia você é hoje.\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#homemdedeus #masculinidadebiblica #homemcristao #fe #natal #forjadaalma #biblia #zacarias",
+  "caption_facebook": "Antes do Natal, Lucas conta a história de um homem fiel: Zacarias. Ele e Isabel \"eram justos diante de Deus, vivendo irrepreensivelmente em todos os preceitos e mandamentos do Senhor\" (Lucas 1:6), mas já eram idosos e não tinham filhos.\n\nUm dia, servindo no templo, um anjo apareceu: \"Zacarias, não temas, porque a tua oração foi ouvida\" (Lucas 1:13). E a resposta dele foi: \"Como saberei isto? Pois eu sou velho, e minha mulher, avançada em dias\" (Lucas 1:18). Orou por anos e, quando a resposta chegou, duvidou. Ficou mudo até a promessa se cumprir.\n\nMas Deus não o descartou. Quando João nasceu, \"a boca se lhe abriu, e, desimpedida a língua, falava louvando a Deus\" (Lucas 1:64). Se você também orou e depois duvidou, volte. Deus ainda cumpre o que promete.\n\nTeste grátis \"Qual homem da Bíblia você é hoje?\": link no perfil do Instagram @forjadaalma.oficial.\n\n#homemcristao #forjadaalma #fe",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ CONHECE ESSE HOMEM", "text": "Orou anos por um milagre. <em>Quando veio, duvidou</em>."},
+      {"kicker": "A BÍBLIA TEM O NOME DELE", "text": "E ele <em>ficou mudo</em>."},
+      {"kicker": "QUEM É ELE?", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Orou anos por um milagre. Quando veio, duvidou. Quem é ele? O post completo está no perfil 👆\n\n#homemdedeus #forjadaalma #masculinidadebiblica #homemcristao",
+    "caption_facebook": "Orou anos por um milagre. Quando veio, duvidou. Quem é ele? O post completo está na Página.\n\n#homemcristao #forjadaalma"
+  }
+}
