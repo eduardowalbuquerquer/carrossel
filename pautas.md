@@ -48,7 +48,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-12-13 · Natanael Knabben · A viúva e o azeite (2 Rs 4): o que você já tem em casa antes de pedir mais · https://www.instagram.com/reel/DgxX2evnIeF/ · 
 - 2026-12-20 · Adriano Propósito · O ladrão na cruz: sem tempo para nenhuma boa obra, ouviu "hoje estarás comigo no paraíso" (Lc 23:43): salvação pela graça, não por mérito (Mito x Verdade "preciso merecer") · https://www.instagram.com/adriano.proposito/ · 2026-12-20 (reels)
 - 2026-12-20 · Hernandes Dias Lopes · Deus não faz remendos, faz vaso novo (Jr 18:4; Frase de Ferro ou Versículo) · https://www.instagram.com/hernandesdiaslopes/ · 
-- 2026-12-20 · Hernandes Dias Lopes · Honrar o homem de Deus mais velho (homenagem ao sogro de 92 anos): quem foi o seu exemplo de fé? (Lv 19:32; Pergunta ou Reels de noite forte) · https://www.instagram.com/hernandesdiaslopes/ · 
+- 2026-12-20 · Hernandes Dias Lopes · Honrar o homem de Deus mais velho (homenagem ao sogro de 92 anos): quem foi o seu exemplo de fé? (Lv 19:32; Pergunta ou Reels de noite forte) · https://www.instagram.com/hernandesdiaslopes/ · 2026-12-21 (reels)
 - 2026-12-20 · Natanael Knabben · O meu trabalho é altar, não ídolo: quem não descansa transforma o trabalho em deus (descanso usado em 28/10; usar ângulo de idolatria) · https://www.instagram.com/reel/DhH6HVxCak4/ · 
 
 ## Aprendizados da semana (2026-10-18)
