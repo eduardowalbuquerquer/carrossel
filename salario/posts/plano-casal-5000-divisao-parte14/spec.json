@@ -1,0 +1,71 @@
+{
+ "id": "plano-casal-5000-divisao-parte14",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 14) #shorts",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-03-casal-boletos.jpg",
+   "notif": {
+    "app": "Lembrete",
+    "title": "Contas da casa do mês",
+    "msg": "Total: <b>R$ 3.460,00</b>",
+    "when": "agora"
+   },
+   "value": "60/40",
+   "value_label": "dividam pelo salário",
+   "tone": "warm",
+   "title": "Casal com R$ 5.000: <em>quem paga o quê?</em>",
+   "say": "Casal com cinco mil, parte catorze. Meio a meio aperta quem ganha menos.",
+   "show": "Casal com R$ 5.000, parte 14. Meio a meio aperta quem ganha menos."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "cap": "Contas da casa",
+   "items": [
+    ["Reserva no dia 1", 460],
+    ["Aluguel", 1200],
+    ["Contas e ônibus", 700],
+    ["Mercado", 1100],
+    ["Total da casa", 3460]
+   ],
+   "say": "Um ganha três mil, o outro dois mil. Reserva, quatrocentos e sessenta. Aluguel, mil e duzentos. Contas e ônibus, setecentos. Mercado, mil e cem. Total, três mil quatrocentos e sessenta.",
+   "show": "Um ganha R$ 3.000, o outro R$ 2.000. Reserva, R$ 460. Aluguel, R$ 1.200. Contas e ônibus, R$ 700. Mercado, R$ 1.100. Total, R$ 3.460."
+  },
+  {
+   "type": "compare",
+   "bg": "cenas/cena-14-casal-discussao.jpg",
+   "label": "Sobra de quem ganha R$ 2.000",
+   "from": "R$ 114",
+   "to": "R$ 460",
+   "value": "60/40",
+   "text": "em vez de meio a meio",
+   "after": "Meio a meio: R$ 1.730 cada. Pelo salário: R$ 2.076 e R$ 1.384.",
+   "say": "Meio a meio, quem ganha dois mil fica com cento e catorze. Pelo salário, sessenta e quarenta, fica com quatrocentos e sessenta.",
+   "show": "Meio a meio, quem ganha R$ 2.000 fica com R$ 114. Pelo salário, 60 e 40, fica com R$ 460."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Pelo salário, <em>os dois têm sobra</em>.",
+   "say": "E quem ganha três mil ainda fica com seiscentos e setenta e cinco. Qual salário eu faço amanhã? Comenta.",
+   "show": "E quem ganha R$ 3.000 ainda fica com R$ 675. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Casal com R$ 5.000: quem paga o quê? Parte 14 💑👇\n\nUm ganha R$ 3.000, o outro R$ 2.000. Sem o INSS (R$ 248,60 e R$ 155,69 pela tabela de 2026), ficam R$ 2.751 e R$ 1.844. As contas da casa:\n• Reserva, no dia do pagamento: R$ 460\n• Aluguel: R$ 1.200\n• Luz, água, gás e ônibus: R$ 700\n• Mercado: R$ 1.100\n• Total: R$ 3.460\n\nMeio a meio, cada um paga R$ 1.730 e quem ganha R$ 2.000 fica com só R$ 114.\nPelo salário (60% e 40%), um paga R$ 2.076 e fica com R$ 675; o outro paga R$ 1.384 e fica com R$ 460. Os dois têm sobra.\n\nQual salário eu faço na Parte 15? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para o seu amor.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #casal #salario #dinheiro",
+  "tt": "Casal com R$ 5.000: quem paga o quê? Parte 14 💑 Um ganha R$ 3.000, o outro R$ 2.000; sem o INSS ficam R$ 2.751 e R$ 1.844. Contas da casa R$ 3.460 (reserva R$ 460, aluguel R$ 1.200, contas e ônibus R$ 700, mercado R$ 1.100). Meio a meio, quem ganha R$ 2.000 fica com R$ 114. Pelo salário, 60 e 40, fica com R$ 460, e o outro com R$ 675 (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 15! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #casal #salario #dinheiro",
+  "yt_title": "Casal com R$ 5.000: quem paga o quê? (Parte 14) #shorts",
+  "yt_desc": "Parte 14 da série \"Salário de R$ X: o plano\". Casal em que um ganha R$ 3.000 e o outro R$ 2.000: sem o INSS (R$ 248,60 e R$ 155,69 pela tabela de 2026) ficam R$ 2.751 e R$ 1.844. Contas da casa R$ 3.460: reserva R$ 460, aluguel R$ 1.200, luz, água, gás e ônibus R$ 700, mercado R$ 1.100. Meio a meio, quem ganha R$ 2.000 fica com R$ 114. Pelo salário (60% e 40%), fica com R$ 460, e o outro com R$ 675. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Organização financeira para casal: quem paga o quê",
+  "pin": "Casal com R$ 5.000 e salários diferentes, num cenário de exemplo: dividir meio a meio ou pelo salário? Descubra no site como montar o plano de vocês, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Casal: <em>meio a meio ou pelo salário?</em>",
+  "value": "60/40",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
