@@ -564,5 +564,15 @@
   "yt_link": "https://youtube.com/shorts/WDQxPS5Z8CQ",
   "tt_link": "https://tiktok.com/@totalmente.saudvel/video/7721749792036130055",
   "publicado_em": "2026-12-21 10:34 (BRT)"
+ },
+ {
+  "pasta": "posts/a43-frango-limao-4-ingredientes",
+  "slot": "manha",
+  "data": "2026-12-22",
+  "nota": "Modo foco: fila da manhã vazia, roteiro criado pela rotina (receita do ebook: frango grelhado com limão e alho + brócolis no vapor; hook cena-18, passos cena-05; 18,0 s TT / 16,7 s YT; só TT+YT). Publicado com PAGES_BASE_URL raw.githubusercontent. TikTok NÃO saiu: Buffer respondeu 401 'Access token is not valid' (DETOX_BUFFER_KEY inválida).",
+  "redes": "tt,yt",
+  "yt_link": "https://youtube.com/shorts/xyn4n0zGUkE",
+  "tt_erro": "HTTP 401 Buffer: Access token is not valid (DETOX_BUFFER_KEY)",
+  "publicado_em": "2026-12-22 (BRT), só YouTube"
  }
 ]
