@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "series": "versiculo",
+  "series_name": "Versículo Forjado",
+  "title": "Ele salvará o seu povo dos pecados deles",
+  "slides": [
+    {
+      "layout": "verse",
+      "theme": "dark",
+      "image": "img/foto.jpg",
+      "focus": "center 50%",
+      "tag": "VERSÍCULO FORJADO",
+      "text": "Ela dará à luz um filho e lhe porás o nome de Jesus, porque ele salvará o seu povo dos pecados deles.",
+      "ref": "Mateus 1:21 · ARA",
+      "body": "O Natal não é sobre um bebê bonito. É sobre um Salvador para homens que não conseguem se salvar."
+    }
+  ],
+  "caption": "O anjo disse a José o nome do menino e o motivo: \"porque ele salvará o seu povo dos pecados deles\" (Mt 1:21).\n\nO Natal não é sobre um bebê bonito. É sobre um Salvador.\n\nSalve e envie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#versiculododia #homemdedeus #homemcristao #natal #forjadaalma #biblia #fecrista",
+  "caption_facebook": "No meio da confusão, José recebeu de Deus duas coisas: o nome do menino e o motivo da vinda dele. \"Ela dará à luz um filho e lhe porás o nome de Jesus, porque ele salvará o seu povo dos pecados deles\" (Mateus 1:21).\n\nO nome Jesus aponta para salvação. O Natal não é só presépio, ceia e presente. É Deus vindo resgatar homens que não conseguem se salvar sozinhos: do orgulho, da mentira, da raiva, do vício.\n\nNeste Natal, qual pecado você precisa entregar a Ele?\n\n#homemcristao #forjadaalma #natal",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VERSÍCULO FORJADO", "text": "Por que <em>Jesus veio</em>?"},
+      {"kicker": "O ANJO DISSE A JOSÉ", "text": "O nome <em>e o motivo</em>."},
+      {"kicker": "O VERSÍCULO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Por que Jesus veio? O anjo disse a José o nome e o motivo. O versículo de hoje está no perfil 👆\n\n#versiculododia #homemdedeus #forjadaalma #natal",
+    "caption_facebook": "Por que Jesus veio? O anjo disse a José o nome e o motivo. O versículo de hoje está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
