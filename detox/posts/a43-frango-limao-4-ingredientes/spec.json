@@ -1,0 +1,49 @@
+{
+ "id": "a43-frango-limao-4-ingredientes",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-18-marmitas-vidro.jpg",
+   "value": "4 ingredientes",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Marmita de frango <em>sem açúcar</em>.",
+   "say": "Marmita da semana com quatro ingredientes, sem açúcar.",
+   "show": "Marmita da semana com 4 ingredientes, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "Simples assim",
+   "items": [
+    "<b>Frango</b> com <b>limão</b> e <b>alho</b>",
+    "Descanse <b>15 minutos</b>",
+    "Grelhe <b>5 a 7 min</b> de cada lado",
+    "<b>Brócolis</b> no vapor"
+   ],
+   "say": "Tempere o frango com limão e alho. Deixe descansar quinze minutos. Grelhe de cinco a sete minutos de cada lado. Sirva com brócolis no vapor."
+  },
+  {
+   "type": "cta",
+   "title": "Salve para <em>o domingo</em>.",
+   "say": "Salve para o domingo."
+  }
+ ],
+ "captions": {
+  "tt": "Marmita da semana com 4 ingredientes e sem açúcar 🍗🥦 150 g de peito de frango sem pele + suco de 1/2 limão + 1 dente de alho picado (sal, pimenta e azeite a gosto). Tempere 15 minutos antes e grelhe de 5 a 7 minutos de cada lado, até não ficar rosado por dentro. Sirva com 1 xícara de brócolis no vapor. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #alimentacaosaudavel #marmitafit #reeducacaoalimentar",
+  "ig": "Marmita da semana com 4 ingredientes e sem açúcar 🍗🥦 Frango com limão e alho, grelhado, e brócolis no vapor. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Marmita da semana com 4 ingredientes e sem açúcar 🍗🥦 Frango com limão e alho, grelhado, e brócolis no vapor. Conteúdo educativo.",
+  "yt_title": "Marmita sem açúcar: frango com limão e brócolis #shorts",
+  "yt_desc": "150 g de peito de frango sem pele, suco de 1/2 limão, 1 dente de alho picado, sal, pimenta e azeite. Tempere 15 minutos antes e grelhe de 5 a 7 minutos de cada lado, até não ficar rosado por dentro. Sirva com 1 xícara de brócolis no vapor. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Marmita sem açúcar: frango com limão e brócolis",
+  "pin": "Frango grelhado com limão e alho e brócolis no vapor, 4 ingredientes. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "A marmita que <em>não tem segredo</em>",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Marmita sem açúcar",
+  "headline": "Frango com limão",
+  "accent": "4 ingredientes"
+ }
+}
