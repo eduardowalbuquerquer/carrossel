@@ -1,0 +1,69 @@
+{
+ "id": "plano-1621-lanche-parte15",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 15)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "notif": {
+    "app": "Cartão de débito",
+    "title": "Compra aprovada",
+    "msg": "Lanchonete: <b>R$ 10,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 220",
+   "value_label": "por mês em lanche",
+   "tone": "red",
+   "title": "Salário de R$ 1.621: <em>o lanche</em>",
+   "say": "Salário mínimo, parte quinze. Dez reais de lanche por dia somem duzentos e vinte.",
+   "show": "Salário mínimo, parte 15. R$ 10 de lanche por dia somem R$ 220."
+  },
+  {
+   "type": "fact",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "label": "A Bíblia ensina",
+   "value": "No pouco",
+   "tone": "warm",
+   "text": "Quem é fiel no pouco também é fiel no muito.",
+   "source": "Lucas 16:10",
+   "say": "Quem é fiel no pouco também é fiel no muito."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "cap": "Sem INSS: R$ 1.499",
+   "items": [
+    ["Aluguel", 600],
+    ["Contas e ônibus", 310],
+    ["Mercado", 400],
+    ["Lanche de casa", 60],
+    ["Sobra livre", 129]
+   ],
+   "say": "Sem o INSS, ficam mil quatrocentos e noventa e nove. Aluguel, seiscentos. Contas e ônibus, trezentos e dez. Mercado, quatrocentos. Lanche de casa, sessenta. Sobram cento e vinte e nove.",
+   "show": "Sem o INSS, ficam R$ 1.499. Aluguel, R$ 600. Contas e ônibus, R$ 310. Mercado, R$ 400. Lanche de casa, R$ 60. Sobram R$ 129."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "title": "No pouco: <em>R$ 160 a mais</em> por mês.",
+   "say": "Na rua, faltariam trinta e um. Qual salário eu faço amanhã? Comenta.",
+   "show": "Na rua, faltariam R$ 31. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário mínimo e o lanche de todo dia: o plano. Parte 15 🥪💚👇\n\nLucas 16:10 diz: \"Quem é fiel no pouco também é fiel no muito\". No salário mínimo, o pouco é o lanche de R$ 10: em 22 dias de trabalho, viram R$ 220 por mês.\n\nSalário de R$ 1.621. Sem o INSS, ficam R$ 1.499. O plano do mês:\n• Aluguel: R$ 600\n• Luz, água, gás e ônibus: R$ 310\n• Mercado: R$ 400\n• Lanche levado de casa: R$ 60\n• Sobra livre: R$ 129\n\nCom o lanche na rua (R$ 220), o mês fecha R$ 31 no vermelho. Levando de casa, são R$ 160 a mais por mês.\n\nQual salário eu faço na Parte 16? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem compra lanche todo dia.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #salariominimo #salario #dinheiro",
+  "tt": "Salário mínimo e o lanche de todo dia: o plano. Parte 15 🥪 Lucas 16:10: quem é fiel no pouco também é fiel no muito. R$ 10 de lanche em 22 dias de trabalho = R$ 220 por mês. Sem o INSS ficam R$ 1.499: aluguel R$ 600, contas e ônibus R$ 310, mercado R$ 400, lanche de casa R$ 60, sobram R$ 129. Com lanche na rua, faltariam R$ 31 (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 16! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #salariominimo #salario #dinheiro",
+  "yt_title": "Salário mínimo e o lanche de R$ 10 (Parte 15) #shorts",
+  "yt_desc": "Parte 15 da série \"Salário de R$ X: o plano\". Lucas 16:10: quem é fiel no pouco também é fiel no muito. Lanche de R$ 10 em 22 dias de trabalho = R$ 220 por mês. Salário de R$ 1.621: sem o INSS (tabela de 2026) ficam R$ 1.499. Aluguel R$ 600, luz, água, gás e ônibus R$ 310, mercado R$ 400, lanche levado de casa R$ 60, sobram R$ 129. Com o lanche na rua, faltariam R$ 31. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário mínimo: o lanche de R$ 10 que vira R$ 220 por mês",
+  "pin": "Plano de um salário mínimo num cenário de exemplo: aluguel, contas, mercado e o lanche levado de casa. Descubra no site como montar o seu plano, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Para onde vão <em>R$ 220 por mês?</em>",
+  "value": "R$ 220",
+  "label": "num cenário de exemplo",
+  "cta": "Faça o seu plano →"
+ }
+}
