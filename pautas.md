@@ -49,7 +49,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-12-20 · Adriano Propósito · O ladrão na cruz: sem tempo para nenhuma boa obra, ouviu "hoje estarás comigo no paraíso" (Lc 23:43): salvação pela graça, não por mérito (Mito x Verdade "preciso merecer") · https://www.instagram.com/adriano.proposito/ · 2026-12-20 (reels)
 - 2026-12-20 · Hernandes Dias Lopes · Deus não faz remendos, faz vaso novo (Jr 18:4; Frase de Ferro ou Versículo) · https://www.instagram.com/hernandesdiaslopes/ · 
 - 2026-12-20 · Hernandes Dias Lopes · Honrar o homem de Deus mais velho (homenagem ao sogro de 92 anos): quem foi o seu exemplo de fé? (Lv 19:32; Pergunta ou Reels de noite forte) · https://www.instagram.com/hernandesdiaslopes/ · 2026-12-21 (reels)
-- 2026-12-20 · Natanael Knabben · O meu trabalho é altar, não ídolo: quem não descansa transforma o trabalho em deus (descanso usado em 28/10; usar ângulo de idolatria) · https://www.instagram.com/reel/DhH6HVxCak4/ · 
+- 2026-12-20 · Natanael Knabben · O meu trabalho é altar, não ídolo: quem não descansa transforma o trabalho em deus (descanso usado em 28/10; usar ângulo de idolatria) · https://www.instagram.com/reel/DhH6HVxCak4/ · 2026-12-22 (reels)
 
 ## Aprendizados da semana (2026-10-18)
 1. Alcance ainda muito baixo (0 a 12 views por peça). Reels rendem 3 a 5x o feed; o Reels da Noite de 17/10 (trabalho) teve 8 views e o primeiro envio. Manter 2 Reels/dia e priorizar temas práticos do dia a dia do homem (trabalho, decisões).
