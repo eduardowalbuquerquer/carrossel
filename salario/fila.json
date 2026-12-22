@@ -1791,6 +1791,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7721771477686570261"
     }
    }
+  },
+  {
+   "dia": 58,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-1621-lanche-parte15",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 15: salário mínimo R$ 1.621 (líquido R$ 1.499) e o lanche de R$ 10 por dia (22 dias = R$ 220/mês), abre com Lucas 16:10 (ARA 'Quem é fiel no pouco também é fiel no muito'): aluguel 600, contas e ônibus 310, mercado 400, lanche de casa 60, sobra 129; com lanche na rua faltariam R$ 31; R$ 160 a mais por mês (notif 'Compra aprovada: Lanchonete R$ 10,00') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 22/12; --so tt,yt,ig. IG 22,0 s, TT 27,3 s, YT 25,5 s. Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 16 R$ 2.000 com outro ângulo (sem versículo; próximo versículo na Parte 18).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-22T12:00-03:00",
+    "links": {
+     "ig_id": "18124346338777533",
+     "ig_link": "https://www.instagram.com/reel/DhQTzaMTOTu/",
+     "yt_id": "JUpQBsQIctk",
+     "yt_link": "https://youtube.com/shorts/JUpQBsQIctk",
+     "tt_id": "6b2a8ea03bd3059e06ebe907",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7722141283598437640"
+    }
+   }
   }
  ]
 }
