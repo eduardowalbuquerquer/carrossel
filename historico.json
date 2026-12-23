@@ -2298,5 +2298,29 @@
    "fb_reel_link": "https://www.facebook.com/reel/1844580953514103",
    "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
   }
+ },
+ {
+  "data": "2026-12-23",
+  "serie": "mito",
+  "titulo": "\"É só eu e a tela. Não faz mal a ninguém.\"",
+  "tema": "4 mentiras sobre a pornografia",
+  "versiculos": [
+   "1 Coríntios 10:13",
+   "Mateus 5:28",
+   "Provérbios 6:27",
+   "Eclesiastes 4:10"
+  ],
+  "foto": "pixabay:1850204",
+  "formato": "carrossel 6 + teaser com foto",
+  "links": {
+   "feed_id": "18164305639450681",
+   "feed_link": "https://www.instagram.com/p/DhSkRxCIPaX/",
+   "reel_id": "18033133568697263",
+   "reel_link": "https://www.instagram.com/reel/DhSkTWtMJMc/",
+   "fb_feed_id": "1356501027551861_122132436543506150",
+   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132436543506150",
+   "fb_reel_id": "1455928356612152",
+   "fb_reel_link": "https://www.facebook.com/reel/1455928356612152"
+  }
  }
 ]
