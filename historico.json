@@ -2322,5 +2322,24 @@
    "fb_reel_id": "1455928356612152",
    "fb_reel_link": "https://www.facebook.com/reel/1455928356612152"
   }
+ },
+ {
+  "data": "2026-12-23",
+  "serie": "reels",
+  "titulo": "Com quem você vai sentar na ceia sem falar?",
+  "tema": "reconciliação antes do Natal",
+  "versiculos": [
+   "Provérbios 18:19",
+   "Efésios 4:32"
+  ],
+  "foto": null,
+  "formato": "Reels da Noite 6 quadros só texto",
+  "links": {
+   "reel_id": "18674361346059170",
+   "reel_link": "https://www.instagram.com/reel/DhTo4t1gYY6/",
+   "fb_reel_id": "1703659461136170",
+   "fb_reel_link": "https://www.facebook.com/reel/1703659461136170",
+   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+  }
  }
 ]
