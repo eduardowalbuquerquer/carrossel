@@ -1811,6 +1811,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7722141283598437640"
     }
    }
+  },
+  {
+   "dia": 59,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-2000-parcelas-parte16",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 16: salário R$ 2.000 e as parcelinhas (INSS 2026 R$ 155,69, líquido R$ 1.844): 3 parcelas de R$ 90 = R$ 270; aluguel 700, contas e ônibus 350, mercado 450, parcelas 270, sobra 74; sem parcela nova a sobra volta a R$ 344; regra 'parcela nova só quando uma acabar' (notif 'Parcela 3 de 6 R$ 90,00') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 23/12; --so tt,yt,ig. IG 19,8 s, TT 26,4 s, YT 19,9 s. Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 17 R$ 2.500 com outro ângulo (sem versículo; versículo na Parte 18).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-23T11:50-03:00",
+    "links": {
+     "ig_id": "17918690172579219",
+     "ig_link": "https://www.instagram.com/reel/DhS4XpkhDzd/",
+     "yt_id": "SC-MCwS092o",
+     "yt_link": "https://youtube.com/shorts/SC-MCwS092o",
+     "tt_id": "6b2bdfaccec113a4e075c7e7",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7722511905574636821"
+    }
+   }
   }
  ]
 }
