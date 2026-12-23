@@ -1,4 +1,5 @@
 {
   "yt_id": "kBla8NhLmsM",
-  "yt_link": "https://youtube.com/shorts/kBla8NhLmsM"
+  "yt_link": "https://youtube.com/shorts/kBla8NhLmsM",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
 }

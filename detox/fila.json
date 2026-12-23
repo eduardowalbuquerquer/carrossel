@@ -574,5 +574,16 @@
   "yt_link": "https://youtube.com/shorts/xyn4n0zGUkE",
   "tt_erro": "HTTP 401 Buffer: Access token is not valid (DETOX_BUFFER_KEY)",
   "publicado_em": "2026-12-22 (BRT), só YouTube"
+ },
+ {
+  "pasta": "posts/a44-brigadeiro-natal-4-ingredientes",
+  "slot": "manha",
+  "data": "2026-12-23",
+  "nota": "Modo foco: fila da manhã vazia, roteiro criado pela rotina (véspera de Natal: brigadeiro de tâmara da isca, 4 ingredientes; hook cena-07, passos cena-16; 17,6 s TT / 17,3 s YT; só TT+YT). Publicado com PAGES_BASE_URL raw.githubusercontent. TikTok NÃO saiu: Buffer 401 'Access token is not valid' (DETOX_BUFFER_KEY inválida desde 22/12).",
+  "redes": "tt,yt",
+  "yt_link": "https://youtube.com/shorts/kBla8NhLmsM",
+  "yt_id": "kBla8NhLmsM",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+  "publicado_em": "2026-12-23 10:33 (YT)"
  }
 ]
