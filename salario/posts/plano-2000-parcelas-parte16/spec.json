@@ -1,0 +1,59 @@
+{
+ "id": "plano-2000-parcelas-parte16",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 16)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Parcela 3 de 6",
+    "msg": "Valor: <b>R$ 90,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 270",
+   "value_label": "em 3 parcelinhas",
+   "tone": "red",
+   "title": "Salário de R$ 2.000: <em>as parcelas</em>",
+   "say": "Salário de dois mil, parte dezesseis. Três parcelinhas de noventa já comem duzentos e setenta.",
+   "show": "Salário de R$ 2.000, parte 16. 3 parcelinhas de R$ 90 já comem R$ 270."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "cap": "Sem INSS: R$ 1.844",
+   "items": [
+    ["Aluguel", 700],
+    ["Contas e ônibus", 350],
+    ["Mercado", 450],
+    ["3 parcelas", 270],
+    ["Sobra livre", 74]
+   ],
+   "say": "Sem o INSS, ficam mil oitocentos e quarenta e quatro. Aluguel, setecentos. Contas e ônibus, trezentos e cinquenta. Mercado, quatrocentos e cinquenta. Parcelas, duzentos e setenta. Sobram setenta e quatro.",
+   "show": "Sem o INSS, ficam R$ 1.844. Aluguel, R$ 700. Contas e ônibus, R$ 350. Mercado, R$ 450. Parcelas, R$ 270. Sobram R$ 74."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Parcela nova só quando <em>uma acabar.</em>",
+   "say": "Sem parcela nova, sobram trezentos e quarenta e quatro. Qual salário eu faço amanhã? Comenta.",
+   "show": "Sem parcela nova, sobram R$ 344. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 2.000 e as parcelinhas: o plano. Parte 16 💳👇\n\nUma parcela de R$ 90 parece pouco. Três ao mesmo tempo viram R$ 270 por mês saindo antes de você decidir nada.\n\nSalário de R$ 2.000. Sem o INSS, ficam R$ 1.844. O plano do mês:\n• Aluguel: R$ 700\n• Luz, água, gás e ônibus: R$ 350\n• Mercado: R$ 450\n• 3 parcelas de R$ 90: R$ 270\n• Sobra livre: R$ 74\n\nQuando as parcelas acabarem e você não puser nenhuma nova no lugar, a sobra volta para R$ 344 por mês. A regra é simples: parcela nova só quando uma acabar.\n\nQual salário eu faço na Parte 17? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vive de parcelinha.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #cartaodecredito #salario #dinheiro",
+  "tt": "Salário de R$ 2.000 e as parcelinhas: o plano. Parte 16 💳 3 parcelas de R$ 90 = R$ 270 por mês. Sem o INSS ficam R$ 1.844: aluguel R$ 700, contas e ônibus R$ 350, mercado R$ 450, parcelas R$ 270, sobram R$ 74. Sem parcela nova, a sobra volta para R$ 344. Regra: parcela nova só quando uma acabar (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 17! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #cartaodecredito #salario #dinheiro",
+  "yt_title": "Salário de R$ 2.000 e 3 parcelinhas (Parte 16) #shorts",
+  "yt_desc": "Parte 16 da série \"Salário de R$ X: o plano\". Três parcelas de R$ 90 no cartão = R$ 270 por mês. Salário de R$ 2.000: sem o INSS (tabela de 2026) ficam R$ 1.844. Aluguel R$ 700, luz, água, gás e ônibus R$ 350, mercado R$ 450, parcelas R$ 270, sobram R$ 74. Sem parcela nova no lugar, a sobra volta para R$ 344 por mês. Regra: parcela nova só quando uma acabar. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário de R$ 2.000: as 3 parcelinhas que comem R$ 270 por mês",
+  "pin": "Plano de um salário de R$ 2.000 num cenário de exemplo: aluguel, contas, mercado e as parcelas do cartão. Descubra no site quanto as suas parcelas levam e monte o seu plano com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto as parcelinhas <em>levam do seu salário?</em>",
+  "value": "R$ 270",
+  "label": "num cenário de exemplo",
+  "cta": "Faça a sua conta →"
+ }
+}
