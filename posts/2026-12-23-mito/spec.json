@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "series": "mito",
+  "series_name": "Mito x Verdade",
+  "title": "\"É só eu e a tela. Não faz mal a ninguém.\"",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 45%", "tag": "MITO X VERDADE", "big": true, "title": "\"É só eu e a tela. <em style=\"color:#E3B566\">Não faz mal a ninguém</em>.\"", "body": "Será? 4 mentiras sobre a pornografia →"},
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 01",
+      "title": "\"Isso é coisa de quem está longe da igreja.\"",
+      "left": {"label": "MITO", "text": "Crente de verdade não luta com isso."},
+      "right": {"label": "VERDADE", "text": "\"Não vos sobreveio tentação que não fosse humana…\" 1 Coríntios 10:13"},
+      "body": "Acontece com homem que serve, canta e prega. Fingir que não acontece é o que mantém escondido."
+    },
+    {
+      "layout": "compare",
+      "theme": "light",
+      "tag": "MENTIRA 02",
+      "title": "\"Olhar não é pecar.\"",
+      "left": {"label": "MITO", "text": "Se eu não toquei em ninguém, não traí ninguém."},
+      "right": {"label": "VERDADE", "text": "\"…qualquer que olhar para uma mulher com intenção impura, no coração, já adulterou com ela.\" Mateus 5:28"},
+      "body": "Para Jesus, a traição começa nos olhos e no coração."
+    },
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 03",
+      "title": "\"Não faz mal a ninguém.\"",
+      "left": {"label": "MITO", "text": "É um hábito privado, só meu."},
+      "right": {"label": "VERDADE", "text": "\"Tomará alguém fogo no seio, sem que as suas vestes se incendeiem?\" Provérbios 6:27"},
+      "body": "Queima o casamento, a forma de ver as mulheres e a sua comunhão com Deus."
+    },
+    {
+      "layout": "big",
+      "theme": "light",
+      "big": "4",
+      "tag": "A MAIS PERIGOSA",
+      "title": "\"Eu consigo parar<br>sozinho.\"",
+      "quote": {"text": "…ai, porém, do que estiver só; pois, caindo, não haverá quem o levante.", "ref": "Eclesiastes 4:10 · ARA"},
+      "body": "Vício que vive no segredo cresce no segredo. Conte a um irmão maduro, peça ajuda e coloque barreiras no celular hoje."
+    },
+    {
+      "layout": "cta",
+      "title": "Homem não nasce pronto.<br>É <em>forjado</em>.",
+      "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.",
+      "button": "Siga @forjadaalma.oficial",
+      "sub": "Qual dessas você já ouviu? Comente o número."
+    }
+  ],
+  "caption": "\"É só eu e a tela. Não faz mal a ninguém.\" Será?\n\n1. \"Isso é coisa de quem está longe da igreja.\"\n2. \"Olhar não é pecar.\"\n3. \"Não faz mal a ninguém.\"\n4. \"Eu consigo parar sozinho.\"\n\nQual você já ouviu? Comente o número 👇\nEnvie para um irmão que precisa ler isso.\n\n#homemdedeus #masculinidadebiblica #homemcristao #pureza #forjadaalma #biblia #fecrista",
+  "caption_facebook": "Pastores contam que a pornografia é uma das lutas que mais aparecem no aconselhamento, inclusive entre homens que servem na igreja. E quase sempre ela vem com uma mentira: \"é só eu e a tela, não faz mal a ninguém\".\n\nA Bíblia desmonta isso. Primeiro, a luta é comum: \"Não vos sobreveio tentação que não fosse humana\" (1 Coríntios 10:13). Segundo, olhar já é pecado: \"qualquer que olhar para uma mulher com intenção impura, no coração, já adulterou com ela\" (Mateus 5:28). Terceiro, ela queima por dentro: \"Tomará alguém fogo no seio, sem que as suas vestes se incendeiem?\" (Provérbios 6:27).\n\nE a mentira mais perigosa é achar que dá para vencer sozinho. \"Ai, porém, do que estiver só; pois, caindo, não haverá quem o levante\" (Eclesiastes 4:10). Se essa é a sua luta, conte hoje a um irmão maduro ou ao seu pastor, e coloque barreiras no celular. Em Cristo há perdão e há saída.\n\n#homemcristao #forjadaalma #pureza",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ JÁ OUVIU ISSO", "text": "\"É só eu e a tela. <em>Não faz mal a ninguém</em>.\""},
+      {"kicker": "SERÁ?", "text": "Para Jesus, <em>começa nos olhos</em>."},
+      {"kicker": "4 MENTIRAS SOBRE PORNOGRAFIA", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "\"É só eu e a tela. Não faz mal a ninguém.\" Será? As 4 mentiras estão no post do perfil 👆\n\n#homemdedeus #forjadaalma #pureza #homemcristao",
+    "caption_facebook": "\"É só eu e a tela. Não faz mal a ninguém.\" Será? As 4 mentiras estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
