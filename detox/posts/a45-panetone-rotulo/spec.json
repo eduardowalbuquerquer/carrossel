@@ -1,0 +1,51 @@
+{
+ "id": "a45-panetone-rotulo",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "value": "2 sinais",
+   "value_label": "na caixa do panetone",
+   "tone": "red",
+   "title": "Vire a caixa <em>antes de comprar</em>",
+   "say": "Antes de comprar o panetone, vire a caixa e procure dois sinais.",
+   "show": "Antes de comprar o panetone, vire a caixa e procure 2 sinais.",
+   "source": "Anvisa, RDC 429/2020"
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "Os 2 sinais",
+   "items": [
+    "Lupa <b>alto em açúcar adicionado</b>",
+    "Açúcar nos <b>3 primeiros</b> ingredientes",
+    "Viu os dois? É <b>doce de festa</b>"
+   ],
+   "say": "Primeiro, a lupa de alto em açúcar adicionado. Depois, açúcar entre os três primeiros ingredientes. Viu os dois? Então é doce de festa.",
+   "show": "Primeiro, a lupa de alto em açúcar adicionado. Depois, açúcar entre os 3 primeiros ingredientes. Viu os dois? Então é doce de festa.",
+   "source": "Anvisa, RDC 429/2020"
+  },
+  {
+   "type": "cta",
+   "title": "Uma fatia <em>e aproveite a ceia</em>.",
+   "say": "Escolha uma fatia e aproveite a ceia."
+  }
+ ],
+ "captions": {
+  "tt": "Antes de comprar o panetone, vire a caixa e procure 2 sinais 🎄🔎 1) A lupa \"alto em açúcar adicionado\" na frente da embalagem (regra da Anvisa, RDC 429/2020). 2) Açúcar, xarope de glicose ou outro nome de açúcar entre os 3 primeiros ingredientes da lista. Viu os dois? É doce de festa: escolha uma fatia e aproveite a ceia sem culpa. Comenta se você já olhava a caixa 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #natal #panetone #rotulo #alimentacaosaudavel",
+  "ig": "Antes de comprar o panetone, vire a caixa e procure 2 sinais 🎄🔎 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Antes de comprar o panetone, vire a caixa e procure 2 sinais 🎄🔎 A lupa \"alto em açúcar adicionado\" (Anvisa, RDC 429/2020) e açúcar entre os 3 primeiros ingredientes. Conteúdo educativo.",
+  "yt_title": "Panetone: 2 sinais de açúcar na caixa #shorts",
+  "yt_desc": "Antes de comprar o panetone, procure 2 sinais: a lupa \"alto em açúcar adicionado\" na frente da embalagem (Anvisa, RDC 429/2020) e açúcar ou xarope entre os 3 primeiros ingredientes da lista. Viu os dois? É doce de festa: uma fatia e aproveite a ceia. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Panetone: como ver o açúcar na caixa",
+  "pin": "Procure a lupa alto em açúcar adicionado e o açúcar nos 3 primeiros ingredientes. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Seu panetone <em>passa no teste?</em>",
+  "cta": "Veja e pegue as receitas grátis →",
+  "kicker": "Açúcar escondido",
+  "headline": "Panetone na caixa",
+  "accent": "2 sinais"
+ }
+}
