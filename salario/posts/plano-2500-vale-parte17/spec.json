@@ -1,0 +1,69 @@
+{
+ "id": "plano-2500-vale-parte17",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 17)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-08-salario-caiu.jpg",
+   "notif": {
+    "app": "Conta salário",
+    "title": "Adiantamento recebido",
+    "msg": "Valor: <b>R$ 1.000,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 1.000",
+   "value_label": "já tem dono",
+   "tone": "red",
+   "title": "Salário de R$ 2.500: <em>o vale</em>",
+   "say": "Salário de dois mil e quinhentos, parte dezessete. Caiu o vale de mil. Ele não é dinheiro extra.",
+   "show": "Salário de R$ 2.500, parte 17. Caiu o vale de R$ 1.000. Ele não é dinheiro extra."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-15-feira-precos.jpg",
+   "cap": "Vale: R$ 1.000",
+   "items": [
+    ["Mercado", 550],
+    ["Contas e ônibus", 400],
+    ["Sobra", 50]
+   ],
+   "say": "O vale paga o mercado, quinhentos e cinquenta. E as contas e o ônibus, quatrocentos. Sobram cinquenta.",
+   "show": "O vale paga o mercado, R$ 550. E as contas e o ônibus, R$ 400. Sobram R$ 50."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "cap": "Dia 5: R$ 1.299",
+   "items": [
+    ["Aluguel", 800],
+    ["Reserva", 230],
+    ["Sobra", 269]
+   ],
+   "say": "No dia cinco, sem o INSS, caem mil duzentos e noventa e nove. Aluguel, oitocentos. Reserva, duzentos e trinta. Sobram duzentos e sessenta e nove.",
+   "show": "No dia 5, sem o INSS, caem R$ 1.299. Aluguel, R$ 800. Reserva, R$ 230. Sobram R$ 269."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Cada metade <em>tem dono.</em>",
+   "say": "No mês, sobram trezentos e dezenove. Qual salário eu faço amanhã? Comenta.",
+   "show": "No mês, sobram R$ 319. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 2.500 com vale: o plano. Parte 17 💸👇\n\nCaiu o vale de R$ 1.000 no dia 20 e parece dinheiro extra. Não é: é metade do seu mês. Quem gasta o vale à toa chega no dia 5 sem o aluguel.\n\nSalário de R$ 2.500. Sem o INSS, ficam R$ 2.299, em 2 vezes:\n\nVale do dia 20 (R$ 1.000):\n• Mercado: R$ 550\n• Luz, água, gás e ônibus: R$ 400\n• Sobra: R$ 50\n\nDia 5 (R$ 1.299):\n• Aluguel: R$ 800\n• Reserva: R$ 230\n• Sobra: R$ 269\n\nNo mês, sobram R$ 319. Cada metade do salário já chega com dono.\n\nQual salário eu faço na Parte 18? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem recebe vale.\n\n(Cenário de exemplo: vale de 40% no dia 20. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #salario #dinheiro #vale",
+  "tt": "Salário de R$ 2.500 com vale: o plano. Parte 17 💸 O vale de R$ 1.000 não é dinheiro extra. Vale do dia 20: mercado R$ 550, contas e ônibus R$ 400, sobram R$ 50. Dia 5 (sem o INSS, R$ 1.299): aluguel R$ 800, reserva R$ 230, sobram R$ 269. No mês, sobram R$ 319 (cenário de exemplo: vale de 40%; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 18! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #salario #dinheiro #vale",
+  "yt_title": "Salário de R$ 2.500 com vale: o plano (Parte 17) #shorts",
+  "yt_desc": "Parte 17 da série \"Salário de R$ X: o plano\". Salário de R$ 2.500 pago em 2 vezes: vale de R$ 1.000 no dia 20 e o resto no dia 5. Sem o INSS (tabela de 2026) ficam R$ 2.299. O vale paga mercado R$ 550 e luz, água, gás e ônibus R$ 400, sobram R$ 50. O dia 5 (R$ 1.299) paga aluguel R$ 800 e reserva R$ 230, sobram R$ 269. No mês, sobram R$ 319. O vale não é dinheiro extra: cada metade tem dono. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário de R$ 2.500 com vale: o que o vale paga e o que fica para o dia 5",
+  "pin": "Plano de um salário de R$ 2.500 pago em 2 vezes, num cenário de exemplo: o que o vale do dia 20 paga e o que fica para o dia 5. Descubra no site como dividir o seu salário e monte o seu plano com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "O vale paga o quê? <em>E o dia 5?</em>",
+  "value": "R$ 1.000",
+  "label": "num cenário de exemplo",
+  "cta": "Faça a sua conta →"
+ }
+}
