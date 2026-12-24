@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-24",
+  "series": "frase",
+  "series_name": "Frase de Ferro",
+  "title": "Deus não mandou um conselho. Mandou o Filho.",
+  "slides": [
+    {
+      "layout": "photo",
+      "image": "img/foto.jpg",
+      "focus": "center 40%",
+      "tag": "FRASE DE FERRO",
+      "big": true,
+      "title": "Deus não mandou um conselho. <em style=\"color:#E3B566\">Mandou o Filho</em>.",
+      "body": "“Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna.” João 3:16 · ARA"
+    }
+  ],
+  "caption": "Deus não mandou um conselho. Mandou o Filho.\n\n\"Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito…\" (Jo 3:16).\n\nFeliz Natal. Envie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#homemdedeus #homemcristao #natal #feliznatal #forjadaalma #biblia #fraseforte",
+  "caption_facebook": "Hoje é véspera de Natal. Antes da ceia, dos presentes e da correria, vale lembrar o que de fato aconteceu.\n\nDeus não resolveu o nosso problema mandando um conselho, uma lista de regras ou um bom exemplo. Ele veio pessoalmente. \"Porque Deus amou ao mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna\" (João 3:16).\n\nHomem, hoje à noite, antes de comer, leia esse versículo em voz alta para a sua família. Depois agradeça a Deus pelo presente que é Jesus.\n\nFeliz Natal da Forja da Alma para você e sua casa.\n\n#homemcristao #forjadaalma #natal",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "FRASE DE FERRO", "text": "Deus não mandou <em>um conselho</em>."},
+      {"kicker": "NA PRIMEIRA NOITE DE NATAL", "text": "Ele veio <em>pessoalmente</em>."},
+      {"kicker": "A FRASE DE HOJE", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Deus não mandou um conselho. Ele veio pessoalmente. A frase de hoje está no perfil 👆\n\n#homemdedeus #forjadaalma #natal #fraseforte",
+    "caption_facebook": "Deus não mandou um conselho. Ele veio pessoalmente. A frase de hoje está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
