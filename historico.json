@@ -2341,5 +2341,26 @@
    "fb_reel_link": "https://www.facebook.com/reel/1703659461136170",
    "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
   }
+ },
+ {
+  "data": "2026-12-24",
+  "serie": "frase",
+  "titulo": "Deus não mandou um conselho. Mandou o Filho.",
+  "tema": "véspera de Natal: Deus deu o Filho",
+  "versiculos": [
+   "João 3:16"
+  ],
+  "foto": "pixabay:10324870",
+  "formato": "1 slide foto + teaser com foto",
+  "links": {
+   "feed_id": "18132973603884500",
+   "feed_link": "https://www.instagram.com/p/DhVI6H4lMcB/",
+   "reel_id": "18137512015764145",
+   "reel_link": "https://www.instagram.com/reel/DhVI770pSZo/",
+   "fb_feed_id": "1356501027551861_122132653587506150",
+   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132653587506150",
+   "fb_reel_id": "4879962475623701",
+   "fb_reel_link": "https://www.facebook.com/reel/4879962475623701"
+  }
  }
 ]
