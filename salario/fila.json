@@ -1831,6 +1831,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7722511905574636821"
     }
    }
+  },
+  {
+   "dia": 60,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-2500-vale-parte17",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 17: salário R$ 2.500 pago com vale (INSS 2026 R$ 200,69, líquido R$ 2.299): vale de 40% no dia 20 (R$ 1.000) paga mercado 550 e contas e ônibus 400, sobra 50; dia 5 (R$ 1.299) paga aluguel 800 e reserva 230, sobra 269; no mês sobram 319; 'o vale não é dinheiro extra' (notif 'Adiantamento recebido R$ 1.000,00') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 24/12; --so tt,yt,ig. IG 21,7 s, TT 27,6 s, YT 23,9 s. Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima: Parte 18 com versículo (R$ 3.000, outro ângulo).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-24T12:00-03:00",
+    "links": {
+     "ig_id": "17974347096198710",
+     "ig_link": "https://www.instagram.com/reel/DhVeDzwBPpD/",
+     "yt_id": "u7FCpm2a86o",
+     "yt_link": "https://youtube.com/shorts/u7FCpm2a86o",
+     "tt_id": "6b2d32ffd256f8ae321f9b61",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7722885023543594241"
+    }
+   }
   }
  ]
 }
