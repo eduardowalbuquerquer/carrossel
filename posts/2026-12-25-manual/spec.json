@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-25",
+  "series": "manual",
+  "series_name": "Manual do Homem",
+  "title": "Como cuidar de quem está sozinho neste Natal",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 35%", "tag": "MANUAL DO HOMEM", "big": true, "title": "Hoje alguém perto de você <em style=\"color:#E3B566\">vai comer sozinho</em>.", "body": "4 passos para não deixar isso acontecer. Salve →"},
+    {"layout": "text", "theme": "dark", "tag": "A MISSÃO", "title": "Natal é Deus vindo até nós. <em style=\"color:#E3B566\">Vá até alguém</em>.",
+      "quote": {"text": "Deus faz que o solitário more em família…", "ref": "Salmos 68:6 · ARA"},
+      "body": "Muitas vezes, a família que Deus usa para isso é a sua."},
+    {"layout": "list", "theme": "light", "tag": "OS 4 PASSOS", "title": "Faça ainda hoje", "items": [
+      {"num": "01", "title": "Lembre um nome", "desc": "Um viúvo, um idoso, um irmão solteiro, um colega longe de casa."},
+      {"num": "02", "title": "Ligue antes do almoço", "desc": "Uma ligação vale mais que um áudio no grupo."},
+      {"num": "03", "title": "Abra a mesa", "desc": "Convide para comer ou leve um prato até ele."},
+      {"num": "04", "title": "Volte em janeiro", "desc": "A solidão não acaba no dia 26."}
+    ]},
+    {"layout": "text", "theme": "dark", "tag": "ISSO É FÉ NA PRÁTICA", "title": "Religião de verdade <em style=\"color:#E3B566\">bate na porta</em>.",
+      "quote": {"text": "A religião pura e sem mácula, para com o nosso Deus e Pai, é esta: visitar os órfãos e as viúvas nas suas tribulações…", "ref": "Tiago 1:27 · ARA"},
+      "body": "Não precisa de discurso. Presença já prega."},
+    {"layout": "text", "theme": "light", "tag": "E SE O SOZINHO FOR VOCÊ", "title": "Não se esconda. <em style=\"color:#C8892C\">Aceite o convite</em>.",
+      "body": "Se este Natal está vazio, procure hoje a sua igreja ou um irmão. Deus coloca o solitário em família, e a família dEle é a igreja. Pedir companhia não é fraqueza."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Comente TESTE e descubra qual homem da Bíblia você é hoje."}
+  ],
+  "caption": "Hoje alguém perto de você vai comer sozinho.\n\n1. Lembre um nome\n2. Ligue antes do almoço\n3. Abra a mesa\n4. Volte em janeiro\n\n\"Deus faz que o solitário more em família\" (Sl 68:6).\n\nFeliz Natal. Salve e envie para um irmão.\n\n#homemdedeus #homemcristao #natal #feliznatal #forjadaalma #biblia #amoraoproximo",
+  "caption_facebook": "Feliz Natal! Enquanto muitas casas estão cheias hoje, alguém perto de você vai almoçar sozinho: um viúvo, um idoso do bairro, um irmão solteiro da igreja, um colega que mora longe da família.\n\nA Bíblia diz que \"Deus faz que o solitário more em família\" (Salmos 68:6), e quase sempre Ele usa uma família de verdade para isso. Tiago é direto: \"A religião pura e sem mácula, para com o nosso Deus e Pai, é esta: visitar os órfãos e as viúvas nas suas tribulações\" (Tiago 1:27).\n\nQuatro passos para hoje: lembre um nome, ligue antes do almoço, abra a sua mesa ou leve um prato, e volte em janeiro, porque a solidão não acaba no dia 26.\n\nE se o sozinho for você, procure hoje a sua igreja ou um irmão. Pedir companhia não é fraqueza.\n\nTeste grátis \"Qual homem da Bíblia você é hoje?\": link no perfil do Instagram @forjadaalma.oficial.\n\n#homemcristao #forjadaalma #natal",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "MANUAL DO HOMEM", "text": "Hoje alguém perto de você <em>vai comer sozinho</em>."},
+      {"kicker": "4 PASSOS", "text": "Para não deixar <em>isso acontecer</em>."},
+      {"kicker": "O MANUAL COMPLETO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Hoje alguém perto de você vai comer sozinho. Os 4 passos estão no perfil 👆\n\n#homemdedeus #forjadaalma #natal #homemcristao",
+    "caption_facebook": "Hoje alguém perto de você vai comer sozinho. Os 4 passos estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
