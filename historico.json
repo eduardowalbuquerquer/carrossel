@@ -2381,5 +2381,27 @@
    "fb_reel_link": "https://www.facebook.com/reel/1888447679239497",
    "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
   }
+ },
+ {
+  "data": "2026-12-25",
+  "serie": "manual",
+  "titulo": "Como cuidar de quem está sozinho neste Natal",
+  "tema": "solidão no Natal; visitar o solitário",
+  "versiculos": [
+   "Salmos 68:6",
+   "Tiago 1:27"
+  ],
+  "foto": "pixabay:844207",
+  "formato": "carrossel 6 + teaser com foto",
+  "links": {
+   "feed_id": "18125224424068696",
+   "feed_link": "https://www.instagram.com/p/DhXtzS4kdK1/",
+   "reel_id": "18125987662959868",
+   "reel_link": "https://www.instagram.com/reel/DhXt0z2Ncmz/",
+   "fb_feed_id": "1356501027551861_122132878899506150",
+   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132878899506150",
+   "fb_reel_id": "2250462783015688",
+   "fb_reel_link": "https://www.facebook.com/reel/2250462783015688"
+  }
  }
 ]
