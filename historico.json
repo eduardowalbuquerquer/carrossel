@@ -2403,5 +2403,24 @@
    "fb_reel_id": "2250462783015688",
    "fb_reel_link": "https://www.facebook.com/reel/2250462783015688"
   }
+ },
+ {
+  "data": "2026-12-25",
+  "serie": "reels",
+  "titulo": "A festa acabou. Jesus ficou na sua casa?",
+  "tema": "levar Jesus para a rotina depois do Natal",
+  "versiculos": [
+   "Lucas 2:19",
+   "Lucas 2:20"
+  ],
+  "foto": null,
+  "formato": "Reels da Noite 6 quadros só texto, TESTE",
+  "links": {
+   "reel_id": "18441653785151378",
+   "reel_link": "https://www.instagram.com/reel/DhYynmYBeX0/",
+   "fb_reel_id": "1310771217938317",
+   "fb_reel_link": "https://www.facebook.com/reel/1310771217938317",
+   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+  }
  }
 ]
