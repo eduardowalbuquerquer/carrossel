@@ -1851,6 +1851,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7722885023543594241"
     }
    }
+  },
+  {
+   "dia": 61,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-3000-meta2027-parte18",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 18: salário R$ 3.000 e a meta de 2027 (INSS 2026 R$ 248,60, líquido R$ 2.751), abre com Provérbios 21:20 (paráfrase 'Em resumo': na casa do sábio há tesouro guardado; o insensato gasta tudo): meta R$ 300 primeiro, aluguel 900, contas e ônibus 450, mercado 650, sobra 451; 12 x 300 = R$ 3.600 em 2027 (notif 'Meta 2027 criada') (valores de exemplo)",
+    "nota": "Modo foco 21 dias; criado pela rotina das 12h de 25/12; --so tt,yt,ig. IG 26,3 s, TT 28,6 s, YT 23,7 s. Versículo em paráfrase porque o texto ARA de Pv 21:20 varia entre fontes. Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Modo foco termina em 26/12 (Parte 19 = R$ 3.500, sem versículo).",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-25T12:00-03:00",
+    "links": {
+     "ig_id": "18137666323681890",
+     "ig_link": "https://www.instagram.com/reel/DhYCIJoPtx4/",
+     "yt_id": "oTHmk4Ujr6I",
+     "yt_link": "https://youtube.com/shorts/oTHmk4Ujr6I",
+     "tt_id": "6b2e830373b72b98a4b59399",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7723254463271652628"
+    }
+   }
   }
  ]
 }
