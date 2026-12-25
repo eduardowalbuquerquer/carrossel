@@ -596,5 +596,16 @@
   "yt_id": "5frhgwgC0Ic",
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY)",
   "publicado_em": "2026-12-24 (BRT), só YouTube"
+ },
+ {
+  "pasta": "posts/a46-sobremesa-natal-maca-assada",
+  "slot": "manha",
+  "data": "2026-12-25",
+  "nota": "Modo foco: fila da manhã vazia, roteiro criado pela rotina (sobremesa do almoço de Natal: maçã assada com nozes e canela, mesma receita do a33; hook cena-10, passos cena-16; 18,2 s TT / 17,5 s YT; só TT+YT). Publicado com PAGES_BASE_URL raw.githubusercontent. TikTok NÃO saiu: Buffer 401 'Access token is not valid' (DETOX_BUFFER_KEY inválida desde 22/12, 4º dia).",
+  "redes": "tt,yt",
+  "yt_link": "https://youtube.com/shorts/89e2snfyiiU",
+  "yt_id": "89e2snfyiiU",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY)",
+  "publicado_em": "2026-12-25 (BRT), só YouTube"
  }
 ]
