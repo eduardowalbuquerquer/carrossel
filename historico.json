@@ -1,2426 +1,2449 @@
 [
- {
-  "data": "2026-10-11",
-  "serie": "pergunta",
-  "titulo": "Se seu filho fizesse tudo o que você faz, ele seria um homem melhor?",
-  "tema": "paternidade, exemplo, integridade",
-  "versiculos": [],
-  "feed": "https://www.instagram.com/p/DeWltnpHETw/",
-  "reel": "https://www.instagram.com/reel/DeWlvrCiJ0-/"
- },
- {
-  "data": "2026-10-12",
-  "serie": "arquetipo",
-  "titulo": "Jacó: o homem que vive de esquema",
-  "tema": "manipulação, atalhos, quebrantamento",
-  "personagem": "Jacó",
-  "versiculos": [
-   "Gálatas 6:7",
-   "Gênesis 32:28"
-  ],
-  "feed": "https://www.instagram.com/p/DeZK-GwHOSQ/",
-  "reel": "https://www.instagram.com/reel/DeZK_wECZ_U/"
- },
- {
-  "data": "2026-10-13",
-  "serie": "versiculo",
-  "titulo": "Portai-vos varonilmente",
-  "tema": "vigilância, firmeza na fé, força com amor",
-  "versiculos": [
-   "1 Coríntios 16:13",
-   "1 Coríntios 16:14"
-  ],
-  "feed": "https://www.instagram.com/p/Debv0Y3FpfK/",
-  "reel": "https://www.instagram.com/reel/Debv1gKCfKf/",
-  "fb_feed": "https://www.facebook.com/122103158103506150/posts/122103158055506150",
-  "fb_reel": "https://www.facebook.com/reel/1898364277996789/"
- },
- {
-  "data": "2026-10-14",
-  "serie": "mito",
-  "titulo": "4 mentiras sobre ser homem",
-  "tema": "emoção, liderança servidora, comunhão, entrega no casamento",
-  "versiculos": [
-   "João 11:35",
-   "Marcos 10:43",
-   "Eclesiastes 4:9"
-  ],
-  "feed": "https://www.instagram.com/p/DeeUcqXnPJl/",
-  "reel": "https://www.instagram.com/reel/DeeUd0_jdxJ/",
-  "fb_feed": "https://www.facebook.com/122103158103506150/posts/122103566835506150",
-  "fb_reel": "https://www.facebook.com/reel/1163164126035383"
- },
- {
-  "data": "2026-10-14",
-  "serie": "reels",
-  "titulo": "Por que só força de vontade não vence a tentação",
-  "tema": "pureza, tentação, rendição diária, prestação de contas",
-  "versiculos": [
-   "Gálatas 5:16",
-   "1 Coríntios 10:13",
-   "Gênesis 39:12",
-   "Salmo 119:9",
-   "Tiago 5:16"
-  ],
-  "reel": "https://www.instagram.com/reel/DefYtttEjtr/",
-  "fb_reel": "https://www.facebook.com/reel/1823784305640140"
- },
- {
-  "data": "2026-10-15",
-  "serie": "frase",
-  "titulo": "O fogo que te queima hoje é o mesmo que te forja",
-  "tema": "provação, perseverança, sofrimento com propósito",
-  "versiculos": [
-   "Tiago 1:3"
-  ],
-  "feed": "https://www.instagram.com/p/Deg5KJ9oATM/",
-  "reel": "https://www.instagram.com/reel/Deg5Pd8DPQR/",
-  "fb_feed": "https://www.facebook.com/122103158103506150/posts/122104536417506150",
-  "fb_reel": "https://www.facebook.com/reel/1666017445069975"
- },
- {
-  "data": "2026-10-15",
-  "serie": "reels",
-  "titulo": "Antes de mais romance, seu casamento precisa de entrega",
-  "tema": "casamento, marido servo, oração a dois",
-  "versiculos": [
-   "Efésios 5:25",
-   "Colossenses 3:19",
-   "1 Pedro 3:7"
-  ],
-  "reel": "https://www.instagram.com/reel/Deh926_E5Kc/",
-  "fb_reel": "https://www.facebook.com/reel/2515160715671540"
- },
- {
-  "data": "2026-10-16",
-  "serie": "manual",
-  "titulo": "O devocional de 15 minutos",
-  "tema": "devocional, oração, disciplina espiritual, graça",
-  "versiculos": [
-   "Marcos 1:35",
-   "Salmo 5:3"
-  ],
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DejeG37lWcQ/",
-   "instagram_reel": "https://www.instagram.com/reel/DejeIefCSpf/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122105584017506150",
-   "facebook_reel": "https://www.facebook.com/reel/2509394336212231"
+  {
+    "data": "2026-10-11",
+    "serie": "pergunta",
+    "titulo": "Se seu filho fizesse tudo o que você faz, ele seria um homem melhor?",
+    "tema": "paternidade, exemplo, integridade",
+    "versiculos": [],
+    "feed": "https://www.instagram.com/p/DeWltnpHETw/",
+    "reel": "https://www.instagram.com/reel/DeWlvrCiJ0-/"
+  },
+  {
+    "data": "2026-10-12",
+    "serie": "arquetipo",
+    "titulo": "Jacó: o homem que vive de esquema",
+    "tema": "manipulação, atalhos, quebrantamento",
+    "personagem": "Jacó",
+    "versiculos": [
+      "Gálatas 6:7",
+      "Gênesis 32:28"
+    ],
+    "feed": "https://www.instagram.com/p/DeZK-GwHOSQ/",
+    "reel": "https://www.instagram.com/reel/DeZK_wECZ_U/"
+  },
+  {
+    "data": "2026-10-13",
+    "serie": "versiculo",
+    "titulo": "Portai-vos varonilmente",
+    "tema": "vigilância, firmeza na fé, força com amor",
+    "versiculos": [
+      "1 Coríntios 16:13",
+      "1 Coríntios 16:14"
+    ],
+    "feed": "https://www.instagram.com/p/Debv0Y3FpfK/",
+    "reel": "https://www.instagram.com/reel/Debv1gKCfKf/",
+    "fb_feed": "https://www.facebook.com/122103158103506150/posts/122103158055506150",
+    "fb_reel": "https://www.facebook.com/reel/1898364277996789/"
+  },
+  {
+    "data": "2026-10-14",
+    "serie": "mito",
+    "titulo": "4 mentiras sobre ser homem",
+    "tema": "emoção, liderança servidora, comunhão, entrega no casamento",
+    "versiculos": [
+      "João 11:35",
+      "Marcos 10:43",
+      "Eclesiastes 4:9"
+    ],
+    "feed": "https://www.instagram.com/p/DeeUcqXnPJl/",
+    "reel": "https://www.instagram.com/reel/DeeUd0_jdxJ/",
+    "fb_feed": "https://www.facebook.com/122103158103506150/posts/122103566835506150",
+    "fb_reel": "https://www.facebook.com/reel/1163164126035383"
+  },
+  {
+    "data": "2026-10-14",
+    "serie": "reels",
+    "titulo": "Por que só força de vontade não vence a tentação",
+    "tema": "pureza, tentação, rendição diária, prestação de contas",
+    "versiculos": [
+      "Gálatas 5:16",
+      "1 Coríntios 10:13",
+      "Gênesis 39:12",
+      "Salmo 119:9",
+      "Tiago 5:16"
+    ],
+    "reel": "https://www.instagram.com/reel/DefYtttEjtr/",
+    "fb_reel": "https://www.facebook.com/reel/1823784305640140"
+  },
+  {
+    "data": "2026-10-15",
+    "serie": "frase",
+    "titulo": "O fogo que te queima hoje é o mesmo que te forja",
+    "tema": "provação, perseverança, sofrimento com propósito",
+    "versiculos": [
+      "Tiago 1:3"
+    ],
+    "feed": "https://www.instagram.com/p/Deg5KJ9oATM/",
+    "reel": "https://www.instagram.com/reel/Deg5Pd8DPQR/",
+    "fb_feed": "https://www.facebook.com/122103158103506150/posts/122104536417506150",
+    "fb_reel": "https://www.facebook.com/reel/1666017445069975"
+  },
+  {
+    "data": "2026-10-15",
+    "serie": "reels",
+    "titulo": "Antes de mais romance, seu casamento precisa de entrega",
+    "tema": "casamento, marido servo, oração a dois",
+    "versiculos": [
+      "Efésios 5:25",
+      "Colossenses 3:19",
+      "1 Pedro 3:7"
+    ],
+    "reel": "https://www.instagram.com/reel/Deh926_E5Kc/",
+    "fb_reel": "https://www.facebook.com/reel/2515160715671540"
+  },
+  {
+    "data": "2026-10-16",
+    "serie": "manual",
+    "titulo": "O devocional de 15 minutos",
+    "tema": "devocional, oração, disciplina espiritual, graça",
+    "versiculos": [
+      "Marcos 1:35",
+      "Salmo 5:3"
+    ],
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DejeG37lWcQ/",
+      "instagram_reel": "https://www.instagram.com/reel/DejeIefCSpf/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122105584017506150",
+      "facebook_reel": "https://www.facebook.com/reel/2509394336212231"
+    }
+  },
+  {
+    "data": "2026-10-16",
+    "serie": "reels",
+    "titulo": "Perdoar não é fingir que não doeu",
+    "tema": "perdão, rancor, entregar a vingança a Deus, graça",
+    "versiculos": [
+      "Efésios 4:32",
+      "Romanos 12:19"
+    ],
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Deki5CwHeu7/",
+      "facebook_reel": "https://www.facebook.com/reel/2246381192602687",
+      "tiktok": "não publicado (conta pública, app ainda sem auditoria)"
+    }
+  },
+  {
+    "data": "2026-10-17",
+    "serie": "cena",
+    "titulo": "Neemias: o homem que reconstruiu o muro",
+    "tema": "Neemias, oração antes da ação, perseverança, foco na obra",
+    "versiculos": [
+      "Neemias 1:3-4",
+      "Neemias 4:17",
+      "Neemias 6:15",
+      "Neemias 6:3"
+    ],
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DemCxluFRj8/",
+      "instagram_reel": "https://www.instagram.com/reel/DemCzSDlycH/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122106600873506150",
+      "facebook_reel": "https://www.facebook.com/reel/3732782850192706"
+    }
+  },
+  {
+    "date": "2026-10-17",
+    "series": "reels",
+    "title": "Seu trabalho também é culto",
+    "tema": "trabalho",
+    "versiculos": [
+      "Gênesis 2:15",
+      "Colossenses 3:23"
+    ],
+    "reel_link": "https://www.instagram.com/reel/DenHlhMjPyI/",
+    "fb_reel_link": "https://www.facebook.com/reel/957152653670041",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-18",
+    "series": "pergunta",
+    "title": "De quem é a aprovação que você mais busca?",
+    "tema": "aprovação de Deus x aplauso dos homens",
+    "versiculos": [
+      "Gálatas 1:10"
+    ],
+    "feed_link": "https://www.instagram.com/p/DeonjmkG1_z/",
+    "reel_link": "https://www.instagram.com/reel/DeonlINk7kc/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122107551003506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1864112154945957"
+  },
+  {
+    "date": "2026-10-18",
+    "series": "reels",
+    "title": "Domingo à noite e a ansiedade da segunda",
+    "tema": "ansiedade",
+    "versiculos": [
+      "Filipenses 4:6",
+      "1 Pedro 5:7"
+    ],
+    "reel_link": "https://www.instagram.com/reel/DepvPt2CDYF/",
+    "fb_reel_link": "https://www.facebook.com/reel/1664183035375097",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-19",
+    "series": "arquetipo",
+    "title": "Sansão: o homem forte que não governava a si mesmo",
+    "tema": "domínio próprio",
+    "personagem": "Sansão",
+    "versiculos": [
+      "Juízes 16:20",
+      "Provérbios 16:32"
+    ],
+    "feed_link": "https://www.instagram.com/p/DerMhr1EXVd/",
+    "reel_link": "https://www.instagram.com/reel/DerMjsiEeX_/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122108443611506150",
+    "fb_reel_link": "https://www.facebook.com/reel/2184745529117530"
+  },
+  {
+    "date": "2026-10-19",
+    "series": "reels",
+    "title": "Coragem de falar a verdade, com amor",
+    "tema": "coragem / verdade em amor",
+    "versiculos": [
+      "Efésios 4:15",
+      "Josué 1:9"
+    ],
+    "reel_link": "https://www.instagram.com/reel/DesRasOFK-G/",
+    "fb_reel_link": "https://www.facebook.com/reel/1661083089070924",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-20",
+    "series": "versiculo",
+    "title": "Os que esperam no Senhor renovam as forças",
+    "tema": "cansaço / força renovada",
+    "versiculos": [
+      "Isaías 40:31"
+    ],
+    "foto": "pixabay:4385430",
+    "feed_link": "https://www.instagram.com/p/DetxJP7IENV/",
+    "reel_link": "https://www.instagram.com/reel/DetxLRJk4N9/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122109396507506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1442781637797702"
+  },
+  {
+    "date": "2026-10-20",
+    "series": "reels",
+    "title": "Ferro afia ferro: o homem precisa de amigos",
+    "tema": "amizade entre homens",
+    "versiculos": [
+      "Provérbios 27:17",
+      "Hebreus 10:24"
+    ],
+    "reel_link": "https://www.instagram.com/reel/Deu2B9IFLsC/",
+    "fb_reel_link": "https://www.facebook.com/reel/1111812171827654",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-21",
+    "series": "mito",
+    "title": "Um deslize não faz diferença?",
+    "tema": "pequenas concessões / santidade",
+    "versiculos": [
+      "Tiago 1:15",
+      "Lucas 16:10",
+      "Números 32:23",
+      "1 João 1:9"
+    ],
+    "feed_link": "https://www.instagram.com/p/DewWFBUkavP/",
+    "reel_link": "https://www.instagram.com/reel/DewWHKCimsU/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122109945963506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1642378534139966"
+  },
+  {
+    "date": "2026-10-21",
+    "series": "reels",
+    "title": "Dívida também é escravidão",
+    "tema": "finanças / dívidas",
+    "versiculos": [
+      "Provérbios 22:7",
+      "Mateus 6:21"
+    ],
+    "reel_link": "https://www.instagram.com/reel/Dexa2quAm8l/",
+    "fb_reel_link": "https://www.facebook.com/reel/2177100449893848",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-22",
+    "series": "frase",
+    "title": "Homem de palavra não precisa de contrato",
+    "tema": "integridade / cumprir a palavra",
+    "versiculos": [
+      "Mateus 5:37"
+    ],
+    "foto": "pixabay:3556090",
+    "feed_link": "https://www.instagram.com/p/Dey7GBtnCEU/",
+    "reel_link": "https://www.instagram.com/reel/Dey7PPGDryr/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122110585281506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1610607400811935"
+  },
+  {
+    "date": "2026-10-22",
+    "series": "reels",
+    "title": "Você está em casa. Mas sua família sabe disso?",
+    "tema": "presença do pai / celular em casa",
+    "versiculos": [
+      "Efésios 5:15-16"
+    ],
+    "reel_link": "https://www.instagram.com/reel/Dez_pC_oLi2/",
+    "fb_reel_link": "https://www.facebook.com/reel/1116371457919995",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-23",
+    "series": "manual",
+    "title": "Culto doméstico de 10 minutos",
+    "tema": "culto doméstico / pai que lidera a fé em casa",
+    "versiculos": [
+      "Deuteronômio 6:6-7",
+      "Josué 24:15"
+    ],
+    "feed_link": "https://www.instagram.com/p/De1fu5plZ2I/",
+    "reel_link": "https://www.instagram.com/reel/De1fxQhCMlp/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122111150601506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1953157428978842"
+  },
+  {
+    "date": "2026-10-23",
+    "series": "reels",
+    "title": "Paciente com o chefe. Explosivo com a família?",
+    "tema": "ira em casa / ouvir antes de falar",
+    "versiculos": [
+      "Tiago 1:19-20"
+    ],
+    "reel_link": "https://www.instagram.com/reel/De2keinD59V/",
+    "fb_reel_link": "https://www.facebook.com/reel/1648325980077336",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-24",
+    "series": "cena",
+    "title": "Daniel: o homem que não mudou de hábito diante dos leões",
+    "tema": "Daniel, fidelidade no hábito de oração, coragem",
+    "versiculos": [
+      "Daniel 1:8",
+      "Daniel 6:7",
+      "Daniel 6:10",
+      "Daniel 6:22"
+    ],
+    "foto": "pixabay:4294407",
+    "feed_link": "https://www.instagram.com/p/De4EaKqlc7f/",
+    "reel_link": "https://www.instagram.com/reel/De4Ebo2AOxl/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122111642259506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1682562796641688"
+  },
+  {
+    "date": "2026-10-24",
+    "series": "reels",
+    "title": "O orgulho que não admite erro",
+    "tema": "orgulho / humildade / admitir erro",
+    "versiculos": [
+      "Provérbios 16:18",
+      "Tiago 4:6"
+    ],
+    "reel_link": "https://www.instagram.com/reel/De5JCYWFfuL/",
+    "fb_reel_link": "https://www.facebook.com/reel/2187231425166907",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-25",
+    "series": "pergunta",
+    "title": "Se Cristo voltasse hoje, como Ele te encontraria?",
+    "tema": "volta de Cristo / vigilância no cotidiano",
+    "versiculos": [
+      "Mateus 24:42"
+    ],
+    "feed_link": "https://www.instagram.com/p/De6pUrqFSi6/",
+    "reel_link": "https://www.instagram.com/reel/De6pWrzCWxI/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122112152301506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1135813789365524"
+  },
+  {
+    "date": "2026-10-25",
+    "series": "reels",
+    "title": "Quando a oração não mudou nada (ainda)",
+    "tema": "alegria em Deus na dificuldade / fé quando nada muda",
+    "versiculos": [
+      "Habacuque 3:18"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/De7tx8tAWCp/",
+    "fb_reel_link": "https://www.facebook.com/reel/2175532509981256",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-26",
+    "series": "arquetipo",
+    "title": "Davi: o homem segundo o coração de Deus que caiu e se levantou",
+    "tema": "Davi, queda por ociosidade, confronto, arrependimento verdadeiro",
+    "versiculos": [
+      "2 Samuel 11",
+      "2 Samuel 12:7",
+      "Salmo 51:10"
+    ],
+    "feed_link": "https://www.instagram.com/p/De9OTSNoN1b/",
+    "reel_link": "https://www.instagram.com/reel/De9OV3GCUbz/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122112635793506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1801829121064985"
+  },
+  {
+    "date": "2026-10-26",
+    "series": "reels",
+    "title": "A comparação que apodrece por dentro",
+    "tema": "comparação / inveja nas redes",
+    "versiculos": [
+      "Provérbios 14:30"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/De-S2MejVhH/",
+    "fb_reel_link": "https://www.facebook.com/reel/1509430187735445",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-27",
+    "series": "versiculo",
+    "title": "O que o SENHOR pede de ti, ó homem",
+    "tema": "justiça, misericórdia e humildade",
+    "versiculos": [
+      "Miqueias 6:8"
+    ],
+    "foto": "pixabay:6818253",
+    "feed_link": "https://www.instagram.com/p/De_zEgTEdnQ/",
+    "reel_link": "https://www.instagram.com/reel/De_zGclCM2s/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122113185633506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1891764985138844"
+  },
+  {
+    "date": "2026-10-27",
+    "series": "reels",
+    "title": "Prover não é só pagar as contas",
+    "tema": "homem provedor / cuidar da família além do dinheiro",
+    "versiculos": [
+      "1 Timóteo 5:8"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/DfA3ZvJjdW7/",
+    "fb_reel_link": "https://www.facebook.com/reel/1108274705391580",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-28",
+    "series": "mito",
+    "title": "Descansar é coisa de preguiçoso?",
+    "tema": "descanso / excesso de trabalho / confiança na provisão de Deus",
+    "versiculos": [
+      "Marcos 6:31",
+      "Salmo 127:2",
+      "Eclesiastes 4:6",
+      "Mateus 11:28"
+    ],
+    "feed_link": "https://www.instagram.com/p/DfCYO3_FZB8/",
+    "reel_link": "https://www.instagram.com/reel/DfCYQlNiRxR/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122113611333506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1658520189006231"
+  },
+  {
+    "date": "2026-10-28",
+    "series": "reels",
+    "title": "Não durma com a ofensa",
+    "tema": "ira / ofensa remoendo à noite / entregar a Deus",
+    "versiculos": [
+      "Efésios 4:26",
+      "Salmo 4:4"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/DfDcOcLFVCx/",
+    "fb_reel_link": "https://www.facebook.com/reel/2901479016877180",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-29",
+    "series": "frase",
+    "title": "Quem sabe para onde vai não se apega ao caminho",
+    "tema": "peregrino / pátria no céu / não se apegar a bens e aplauso",
+    "versiculos": [
+      "Filipenses 3:20"
+    ],
+    "foto": "pixabay:10512824",
+    "feed_link": "https://www.instagram.com/p/DfE8pqJkTVV/",
+    "reel_link": "https://www.instagram.com/reel/DfE8waSlVzi/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122114067519506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1864586927747228"
+  },
+  {
+    "date": "2026-10-29",
+    "series": "reels",
+    "title": "Abençoe seus filhos antes de dormir",
+    "tema": "pai que abençoa os filhos / bênção sacerdotal à noite",
+    "versiculos": [
+      "Números 6:24-26"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/DfGA7xKiRmV/",
+    "fb_reel_link": "https://www.facebook.com/reel/1061610040233926",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-30",
+    "series": "manual",
+    "title": "Como guardar a Bíblia na memória",
+    "tema": "memorização da Bíblia / Palavra contra a tentação",
+    "versiculos": [
+      "Mateus 4:4",
+      "Salmo 119:11"
+    ],
+    "feed_link": "https://www.instagram.com/p/DfHhkpAEb_p/",
+    "reel_link": "https://www.instagram.com/reel/DfHhl_wmlW1/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122114566389506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1078429601865693"
+  },
+  {
+    "date": "2026-10-30",
+    "series": "reels",
+    "title": "A piada da roda diz quem você é",
+    "tema": "língua / piada suja e conversa de vestiário / coragem de não rir",
+    "versiculos": [
+      "Efésios 4:29",
+      "Provérbios 18:21"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/DfIl7xJgP4a/",
+    "fb_reel_link": "https://www.facebook.com/reel/1432481185722630",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-10-31",
+    "series": "cena",
+    "title": "Gideão: o homem que se achava o menor",
+    "tema": "Gideão, medo, chamado apesar da fraqueza, glória só de Deus",
+    "versiculos": [
+      "Juízes 6:11",
+      "Juízes 6:12",
+      "Juízes 6:15",
+      "Juízes 6:16",
+      "Juízes 7:2"
+    ],
+    "foto": "pixabay:10370072",
+    "feed_link": "https://www.instagram.com/p/DfKGGc_nNaM/",
+    "reel_link": "https://www.instagram.com/reel/DfKGHqJEqSD/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122115026655506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1686945613033321"
+  },
+  {
+    "date": "2026-10-31",
+    "series": "reels",
+    "title": "Amanhã é domingo: quem levanta a casa?",
+    "tema": "pai que leva a família à igreja / congregar",
+    "versiculos": [
+      "Salmo 122:1",
+      "Hebreus 10:25"
+    ],
+    "formato": "curto 6 quadros 19s",
+    "reel_link": "https://www.instagram.com/reel/DfLKv1QCHhu/",
+    "fb_reel_link": "https://www.facebook.com/reel/1113953648262913",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-11-01",
+    "series": "pergunta",
+    "title": "Quando a Bíblia contraria o que você pensa, quem vence?",
+    "tema": "autoridade das Escrituras / Reforma 509 anos / bereanos",
+    "versiculos": [
+      "Atos 17:11"
+    ],
+    "feed_link": "https://www.instagram.com/p/DfMq1dsEUL6/",
+    "reel_link": "https://www.instagram.com/reel/DfMq255D3sy/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122115486099506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1651829432981201"
+  },
+  {
+    "date": "2026-11-01",
+    "series": "reels",
+    "title": "Crer ou confiar?",
+    "tema": "confiança em Deus / preocupações da semana",
+    "versiculos": [
+      "Provérbios 3:5"
+    ],
+    "foto": "pixabay:4660389",
+    "formato": "curto 6 quadros 19s, com foto de fundo (teste)",
+    "reel_link": "https://www.instagram.com/reel/DfNvdO6DD1y/",
+    "fb_reel_link": "https://www.facebook.com/reel/1929871678137523",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-11-02",
+    "series": "arquetipo",
+    "title": "Saul: o homem que vivia de aparência",
+    "tema": "Saul, medo da opinião dos outros, obediência pela metade, imagem x arrependimento",
+    "versiculos": [
+      "1 Samuel 10:22",
+      "1 Samuel 15:24",
+      "1 Samuel 15:30",
+      "1 Samuel 15:22"
+    ],
+    "feed_link": "https://www.instagram.com/p/DfPQB1eIett/",
+    "reel_link": "https://www.instagram.com/reel/DfPQDMkldXb/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122115909651506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1507732221183581"
+  },
+  {
+    "date": "2026-11-02",
+    "series": "reels",
+    "title": "Seu desânimo chega em casa com você",
+    "tema": "desânimo do pai / falar com a alma / esperar em Deus",
+    "versiculos": [
+      "Salmo 42:5"
+    ],
+    "formato": "curto 6 quadros 19s, só texto",
+    "reel_link": "https://www.instagram.com/reel/DfQUTZTjWZ_/",
+    "fb_reel_link": "https://www.facebook.com/reel/1453683860229712",
+    "tiktok": "SELF_ONLY (privado, sandbox)"
+  },
+  {
+    "date": "2026-11-03",
+    "series": "versiculo",
+    "title": "Renovam-se cada manhã",
+    "tema": "misericórdia renovada / recomeçar após a falha",
+    "versiculos": [
+      "Lamentações 3:22-23"
+    ],
+    "foto": "pixabay:6303992",
+    "formato": "foto + teaser com foto",
+    "feed_link": "https://www.instagram.com/p/DfR0iF-nASX/",
+    "reel_link": "https://www.instagram.com/reel/DfR0jR5EeF_/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122116410513506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1767306704353925"
+  },
+  {
+    "date": "2026-11-03",
+    "series": "reels",
+    "title": "O que entra no seu coração antes de dormir",
+    "tema": "guardar o coração / celular na cama",
+    "versiculos": [
+      "Provérbios 4:23"
+    ],
+    "foto": "pixabay:3985765",
+    "formato": "reels 6 quadros com foto de fundo",
+    "reel_link": "https://www.instagram.com/reel/DfS5WncAeb_/",
+    "fb_reel_link": "https://www.facebook.com/reel/1115236237815952",
+    "tiktok": "SELF_ONLY"
+  },
+  {
+    "date": "2026-11-04",
+    "series": "mito",
+    "title": "Se é pela graça, tanto faz como eu vivo?",
+    "tema": "salvos pela graça para boas obras",
+    "versiculos": [
+      "Romanos 6:1-2",
+      "Efésios 2:8-9",
+      "Tiago 2:17",
+      "Efésios 2:10"
+    ],
+    "foto": "pixabay:4927580 (teaser)",
+    "formato": "6 slides + teaser com foto",
+    "feed_link": "https://www.instagram.com/p/DfUZYsjG0wm/",
+    "reel_link": "https://www.instagram.com/reel/DfUZeWODdc2/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122116821627506150",
+    "fb_reel_link": "https://www.facebook.com/reel/28846289135040233"
+  },
+  {
+    "date": "2026-11-04",
+    "series": "reels",
+    "title": "Antes de dormir, deixe Deus revisar seu dia",
+    "tema": "exame do coração / oração antes de dormir",
+    "versiculos": [
+      "Salmo 139:23-24"
+    ],
+    "formato": "reels 6 quadros só texto",
+    "reel_link": "https://www.instagram.com/reel/DfVeEMIFOl-/",
+    "fb_reel_link": "https://www.facebook.com/reel/1111023851633609",
+    "tiktok": "SELF_ONLY"
+  },
+  {
+    "date": "2026-11-05",
+    "series": "frase",
+    "title": "Pare de explicar o pecado. Abandone-o.",
+    "tema": "arrependimento (frase curta imperativa)",
+    "versiculos": [
+      "Atos 3:19"
+    ],
+    "foto": "pixabay:3528324",
+    "formato": "foto + teaser com foto",
+    "feed_link": "https://www.instagram.com/p/DfW-I6RlmRz/",
+    "reel_link": "https://www.instagram.com/reel/DfW-KU4k1KY/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122117264139506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1679952930389894"
+  },
+  {
+    "date": "2026-11-05",
+    "series": "reels",
+    "title": "O cansaço não te dá direito de explodir em casa",
+    "tema": "pai cansado que explode com os filhos",
+    "versiculos": [
+      "Efésios 6:4"
+    ],
+    "foto": "pixabay:7546818",
+    "formato": "reels 6 quadros com foto de fundo",
+    "reel_link": "https://www.instagram.com/reel/DfYCxHQAtyl/",
+    "fb_reel_link": "https://www.facebook.com/reel/2123230918298170",
+    "tiktok": "SELF_ONLY"
+  },
+  {
+    "date": "2026-11-06",
+    "series": "manual",
+    "title": "Como orar quando você não sabe o que dizer",
+    "tema": "oração com o roteiro do Pai Nosso",
+    "versiculos": [
+      "Mateus 6:7",
+      "Mateus 6:9-13",
+      "Romanos 8:26"
+    ],
+    "foto": "pixabay:1867390 (teaser)",
+    "formato": "6 slides + teaser com foto",
+    "feed_link": "https://www.instagram.com/p/DfZjGWklD_y/",
+    "reel_link": "https://www.instagram.com/reel/DfZjIZQk6Z1/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122117775549506150",
+    "fb_reel_link": "https://www.facebook.com/reel/2666910140434154"
+  },
+  {
+    "date": "2026-11-06",
+    "series": "reels",
+    "title": "Sexta à noite: com quem você vai sentar?",
+    "tema": "companhias / a roda de sexta à noite",
+    "versiculos": [
+      "Salmo 1:1"
+    ],
+    "formato": "reels 6 quadros só texto",
+    "reel_link": "https://www.instagram.com/reel/DfanoXuFAQZ/",
+    "fb_reel_link": "https://www.facebook.com/reel/1797190061555827",
+    "tiktok": "SELF_ONLY"
+  },
+  {
+    "date": "2026-11-07",
+    "series": "cena",
+    "title": "Elias: o profeta que pediu para parar",
+    "tema": "esgotamento / Elias debaixo do zimbro",
+    "personagem": "Elias",
+    "versiculos": [
+      "1 Reis 18:38-39",
+      "1 Reis 19:2",
+      "1 Reis 19:4",
+      "1 Reis 19:7"
+    ],
+    "foto": "pixabay:1850865",
+    "formato": "5 slides capa com foto + teaser com foto",
+    "feed_link": "https://www.instagram.com/p/DfcJMyOlR1O/",
+    "reel_link": "https://www.instagram.com/reel/DfcJO7-lJ4-/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122118186153506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1679511737035325"
+  },
+  {
+    "date": "2026-11-07",
+    "series": "reels",
+    "title": "Amanhã é domingo: vá para ouvir",
+    "tema": "preparar o coração para o culto",
+    "versiculos": [
+      "Eclesiastes 5:1"
+    ],
+    "foto": "pixabay:4670590",
+    "formato": "reels 6 quadros com foto de fundo",
+    "reel_link": "https://www.instagram.com/reel/DfdMXiQApQ7/",
+    "fb_reel_link": "https://www.facebook.com/reel/2104430276848292",
+    "tiktok": "SELF_ONLY"
+  },
+  {
+    "date": "2026-11-08",
+    "series": "pergunta",
+    "title": "Se seus filhos copiarem a sua fé, que fé eles vão ter?",
+    "tema": "paternidade / fé que os filhos copiam",
+    "versiculos": [
+      "Salmo 78:4"
+    ],
+    "formato": "1 slide + teaser só texto",
+    "feed_link": "https://www.instagram.com/p/DfesLP8IF_i/",
+    "reel_link": "https://www.instagram.com/reel/DfesR9zEfbu/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122118546813506150",
+    "fb_reel_link": "https://www.facebook.com/reel/2758607634536010"
+  },
+  {
+    "date": "2026-11-08",
+    "series": "reels",
+    "title": "Antes de encarar a semana, lembre o que Deus já fez",
+    "tema": "memória da fidelidade de Deus (Ebenézer)",
+    "versiculos": [
+      "Salmo 103:2",
+      "1 Samuel 7:12"
+    ],
+    "foto": "pixabay:2806850",
+    "formato": "reels 6 quadros com foto de fundo",
+    "reel_link": "https://www.instagram.com/reel/DffxH5wGRAd/",
+    "fb_reel_link": "https://www.facebook.com/reel/1150163901024174",
+    "tiktok": "SELF_ONLY"
+  },
+  {
+    "data": "2026-11-09",
+    "serie": "arquetipo",
+    "titulo": "Calebe: o homem que não se aposentou da fé",
+    "tema": "perseverança na fé, coragem contra a maioria",
+    "personagem": "Calebe",
+    "versiculos": [
+      "Nm 13:30",
+      "Nm 14:24",
+      "Js 14:12",
+      "Hb 12:1"
+    ],
+    "foto": "pixabay:10201702",
+    "formato": "carrossel 7 slides + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DfhRbUvm-zN/",
+      "ig_reel": "https://www.instagram.com/reel/DfhRh2vEzGG/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122118984171506150",
+      "fb_reel": "https://www.facebook.com/reel/1452352652890995"
+    }
+  },
+  {
+    "data": "2026-11-09",
+    "serie": "reels",
+    "titulo": "Quanto é o suficiente para você?",
+    "tema": "contentamento / corrida por mais",
+    "versiculos": [
+      "Hebreus 13:5"
+    ],
+    "foto": "pixabay:9413772",
+    "formato": "Reels da Noite 6 cenas com foto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DfiV__FD_BR/",
+      "fb_reel": "https://www.facebook.com/reel/1633799221563545",
+      "tiktok": "privado (SELF_ONLY, sandbox)"
+    }
+  },
+  {
+    "data": "2026-11-10",
+    "serie": "versiculo",
+    "titulo": "Não vos conformeis com este século",
+    "tema": "renovação da mente / não se conformar ao mundo",
+    "versiculos": [
+      "Romanos 12:2"
+    ],
+    "foto": "pixabay:21279",
+    "formato": "arte única com foto + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/Dfj2FzUkbKt/",
+      "ig_reel": "https://www.instagram.com/reel/Dfj2K9ziKl4/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122119366779506150",
+      "fb_reel": "https://www.facebook.com/reel/1718699033110630"
+    }
+  },
+  {
+    "data": "2026-11-10",
+    "serie": "reels",
+    "titulo": "O \"amanhã eu começo\" já te custou quanto?",
+    "tema": "procrastinação / disciplina no pequeno",
+    "versiculos": [
+      "Provérbios 6:6"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/Dfk6rVpCqad/",
+      "fb_reel": "https://www.facebook.com/reel/2559966931146607",
+      "tiktok": "privado (SELF_ONLY, sandbox)"
+    }
+  },
+  {
+    "data": "2026-11-11",
+    "serie": "mito",
+    "titulo": "\"Não é fofoca, só estou comentando\"",
+    "tema": "fofoca / língua / maledicência",
+    "versiculos": [
+      "Provérbios 16:28",
+      "Provérbios 11:13",
+      "Tiago 1:26",
+      "Provérbios 26:20"
+    ],
+    "foto": "pixabay:8230528",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/Dfma3DgoDuc/",
+      "ig_reel": "https://www.instagram.com/reel/Dfma6tLFNgB/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122120016123506150",
+      "fb_reel": "https://www.facebook.com/reel/1507543244597565"
+    }
+  },
+  {
+    "data": "2026-11-11",
+    "serie": "reels",
+    "titulo": "Homem forte também pede ajuda",
+    "tema": "pedir ajuda / carregar fardos juntos",
+    "versiculos": [
+      "Gálatas 6:2"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DfnfhtugTwm/",
+      "fb_reel": "https://www.facebook.com/reel/1946250469873855",
+      "tiktok": "privado (SELF_ONLY, sandbox)"
+    }
+  },
+  {
+    "data": "2026-11-12",
+    "serie": "frase",
+    "titulo": "Ouvir não te sustenta na tempestade. Praticar, sim.",
+    "tema": "praticar a Palavra / casa sobre a rocha",
+    "versiculos": [
+      "Mateus 7:24"
+    ],
+    "foto": "pixabay:7539264",
+    "formato": "arte única com foto + teaser com foto (via jsDelivr)",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/Dfo__SqG-DO/",
+      "ig_reel": "https://www.instagram.com/reel/DfpADNJGCD4/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122120432937506150",
+      "fb_reel": "https://www.facebook.com/reel/2357801898385686"
+    }
+  },
+  {
+    "data": "2026-11-12",
+    "serie": "reels",
+    "titulo": "Você aceita ser corrigido?",
+    "tema": "aceitar correção / ensinabilidade",
+    "versiculos": [
+      "Provérbios 12:1"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DfqEU2dkcir/",
+      "fb_reel": "https://www.facebook.com/reel/1126225263551090",
+      "tiktok": "privado (SELF_ONLY, sandbox)"
+    }
+  },
+  {
+    "data": "2026-11-13",
+    "serie": "manual",
+    "titulo": "Como pedir perdão sem usar \"mas\"",
+    "tema": "pedir perdão / reconciliação / confissão",
+    "versiculos": [
+      "Mateus 5:24",
+      "Provérbios 28:13"
+    ],
+    "foto": "pixabay:515518",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DfrkkpCEWjA/",
+      "ig_reel": "https://www.instagram.com/reel/DfrkmNvj47E/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122120809311506150",
+      "fb_reel": "https://www.facebook.com/reel/1791126768851738"
+    }
+  },
+  {
+    "data": "2026-11-13",
+    "serie": "reels",
+    "titulo": "Você dá com a mão fechada?",
+    "tema": "generosidade / dar com alegria",
+    "versiculos": [
+      "2 Coríntios 9:7"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DfspDe4kufa/",
+      "fb_reel": "https://www.facebook.com/reel/1452914266808399",
+      "tiktok": "privado (SELF_ONLY, sandbox)"
+    }
+  },
+  {
+    "data": "2026-11-14",
+    "serie": "cena",
+    "titulo": "Josias: o rei que achou a Palavra perdida",
+    "tema": "Bíblia esquecida, humildade diante da Palavra, obediência",
+    "versiculos": [
+      "2 Reis 22:8",
+      "2 Reis 22:11",
+      "2 Reis 22:19"
+    ],
+    "foto": "pixabay:2692556",
+    "formato": "5 slides + teaser",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DfuJZiIINMd/",
+      "ig_reel": "https://www.instagram.com/reel/DfuJanGmRGJ/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122121179985506150",
+      "fb_reel": "https://www.facebook.com/reel/1525306049473395"
+    }
+  },
+  {
+    "data": "2026-11-14",
+    "serie": "reels",
+    "titulo": "Sábado à noite, sozinho com o celular",
+    "tema": "pureza, celular à noite, prestação de contas",
+    "versiculos": [
+      "Jó 31:1",
+      "2 Timóteo 2:22"
+    ],
+    "foto": "pixabay:8057248",
+    "formato": "Reels 6 cenas com foto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DfvOAE7APtR/",
+      "fb_reel": "https://www.facebook.com/reel/2249047552627299",
+      "tiktok": "privado (sandbox)"
+    }
+  },
+  {
+    "data": "2026-11-15",
+    "serie": "pergunta",
+    "titulo": "Que cisterna você está cavando?",
+    "tema": "ídolos do coração, sede que só Deus mata",
+    "versiculos": [
+      "Jeremias 2:13"
+    ],
+    "foto": "pixabay:5439235",
+    "formato": "1 slide + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DfwuMMIFqpG/",
+      "ig_reel": "https://www.instagram.com/reel/DfwuNWlj9OE/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122121556983506150",
+      "fb_reel": "https://www.facebook.com/reel/1660581645470380"
+    }
+  },
+  {
+    "data": "2026-11-15",
+    "serie": "reels",
+    "titulo": "Deus não precisa da sua performance",
+    "tema": "graça na fraqueza, cansaço de domingo à noite",
+    "versiculos": [
+      "2 Coríntios 12:9"
+    ],
+    "foto": "pixabay:4207514",
+    "formato": "Reels 6 cenas com foto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DfyH0yGiXGA/",
+      "fb_reel": "https://www.facebook.com/reel/1164829536118259",
+      "tiktok": "falhou (Buffer: erro sem mensagem)"
+    }
+  },
+  {
+    "data": "2026-11-16",
+    "serie": "arquetipo",
+    "titulo": "Jônatas: o amigo que fortalece",
+    "tema": "amizade entre homens, lealdade, fortalecer a fé do irmão",
+    "versiculos": [
+      "1 Samuel 18:1",
+      "1 Samuel 23:16",
+      "Provérbios 18:24"
+    ],
+    "foto": "pixabay:1850646",
+    "formato": "7 slides + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DfzS-WXFDn7/",
+      "ig_reel": "https://www.instagram.com/reel/DfzTAMiDp-e/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122121913125506150",
+      "fb_reel": "https://www.facebook.com/reel/1622531932423076"
+    }
+  },
+  {
+    "data": "2026-11-16",
+    "serie": "reels",
+    "titulo": "Antes de abrir a porta de casa",
+    "tema": "ira em casa, chegar do trabalho em paz",
+    "versiculos": [
+      "Provérbios 15:1"
+    ],
+    "foto": "pixabay:499986",
+    "formato": "Reels 6 cenas com foto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/Df0XowoAYV1/",
+      "fb_reel": "https://www.facebook.com/reel/1818084646062759",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7708891588168043828"
+    }
+  },
+  {
+    "data": "2026-11-17",
+    "serie": "versiculo",
+    "titulo": "Entrega o teu caminho ao SENHOR",
+    "tema": "controle, ansiedade, confiar em Deus",
+    "versiculos": [
+      "Salmo 37:5"
+    ],
+    "foto": "pixabay:1943586",
+    "formato": "1 arte + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/Df13q2LllGS/",
+      "ig_reel": "https://www.instagram.com/reel/Df13sKbk5yp/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122122265763506150",
+      "fb_reel": "https://www.facebook.com/reel/986367847393379"
+    }
+  },
+  {
+    "data": "2026-11-17",
+    "serie": "reels",
+    "titulo": "Quem te apresentou a Bíblia?",
+    "tema": "convidar um amigo para ler a Bíblia",
+    "versiculos": [
+      "Salmo 119:105"
+    ],
+    "foto": null,
+    "formato": "Reels 6 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/Df28VSAIGzA/",
+      "fb_reel": "https://www.facebook.com/reel/3752960451510033",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7709262342177033524"
+    }
+  },
+  {
+    "date": "2026-11-18",
+    "series": "mito",
+    "title": "4 mentiras sobre a vontade de Deus",
+    "tema": "vontade de Deus / sinais / desejo do coração",
+    "versiculos": [
+      "João 16:33",
+      "Tiago 1:5",
+      "1 Tessalonicenses 4:3",
+      "Jeremias 17:9"
+    ],
+    "foto": "pixabay:2597277",
+    "formato": "carrossel 6 slides + teaser",
+    "feed_link": "https://www.instagram.com/p/Df4c10noAb1/",
+    "reel_link": "https://www.instagram.com/reel/Df4c3IDjkKJ/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122122586871506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1453374116903465"
+  },
+  {
+    "date": "2026-11-18",
+    "series": "reels",
+    "title": "Quando puxam o seu tapete",
+    "tema": "injustiça / traição / José no Egito / não guardar rancor",
+    "versiculos": [
+      "Gênesis 50:20"
+    ],
+    "foto": null,
+    "formato": "reels 8 cenas, só texto",
+    "reel_link": "https://www.instagram.com/reel/Df5hO1EDz8B/",
+    "fb_reel_link": "https://www.facebook.com/reel/2018541295480595",
+    "tiktok": "https://tiktok.com/@forjadaalma8/video/7709633663222156564"
+  },
+  {
+    "date": "2026-11-19",
+    "series": "frase",
+    "title": "Seus dias têm fim. Viva como quem sabe disso.",
+    "tema": "brevidade da vida / adiar o que importa / sabedoria",
+    "versiculos": [
+      "Salmo 90:12"
+    ],
+    "foto": "pixabay:7072378",
+    "formato": "foto única + teaser",
+    "feed_link": "https://www.instagram.com/p/Df7BsFnIHi6/",
+    "reel_link": "https://www.instagram.com/reel/Df7Bt07DrFl/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122122931349506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1022787354209684"
+  },
+  {
+    "date": "2026-11-19",
+    "series": "reels",
+    "title": "Quando foi a última vez que você elogiou sua esposa?",
+    "tema": "casamento / honrar e elogiar a esposa",
+    "versiculos": [
+      "Provérbios 31:28-29"
+    ],
+    "foto": null,
+    "formato": "reels 8 cenas, só texto",
+    "reel_link": "https://www.instagram.com/reel/Df8GHe3E13T/",
+    "fb_reel_link": "https://www.facebook.com/reel/1132309163002039",
+    "tiktok": "https://tiktok.com/@forjadaalma8/video/7710004965967711496"
+  },
+  {
+    "date": "2026-11-20",
+    "series": "manual",
+    "title": "Como confrontar um irmão sem perder o irmão",
+    "tema": "correção fraterna / confrontar em amor / amizade entre homens",
+    "versiculos": [
+      "Mateus 18:15",
+      "Gálatas 6:1",
+      "Provérbios 27:6"
+    ],
+    "foto": "pixabay:2442565",
+    "formato": "carrossel 6 slides + teaser",
+    "feed_link": "https://www.instagram.com/p/Df9mIvLINdA/",
+    "reel_link": "https://www.instagram.com/reel/Df9mKLxkbDs/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122123239935506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1116415627684818"
+  },
+  {
+    "date": "2026-11-20",
+    "series": "reels",
+    "title": "Você trabalhou a semana toda. Para construir o quê?",
+    "tema": "liderar a casa no fim de semana / construir com Deus",
+    "versiculos": [
+      "Salmo 127:1"
+    ],
+    "foto": null,
+    "formato": "reels 8 cenas, só texto, CTA Comente TESTE",
+    "reel_link": "https://www.instagram.com/reel/Df-qzkPnORP/",
+    "fb_reel_link": "https://www.facebook.com/reel/28913668194981723",
+    "tiktok": "https://tiktok.com/@forjadaalma8/video/7710375764067159302"
+  },
+  {
+    "date": "2026-11-21",
+    "series": "cena",
+    "title": "Pedro: o homem que negou e foi restaurado",
+    "tema": "Pedro, queda e restauração, autoconfiança, missão depois da falha",
+    "versiculos": [
+      "Marcos 14:29",
+      "Lucas 22:62",
+      "João 21:17",
+      "João 18:18",
+      "João 21:9"
+    ],
+    "foto": "pixabay:2568404",
+    "formato": "carrossel 5 slides + teaser",
+    "feed_link": "https://www.instagram.com/p/DgAK84jINsa/",
+    "reel_link": "https://www.instagram.com/reel/DgALCr_knzS/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122123530503506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1923748605657409"
+  },
+  {
+    "date": "2026-11-21",
+    "series": "reels",
+    "title": "Quem lava os pés na sua casa?",
+    "tema": "liderança servidora em casa / servir a família",
+    "versiculos": [
+      "João 13:14"
+    ],
+    "foto": "pixabay:9413771",
+    "formato": "reels 8 cenas com foto",
+    "reel_link": "https://www.instagram.com/reel/DgBPms7lRbz/",
+    "fb_reel_link": "https://www.facebook.com/reel/1635137585029351",
+    "tiktok": "https://tiktok.com/@forjadaalma8/video/7710746919168937236"
+  },
+  {
+    "date": "2026-11-22",
+    "series": "pergunta",
+    "title": "Quem é você quando ninguém está olhando?",
+    "tema": "integridade no oculto / caráter na segunda-feira",
+    "versiculos": [
+      "Provérbios 10:9"
+    ],
+    "foto": "pixabay:8138344",
+    "formato": "1 slide hero + teaser",
+    "feed_link": "https://www.instagram.com/p/DgCvnthlVte/",
+    "reel_link": "https://www.instagram.com/reel/DgCvpzwCgpD/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122123827617506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1129771139929882"
+  },
+  {
+    "date": "2026-11-22",
+    "series": "reels",
+    "title": "Você quer saber o futuro ou obedecer hoje?",
+    "tema": "obedecer o que já foi revelado / não tentar prever o futuro",
+    "versiculos": [
+      "Deuteronômio 29:29"
+    ],
+    "foto": "pixabay:5126363",
+    "formato": "reels 8 cenas com foto, gancho pergunta pessoal + pedido de comentário",
+    "reel_link": "https://www.instagram.com/reel/DgD0jaDlE46/",
+    "fb_reel_link": "https://www.facebook.com/reel/1673011688200191",
+    "tiktok": "https://tiktok.com/@forjadaalma8/video/7711118328948903188"
+  },
+  {
+    "date": "2026-11-23",
+    "series": "arquetipo",
+    "title": "Jonas: o homem que fugia de Deus",
+    "tema": "Jonas, fuga da vontade de Deus, segunda chance, obediência de coração",
+    "versiculos": [
+      "Jonas 1:3",
+      "Jonas 2:9",
+      "Jonas 3:1",
+      "Jonas 4:4"
+    ],
+    "foto": "pixabay:4419465",
+    "formato": "carrossel 7 slides + teaser, CTA Comente TESTE",
+    "feed_link": "https://www.instagram.com/p/DgFU8zxmxDt/",
+    "reel_link": "https://www.instagram.com/reel/DgFU-Epj61z/",
+    "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122124118239506150",
+    "fb_reel_link": "https://www.facebook.com/reel/1836954077632523"
+  },
+  {
+    "data": "2026-11-23",
+    "serie": "reels",
+    "titulo": "Você reclamou mais do que agradeceu hoje?",
+    "tema": "gratidão x reclamação / clima que o homem traz para casa",
+    "versiculos": [
+      "Filipenses 2:14",
+      "1 Tessalonicenses 5:18"
+    ],
+    "foto": "pixabay:7789256",
+    "formato": "Reels 8 cenas com foto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DgGZcO2DIDk/",
+      "fb_reel": "https://www.facebook.com/reel/1149857074078478",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7711489621992967444"
+    }
+  },
+  {
+    "data": "2026-11-24",
+    "serie": "versiculo",
+    "titulo": "Não nos cansemos de fazer o bem",
+    "tema": "perseverança em fazer o bem sem reconhecimento / semear e colher",
+    "versiculos": [
+      "Gálatas 6:9"
+    ],
+    "foto": "pixabay:6492677",
+    "formato": "1 slide verse com foto + teaser",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DgH5qRWm8-a/",
+      "ig_reel": "https://www.instagram.com/reel/DgH50vhAvGM/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122124420369506150",
+      "fb_reel": "https://www.facebook.com/reel/1819271019159791"
+    }
+  },
+  {
+    "data": "2026-11-24",
+    "serie": "reels",
+    "titulo": "Seus colegas sabem que você é cristão?",
+    "tema": "fé no trabalho / não se envergonhar do evangelho / testemunho",
+    "versiculos": [
+      "Romanos 1:16"
+    ],
+    "foto": null,
+    "formato": "Reels 8 cenas só texto + Comente TESTE",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DgI9-Y-kSp3/",
+      "fb_reel": "https://www.facebook.com/reel/1827960635007278",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7711860113186835718"
+    }
+  },
+  {
+    "data": "2026-11-25",
+    "serie": "mito",
+    "titulo": "Manso não é fraco",
+    "tema": "mansidão como força sob controle / mansidão x covardia",
+    "versiculos": [
+      "Números 12:3",
+      "Mateus 11:29",
+      "Gálatas 5:22-23",
+      "Mateus 5:5"
+    ],
+    "foto": "pixabay:3449622",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DgKesw1kb9h/",
+      "ig_reel": "https://www.instagram.com/reel/DgKeuRqpYTm/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122124729423506150",
+      "fb_reel": "https://www.facebook.com/reel/1449325570748251"
+    }
+  },
+  {
+    "data": "2026-11-25",
+    "serie": "reels",
+    "titulo": "Quando foi a última vez que alguém jantou na sua casa?",
+    "tema": "hospitalidade / mesa aberta / amizade",
+    "versiculos": [
+      "Hebreus 13:2",
+      "1 Pedro 4:9"
+    ],
+    "foto": null,
+    "formato": "Reels 8 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DgLio0nSCAo/",
+      "fb_reel": "https://www.facebook.com/reel/2708309332959027",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7712230913316293908"
+    }
+  },
+  {
+    "data": "2026-11-26",
+    "serie": "frase",
+    "titulo": "Quem teme a Deus não precisa temer mais ninguém.",
+    "tema": "temor do Senhor / medo dos homens",
+    "versiculos": [
+      "Provérbios 9:10"
+    ],
+    "foto": "pixabay:284688",
+    "formato": "1 slide photo + teaser (publicado às 20h, atrasado)",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DgOQPJKFpQ1/",
+      "ig_reel": "https://www.instagram.com/reel/DgOQQmjJVcu/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122125169829506150",
+      "fb_reel": "https://www.facebook.com/reel/1039400195845336"
+    }
+  },
+  {
+    "data": "2026-11-26",
+    "serie": "reels",
+    "titulo": "Você trata o porteiro como trata o chefe?",
+    "tema": "acepção de pessoas / humildade / como tratar quem serve",
+    "versiculos": [
+      "Tiago 2:1",
+      "Filipenses 2:3"
+    ],
+    "foto": null,
+    "formato": "Reels 8 cenas só texto",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DgORKQdhcFN/",
+      "fb_reel": "https://www.facebook.com/reel/1866721677971487",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7712623904983928085"
+    }
+  },
+  {
+    "data": "2026-11-27",
+    "serie": "manual",
+    "titulo": "Como orar pela sua esposa",
+    "tema": "marido que intercede pela esposa / orar juntos",
+    "versiculos": [
+      "1 Tessalonicenses 5:17",
+      "Tiago 5:16"
+    ],
+    "foto": "pixabay:7541072",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "ig_feed": "https://www.instagram.com/p/DgPnqn_FoaS/",
+      "ig_reel": "https://www.instagram.com/reel/DgPnsgiNFNO/",
+      "fb_feed": "https://www.facebook.com/122103158103506150/posts/122125316625506150",
+      "fb_reel": "https://www.facebook.com/reel/2334520904060976"
+    }
+  },
+  {
+    "data": "2026-11-27",
+    "serie": "reels",
+    "titulo": "Sexta à noite: quem manda no seu copo?",
+    "tema": "bebida / embriaguez / domínio próprio na sexta à noite",
+    "versiculos": [
+      "Efésios 5:18",
+      "Provérbios 20:1"
+    ],
+    "foto": null,
+    "formato": "Reels 8 cenas só texto + Comente TESTE",
+    "links": {
+      "ig_reel": "https://www.instagram.com/reel/DgQsTcBsHvO/",
+      "fb_reel": "https://www.facebook.com/reel/1144528671767721",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7712973239533767957"
+    }
+  },
+  {
+    "data": "2026-11-28",
+    "serie": "cena",
+    "titulo": "Noé: o homem que obedeceu antes da chuva",
+    "tema": "Noé, obediência antes de ver, fé que protege a casa",
+    "versiculos": [
+      "Gênesis 6:9",
+      "Gênesis 6:22",
+      "Hebreus 11:7"
+    ],
+    "foto": "pixabay:4720236",
+    "formato": "carrossel 5 + teaser",
+    "links": {
+      "feed_id": "17994387447085623",
+      "feed_link": "https://www.instagram.com/p/DgSMZP6lonG/",
+      "reel_id": "18044174264837798",
+      "reel_link": "https://www.instagram.com/reel/DgSMcmaT1jP/",
+      "fb_feed_id": "1356501027551861_122125718517506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122125718517506150",
+      "fb_reel_id": "1462030776119067",
+      "fb_reel_link": "https://www.facebook.com/reel/1462030776119067"
+    }
+  },
+  {
+    "data": "2026-11-28",
+    "serie": "reels",
+    "titulo": "Você ora pelo seu pastor ou só critica o sermão?",
+    "tema": "orar pelo pastor / honrar quem prega / ouvir e não avaliar",
+    "versiculos": [
+      "Hebreus 13:17",
+      "Efésios 6:19"
+    ],
+    "foto": "pixabay:8615302",
+    "formato": "reels 8 cenas com foto",
+    "links": {
+      "reel_id": "18124169011981281",
+      "reel_link": "https://www.instagram.com/reel/DgTRjo4gThp/",
+      "fb_reel_id": "1116966891211170",
+      "fb_reel_link": "https://www.facebook.com/reel/1116966891211170",
+      "tiktok_publish_id": "6b0b4ebac2c05b6cf4a5ef9f",
+      "tiktok_privacy": "BUFFER_SENT",
+      "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7713345353386298645"
+    }
+  },
+  {
+    "data": "2026-11-29",
+    "serie": "pergunta",
+    "titulo": "Para quem você está passando o que aprendeu de Deus?",
+    "tema": "discipulado / passar a fé adiante / Paulo e Timóteo",
+    "versiculos": [
+      "2 Timóteo 2:2"
+    ],
+    "foto": "pixabay:649289",
+    "formato": "1 slide hero + teaser com foto",
+    "links": {
+      "feed_id": "17916811632480394",
+      "feed_link": "https://www.instagram.com/p/DgUxHmBltLd/",
+      "reel_id": "18098403242678673",
+      "reel_link": "https://www.instagram.com/reel/DgUxJENhIBn/",
+      "fb_feed_id": "1356501027551861_122126035389506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126035389506150",
+      "fb_reel_id": "1680898600093461",
+      "fb_reel_link": "https://www.facebook.com/reel/1680898600093461"
+    }
+  },
+  {
+    "data": "2026-11-29",
+    "serie": "reels",
+    "titulo": "Você já confessou. Por que ainda se condena?",
+    "tema": "culpa depois do perdão / nenhuma condenação em Cristo",
+    "versiculos": [
+      "Romanos 8:1",
+      "Salmo 103:12"
+    ],
+    "foto": "pixabay:4932146",
+    "formato": "reels 8 cenas com foto",
+    "links": {
+      "reel_id": "18288794623293804",
+      "reel_link": "https://www.instagram.com/reel/DgV154qhj9f/",
+      "fb_reel_id": "1159555317035846",
+      "fb_reel_link": "https://www.facebook.com/reel/1159555317035846",
+      "tiktok_publish_id": "6b0c9f517409e3e862b5ba58",
+      "tiktok_privacy": "BUFFER_SENT",
+      "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7713715429985783058"
+    }
+  },
+  {
+    "data": "2026-11-30",
+    "serie": "arquetipo",
+    "titulo": "Boaz: o homem que usou a força para proteger",
+    "tema": "Boaz, integridade no trabalho, proteger o vulnerável, generosidade, resolver às claras",
+    "versiculos": [
+      "Rute 2:1",
+      "Rute 2:4",
+      "Rute 2:15",
+      "Rute 4:9"
+    ],
+    "foto": "pixabay:10361720",
+    "formato": "carrossel 7 slides + teaser com foto",
+    "links": {
+      "feed_id": "17869594485679216",
+      "feed_link": "https://www.instagram.com/p/DgXWUU5G1Qg/",
+      "reel_id": "17960838633320061",
+      "reel_link": "https://www.instagram.com/reel/DgXXO-aM0Il/",
+      "fb_feed_id": "1356501027551861_122126318901506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126318901506150",
+      "fb_reel_id": "1458777376424211",
+      "fb_reel_link": "https://www.facebook.com/reel/1458777376424211"
+    }
+  },
+  {
+    "data": "2026-11-30",
+    "serie": "reels",
+    "titulo": "Quem pode te dizer que você está errado?",
+    "tema": "pedir conselho / ouvir os sábios / ensinabilidade",
+    "versiculos": [
+      "Provérbios 12:15",
+      "Provérbios 15:22"
+    ],
+    "foto": "pixabay:2619216",
+    "formato": "reels 8 cenas com foto",
+    "links": {
+      "reel_id": "17895194172455939",
+      "reel_link": "https://www.instagram.com/reel/DgYaqbCBsjO/",
+      "fb_reel_id": "1458373119187961",
+      "fb_reel_link": "https://www.facebook.com/reel/1458373119187961",
+      "tiktok_publish_id": "6b0df0c0e0b2b86c89e79c7c",
+      "tiktok_privacy": "BUFFER_SENT",
+      "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7714086410201943316"
+    }
+  },
+  {
+    "data": "2026-12-01",
+    "serie": "versiculo",
+    "titulo": "O homem interior se renova de dia em dia",
+    "tema": "desgaste exterior / renovação interior / não desanimar",
+    "versiculos": [
+      "2 Coríntios 4:16"
+    ],
+    "foto": "pixabay:2109202",
+    "formato": "1 slide verso com foto + teaser com foto",
+    "links": {
+      "feed_id": "17915916489665084",
+      "feed_link": "https://www.instagram.com/p/DgZ6uR0Gysh/",
+      "reel_id": "18390836596225809",
+      "reel_link": "https://www.instagram.com/reel/DgZ6wbgh_s7/",
+      "fb_feed_id": "1356501027551861_122126654511506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126654511506150",
+      "fb_reel_id": "1151004900850993",
+      "fb_reel_link": "https://www.facebook.com/reel/1151004900850993"
+    }
+  },
+  {
+    "data": "2026-12-01",
+    "serie": "reels",
+    "titulo": "Que nome você vai deixar para os seus filhos?",
+    "tema": "bom nome / integridade como herança / promessas pequenas",
+    "versiculos": [
+      "Provérbios 22:1",
+      "Provérbios 20:7"
+    ],
+    "foto": null,
+    "formato": "reels 8 cenas só texto + TESTE",
+    "links": {
+      "reel_id": "18156652156556553",
+      "reel_link": "https://www.instagram.com/reel/Dga_jjTAfte/",
+      "fb_reel_id": "1494210632644952",
+      "fb_reel_link": "https://www.facebook.com/reel/1494210632644952",
+      "tiktok_publish_id": "6b0f4274667b9591ece4b123",
+      "tiktok_privacy": "BUFFER_SENT",
+      "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7714457758694739252"
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "serie": "mito",
+    "titulo": "Perdoar é esquecer?",
+    "tema": "perdão ≠ esquecer / perdão sem limite / perdão ≠ confiança imediata",
+    "versiculos": [
+      "Lucas 17:3",
+      "Colossenses 3:13",
+      "Mateus 18:22",
+      "Romanos 12:18"
+    ],
+    "foto": "pixabay:2560427",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgcfyzUkRCx/",
+      "instagram_reel": "https://www.instagram.com/reel/Dgcf02OyirX/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122126982489506150",
+      "facebook_reel": "https://www.facebook.com/reel/1453783813624833"
+    }
+  },
+  {
+    "data": "2026-12-02",
+    "serie": "reels",
+    "titulo": "Quando foi a última vez que você ligou para seus pais?",
+    "tema": "honrar pai e mãe / pais idosos / exemplo para os filhos",
+    "versiculos": [
+      "Êxodo 20:12",
+      "Provérbios 23:22"
+    ],
+    "foto": "sem foto (texto)",
+    "formato": "Reels da Noite 8 cenas, só texto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DgdkPveCl6I/",
+      "facebook_reel": "https://www.facebook.com/reel/2169095650382259",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7714828540352417031"
+    }
+  },
+  {
+    "data": "2026-12-03",
+    "serie": "frase",
+    "titulo": "O problema parece maior quando você olha mais para ele do que para Deus.",
+    "tema": "incredulidade / olhar para o tamanho de Deus / fé honesta",
+    "versiculos": [
+      "Marcos 9:24"
+    ],
+    "foto": "pixabay:10530994",
+    "formato": "1 slide com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgfEYgfFiP4/",
+      "instagram_reel": "https://www.instagram.com/reel/DgfEaLtx73O/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127258867506150",
+      "facebook_reel": "https://www.facebook.com/reel/1729096112125142"
+    }
+  },
+  {
+    "data": "2026-12-03",
+    "serie": "reels",
+    "titulo": "Quanto tempo você fica em silêncio com Deus?",
+    "tema": "silêncio diante de Deus / desacelerar / oração antes de dormir",
+    "versiculos": [
+      "Salmos 46:10"
+    ],
+    "foto": "sem foto (texto)",
+    "formato": "Reels da Noite 6 cenas, só texto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DggJZr9CjN_/",
+      "facebook_reel": "https://www.facebook.com/reel/1138951025516533",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7715200498692803841"
+    }
+  },
+  {
+    "data": "2026-12-04",
+    "serie": "manual",
+    "titulo": "O que fazer quando o dinheiro apertou",
+    "tema": "desemprego / aperto financeiro / provisão de Deus / pedir ajuda",
+    "versiculos": [
+      "Filipenses 4:19",
+      "Salmos 37:25"
+    ],
+    "foto": "pixabay:2367955",
+    "formato": "carrossel 6 slides + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DghpfTMIAco/",
+      "instagram_reel": "https://www.instagram.com/reel/DghphYJNWlP/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127552411506150",
+      "facebook_reel": "https://www.facebook.com/reel/2195693824361587"
+    }
+  },
+  {
+    "data": "2026-12-04",
+    "serie": "reels",
+    "titulo": "Que conversa você está adiando?",
+    "tema": "omissão / coragem para conversas difíceis em casa",
+    "versiculos": [
+      "Tiago 4:17",
+      "2 Timóteo 1:7"
+    ],
+    "foto": "sem foto (texto)",
+    "formato": "Reels da Noite 7 cenas, só texto, com TESTE",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dgiuh91KPg6/",
+      "facebook_reel": "https://www.facebook.com/reel/4486607184935158",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7715572414540778759"
+    }
+  },
+  {
+    "data": "2026-12-05",
+    "serie": "cena",
+    "titulo": "José: o carpinteiro que protegeu sem fazer barulho",
+    "tema": "José, marido de Maria, justiça com misericórdia, obediência, proteger a família",
+    "versiculos": [
+      "Mateus 1:19",
+      "Mateus 1:24",
+      "Mateus 2:14"
+    ],
+    "foto": "pixabay:4431808",
+    "formato": "carrossel 5 slides + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgkOOEyFO8-/",
+      "instagram_reel": "https://www.instagram.com/reel/DgkOQDYAt-w/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127821127506150",
+      "facebook_reel": "https://www.facebook.com/reel/1146793864724502"
+    }
+  },
+  {
+    "data": "2026-12-05",
+    "serie": "reels",
+    "titulo": "Tem um filho seu longe de você?",
+    "tema": "pai e filho distante / filho pródigo / dar o primeiro passo",
+    "versiculos": [
+      "Lucas 15:20",
+      "Colossenses 3:21"
+    ],
+    "foto": "pixabay:10424010",
+    "formato": "Reels da Noite 7 cenas com foto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DglSpfoyuW9/",
+      "facebook_reel": "https://www.facebook.com/reel/1083075844785476",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7715941860673473810"
+    }
+  },
+  {
+    "data": "2026-12-06",
+    "serie": "pergunta",
+    "titulo": "Qual irmão sumiu e você nem percebeu?",
+    "tema": "cuidar do irmão afastado / amor de fato / igreja",
+    "versiculos": [
+      "1 João 3:18"
+    ],
+    "foto": "pixabay:7607173",
+    "formato": "1 slide + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgmzHt_FC7H/",
+      "instagram_reel": "https://www.instagram.com/reel/DgmzJf0T18f/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122128084269506150",
+      "facebook_reel": "https://www.facebook.com/reel/2284091789653056"
+    }
+  },
+  {
+    "data": "2026-12-06",
+    "serie": "reels",
+    "titulo": "Para quem você conta o que está pesando?",
+    "tema": "emoções guardadas / derramar o coração diante de Deus",
+    "versiculos": [
+      "Salmos 62:8",
+      "Salmos 34:18"
+    ],
+    "foto": "pixabay:1280694",
+    "formato": "Reels da Noite 7 cenas com foto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dgn3X1UzAke/",
+      "facebook_reel": "https://www.facebook.com/reel/1006899542490906",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7716312789907754248"
+    }
+  },
+  {
+    "data": "2026-12-07",
+    "serie": "arquetipo",
+    "titulo": "Barnabé: o homem que apostava nos outros",
+    "tema": "Barnabé, encorajamento, segunda chance, abrir portas para os mais novos",
+    "versiculos": [
+      "Atos 4:36",
+      "Atos 9:27",
+      "Atos 11:24",
+      "2 Timóteo 4:11"
+    ],
+    "foto": "pixabay:4432346",
+    "formato": "carrossel 7 slides (capa com foto) + teaser com foto, TESTE CTA",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgpX5j7lOgn/",
+      "instagram_reel": "https://www.instagram.com/reel/DgpYCrZtOHT/",
+      "facebook_post": "https://www.facebook.com/122103158103506150/posts/122128347267506150",
+      "facebook_reel": "https://www.facebook.com/reel/1196986409666519"
+    }
+  },
+  {
+    "data": "2026-12-07",
+    "serie": "reels",
+    "titulo": "Qual mentira pequena você contou hoje?",
+    "tema": "mentiras pequenas / honestidade no dia a dia",
+    "versiculos": [
+      "Provérbios 12:22",
+      "Efésios 4:25"
+    ],
+    "foto": "pixabay:5985710",
+    "formato": "Reels da Noite 7 cenas com foto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DgqdFDxhH9v/",
+      "facebook_reel": "https://www.facebook.com/reel/2259709324574045",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7716686026151841044"
+    }
+  },
+  {
+    "data": "2026-12-08",
+    "serie": "versiculo",
+    "titulo": "O vosso trabalho não é vão",
+    "tema": "firmeza no fim de ano / trabalho no Senhor não se perde",
+    "versiculos": [
+      "1 Coríntios 15:58"
+    ],
+    "foto": "pixabay:2535751",
+    "formato": "foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/Dgr8RWtFBdo/",
+      "instagram_reel": "https://www.instagram.com/reel/Dgr8TQLBHQc/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128688331506150",
+      "facebook_reel": "https://www.facebook.com/reel/1209176011437885"
+    }
+  },
+  {
+    "data": "2026-12-08",
+    "serie": "reels",
+    "titulo": "Com quem você mais andou esta semana?",
+    "tema": "companhias / amizades que moldam",
+    "versiculos": [
+      "Provérbios 13:20",
+      "1 Coríntios 15:33"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 7 quadros só texto + TESTE",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DgtA_spuid4/",
+      "facebook_reel": "https://www.facebook.com/reel/1716757756822711",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7717055083078241588"
+    }
+  },
+  {
+    "data": "2026-12-09",
+    "serie": "mito",
+    "titulo": "Cristão de verdade nunca causa conflito?",
+    "tema": "paz x firmeza / seguir Cristo divide, com mansidão",
+    "versiculos": [
+      "Mateus 10:34",
+      "Atos 5:29",
+      "1 Pedro 3:16",
+      "João 15:18"
+    ],
+    "foto": "pixabay:1125155",
+    "formato": "carrossel 6 slides, capa com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DguhIE7G103/",
+      "instagram_reel": "https://www.instagram.com/reel/DguhNR1BYKZ/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128972773506150",
+      "facebook_reel": "https://www.facebook.com/reel/4392626540881320"
+    }
+  },
+  {
+    "data": "2026-12-09",
+    "serie": "reels",
+    "titulo": "Você sabe o nome do seu vizinho?",
+    "tema": "amor ao próximo / vizinho / missão no portão (Natal)",
+    "versiculos": [
+      "Lucas 10:27",
+      "Provérbios 27:10"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 7 quadros só texto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dgvl2-lhMVi/",
+      "facebook_reel": "https://www.facebook.com/reel/1725861732278142",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7717426302319398151"
+    }
+  },
+  {
+    "data": "2026-12-10",
+    "serie": "frase",
+    "titulo": "Quem abre a Bíblia para liderar a casa se coloca debaixo dela.",
+    "tema": "liderança no lar debaixo da Palavra / tremer da Palavra",
+    "versiculos": [
+      "Isaías 66:2"
+    ],
+    "foto": "pixabay:6530416",
+    "formato": "foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DgxGTjVFfkz/",
+      "instagram_reel": "https://www.instagram.com/reel/DgxGVl7u7UJ/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122129260575506150",
+      "facebook_reel": "https://www.facebook.com/reel/3300990750097038"
+    }
+  },
+  {
+    "data": "2026-12-10",
+    "serie": "reels",
+    "titulo": "Todo mundo faz. Isso diminui o pecado?",
+    "tema": "gravidade do pecado / normalizar o pecado / graça",
+    "versiculos": [
+      "Isaías 5:20",
+      "Romanos 6:23"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 7 quadros só texto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/DgyKnj2pgpE/",
+      "facebook_reel": "https://www.facebook.com/reel/1167726542641060",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7717797379465874708"
+    }
+  },
+  {
+    "data": "2026-12-11",
+    "serie": "manual",
+    "titulo": "Como revisar o seu ano com Deus",
+    "tema": "revisão do ano diante de Deus / exame e gratidão no fim de ano",
+    "versiculos": [
+      "Lamentações 3:40",
+      "2 Coríntios 13:5",
+      "Filipenses 3:13-14"
+    ],
+    "foto": "pixabay:9558473",
+    "formato": "carrossel 6 slides, capa com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/Dgzqumnlnyy/",
+      "instagram_reel": "https://www.instagram.com/reel/Dgzqw7twHKf/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122129555331506150",
+      "facebook_reel": "https://www.facebook.com/reel/2199370523997763"
+    }
+  },
+  {
+    "data": "2026-12-11",
+    "serie": "reels",
+    "titulo": "Você está cuidando do corpo que Deus te deu?",
+    "tema": "corpo como santuário / mordomia da saúde",
+    "versiculos": [
+      "1 Coríntios 6:19",
+      "1 Timóteo 4:8"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 quadros só texto + TESTE",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dg0vaMNBAw1/",
+      "facebook_reel": "https://www.facebook.com/reel/2888508234857261",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7718168262403575041"
+    }
+  },
+  {
+    "data": "2026-12-12",
+    "serie": "cena",
+    "titulo": "Simeão: o homem que esperou a vida inteira",
+    "tema": "Simeão, esperar a promessa de Deus com fidelidade (Natal)",
+    "versiculos": [
+      "Lucas 2:25",
+      "Lucas 2:26",
+      "Lucas 2:30"
+    ],
+    "foto": "pixabay:844211",
+    "formato": "carrossel 5 slides, capa com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/Dg2PdmFloCr/",
+      "instagram_reel": "https://www.instagram.com/reel/Dg2Pfh3BT9B/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122129817201506150",
+      "facebook_reel": "https://www.facebook.com/reel/1440800377811686"
+    }
+  },
+  {
+    "data": "2026-12-12",
+    "serie": "reels",
+    "titulo": "Que pai você teve?",
+    "tema": "ferida paterna / quebrar o ciclo / Deus Pai acolhe",
+    "versiculos": [
+      "Salmos 27:10",
+      "2 Coríntios 5:17"
+    ],
+    "foto": "pixabay:863667",
+    "formato": "Reels da Noite 7 cenas com foto",
+    "links": {
+      "instagram_reel": "https://www.instagram.com/reel/Dg3UPBMowQ1/",
+      "facebook_reel": "https://www.facebook.com/reel/1024391200127225",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7718539492327525652"
+    }
+  },
+  {
+    "data": "2026-12-13",
+    "serie": "pergunta",
+    "titulo": "Ainda tem lugar para Jesus no seu dezembro?",
+    "tema": "Natal / agenda lotada / abrir espaço para Jesus",
+    "versiculos": [
+      "Lucas 2:7"
+    ],
+    "foto": "pixabay:7581472",
+    "formato": "1 slide com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/Dg40Nuglbtv/",
+      "instagram_reel": "https://www.instagram.com/reel/Dg40SCDiFlN/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130056751506150",
+      "facebook_reel": "https://www.facebook.com/reel/1482212520019611"
+    }
+  },
+  {
+    "data": "2026-12-13",
+    "serie": "reels",
+    "titulo": "Qual palavra sua ainda dói em alguém?",
+    "tema": "palavras que ferem em casa / pedir perdão",
+    "versiculos": [
+      "Mateus 12:36",
+      "Provérbios 15:4"
+    ],
+    "foto": "pixabay:852428",
+    "formato": "reels 7 quadros com foto",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dg6MENXhBfH/",
+      "facebook": "https://www.facebook.com/reel/2343966939670212",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7718953457536830721"
+    }
+  },
+  {
+    "data": "2026-12-14",
+    "serie": "arquetipo",
+    "titulo": "Uzias: o homem que o sucesso derrubou",
+    "tema": "orgulho no sucesso / esquecer quem ajudou / aceitar correção",
+    "versiculos": [
+      "2 Crônicas 26:5",
+      "2 Crônicas 26:15",
+      "2 Crônicas 26:16",
+      "1 Coríntios 10:12"
+    ],
+    "foto": "pixabay:4568762",
+    "formato": "carrossel 7 slides (capa com foto) + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/Dg7ZLCSFZWm/",
+      "instagram_reel": "https://www.instagram.com/reel/Dg7ZRC_qED1/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130294729506150",
+      "facebook_reel": "https://www.facebook.com/reel/1025997256635570"
+    }
+  },
+  {
+    "data": "2026-12-14",
+    "serie": "reels",
+    "titulo": "Você assistiria isso com Jesus do seu lado?",
+    "tema": "entretenimento / o que você assiste / pureza dos olhos",
+    "versiculos": [
+      "Salmos 101:3",
+      "1 Coríntios 10:31"
+    ],
+    "foto": "pixabay:1913637",
+    "formato": "reels 7 quadros com foto",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dg8dxdixgIv/",
+      "facebook": "https://www.facebook.com/reel/2596072267464882",
+      "tiktok": "https://tiktok.com/@forjadaalma8/video/7719281562629491986"
+    }
+  },
+  {
+    "data": "2026-12-15",
+    "serie": "versiculo",
+    "titulo": "O governo está sobre os seus ombros",
+    "tema": "Natal / peso do fim de ano / Cristo governa",
+    "versiculos": [
+      "Isaías 9:6"
+    ],
+    "foto": "pixabay:7361668",
+    "formato": "1 slide com foto + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/Dg9-MfvFDLf/",
+      "instagram_reel": "https://www.instagram.com/reel/Dg9-OGphvy2/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130520527506150",
+      "facebook_reel": "https://www.facebook.com/reel/1930141415095889"
+    }
+  },
+  {
+    "data": "2026-12-15",
+    "serie": "reels",
+    "titulo": "Vai prometer de novo o que não cumpriu este ano?",
+    "tema": "promessas de ano novo / votos a Deus / obediência pequena hoje",
+    "versiculos": [
+      "Eclesiastes 5:4",
+      "Eclesiastes 5:5"
+    ],
+    "foto": null,
+    "formato": "reels 6 quadros só texto, TESTE",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/Dg_C9cEpfjC/",
+      "facebook": "https://www.facebook.com/reel/1248260020964812",
+      "tiktok": "FALHOU: Buffer 401 Access token is not valid"
+    }
+  },
+  {
+    "data": "2026-12-17",
+    "serie": "reels",
+    "titulo": "Quem você vai ver neste Natal que está longe de Deus?",
+    "tema": "evangelizar a família no Natal / orar por um nome",
+    "versiculos": [
+      "Lucas 19:10",
+      "Romanos 10:14"
+    ],
+    "foto": null,
+    "formato": "reels 6 quadros só texto (publicado ~20h05 BRT, atrasado)",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhEUz2Eta71/",
+      "facebook": "https://www.facebook.com/reel/1202648218797499",
+      "tiktok": "FALHOU: Buffer 401 Access token is not valid"
+    }
+  },
+  {
+    "data": "2026-12-18",
+    "serie": "manual",
+    "titulo": "Como passar pela ceia de Natal sem brigar",
+    "tema": "pacificador na ceia / conflito familiar / falar com sal",
+    "versiculos": [
+      "Mateus 5:9",
+      "Colossenses 4:6",
+      "Provérbios 17:14"
+    ],
+    "foto": "pixabay:5041357",
+    "formato": "carrossel 6 slides (capa com foto) + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DhFsSO6FS8Z/",
+      "instagram_reel": "https://www.instagram.com/reel/DhFsUGRth5n/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122131266063506150",
+      "facebook_reel": "https://www.facebook.com/reel/5691297144428103"
+    }
+  },
+  {
+    "data": "2026-12-18",
+    "serie": "reels",
+    "titulo": "Quando foi a última vez que você chorou?",
+    "tema": "homem chora / emoções diante de Deus / lágrimas",
+    "versiculos": [
+      "João 11:35",
+      "Salmos 56:8"
+    ],
+    "foto": null,
+    "formato": "reels 6 quadros só texto, TESTE",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhGw41kvaJb/",
+      "facebook": "https://www.facebook.com/reel/1499194629010399",
+      "tiktok": "FALHOU: Buffer 401 Access token is not valid"
+    }
+  },
+  {
+    "data": "2026-12-19",
+    "serie": "cena",
+    "titulo": "Moisés: o homem que tinha desculpa para tudo",
+    "tema": "Moisés, chamado, desculpas, Deus vai junto",
+    "versiculos": [
+      "Êxodo 4:10",
+      "Êxodo 4:11",
+      "Êxodo 4:12"
+    ],
+    "foto": "pixabay:4944897",
+    "formato": "carrossel 5 slides (capa com foto) + teaser com foto",
+    "links": {
+      "instagram_feed": "https://www.instagram.com/p/DhIRGD7Feo7/",
+      "instagram_reel": "https://www.instagram.com/reel/DhIRIPpP-o4/",
+      "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122131550661506150",
+      "facebook_reel": "https://www.facebook.com/reel/1718136789894456"
+    }
+  },
+  {
+    "data": "2026-12-19",
+    "serie": "reels",
+    "titulo": "Você é o mesmo homem no sábado à noite e no domingo de manhã?",
+    "tema": "integridade / duas caras / ânimo dobre",
+    "versiculos": [
+      "Tiago 1:8",
+      "Salmos 15:1-2"
+    ],
+    "foto": "pixabay:2090588",
+    "formato": "reels 6 quadros com foto",
+    "links": {
+      "instagram": "https://www.instagram.com/reel/DhJV5wpSTvV/",
+      "facebook": "https://www.facebook.com/reel/3702238586609384",
+      "tiktok": "FALHOU: Buffer 401 Access token is not valid"
+    }
+  },
+  {
+    "data": "2026-12-20",
+    "serie": "pergunta",
+    "titulo": "Na sua casa, quem vai contar por que existe o Natal?",
+    "tema": "pai que lê a Bíblia para a família no Natal",
+    "versiculos": [
+      "Lucas 2:11"
+    ],
+    "foto": "pixabay:4279864",
+    "formato": "1 slide foto + teaser com foto",
+    "links": {
+      "feed_id": "18142691977729712",
+      "feed_link": "https://www.instagram.com/p/DhK12ndFaZl/",
+      "reel_id": "18130031716930282",
+      "reel_link": "https://www.instagram.com/reel/DhK18f7h8r8/",
+      "fb_feed_id": "1356501027551861_122131775523506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122131775523506150",
+      "fb_reel_id": "1085480361220497",
+      "fb_reel_link": "https://www.facebook.com/reel/1085480361220497"
+    }
+  },
+  {
+    "data": "2026-12-20",
+    "serie": "reels",
+    "titulo": "Você acha que precisa merecer o perdão de Deus?",
+    "tema": "o ladrão na cruz: salvação pela graça, não por mérito",
+    "versiculos": [
+      "Lucas 23:42",
+      "Lucas 23:43",
+      "Efésios 2:8"
+    ],
+    "foto": "pixabay:4777866",
+    "formato": "Reels da Noite 7 quadros com foto",
+    "links": {
+      "reel_id": "18136912621690492",
+      "reel_link": "https://www.instagram.com/reel/DhL6pctCySv/",
+      "fb_reel_id": "1645994190125668",
+      "fb_reel_link": "https://www.facebook.com/reel/1645994190125668",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
+  },
+  {
+    "data": "2026-12-21",
+    "serie": "arquetipo",
+    "titulo": "Zacarias: o homem que orou e depois duvidou",
+    "tema": "orar e duvidar da resposta; Deus corrige e cumpre",
+    "versiculos": [
+      "Lucas 1:6",
+      "Lucas 1:13",
+      "Lucas 1:18",
+      "Lucas 1:20",
+      "Lucas 1:64"
+    ],
+    "foto": "pixabay:6598926",
+    "formato": "carrossel 7 + teaser com foto",
+    "links": {
+      "feed_id": "18212844196374277",
+      "feed_link": "https://www.instagram.com/p/DhNapA5lV7h/",
+      "reel_id": "18131342108297403",
+      "reel_link": "https://www.instagram.com/reel/DhNaqsBgYLs/",
+      "fb_feed_id": "1356501027551861_122132002857506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132002857506150",
+      "fb_reel_id": "2243298616544046",
+      "fb_reel_link": "https://www.facebook.com/reel/2243298616544046"
+    }
+  },
+  {
+    "data": "2026-12-21",
+    "serie": "reels",
+    "titulo": "Quem foi o homem que te mostrou a fé?",
+    "tema": "honrar e imitar o homem mais velho que nos mostrou a fé",
+    "versiculos": [
+      "Levítico 19:32",
+      "Hebreus 13:7"
+    ],
+    "foto": "pixabay:6152567",
+    "formato": "Reels da Noite 7 quadros com foto",
+    "links": {
+      "reel_id": "17896091697456634",
+      "reel_link": "https://www.instagram.com/reel/DhOfiNashPr/",
+      "fb_reel_id": "4251373314999058",
+      "fb_reel_link": "https://www.facebook.com/reel/4251373314999058",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
+  },
+  {
+    "data": "2026-12-22",
+    "serie": "versiculo",
+    "titulo": "Ele salvará o seu povo dos pecados deles",
+    "tema": "o motivo do Natal: Jesus Salvador",
+    "versiculos": [
+      "Mateus 1:21"
+    ],
+    "foto": "pixabay:4665884",
+    "formato": "1 slide verse com foto + teaser com foto",
+    "links": {
+      "feed_id": "18042077717657973",
+      "feed_link": "https://www.instagram.com/p/DhP_U2TlDCa/",
+      "reel_id": "18080901566769549",
+      "reel_link": "https://www.instagram.com/reel/DhP_aJuMT5Z/",
+      "fb_feed_id": "1356501027551861_122132221023506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132221023506150",
+      "fb_reel_id": "1043833114755848",
+      "fb_reel_link": "https://www.facebook.com/reel/1043833114755848"
+    }
+  },
+  {
+    "data": "2026-12-22",
+    "serie": "reels",
+    "titulo": "Você vai chegar no Natal só com o corpo?",
+    "tema": "trabalho como ídolo; estar presente com a família no Natal",
+    "versiculos": [
+      "Eclesiastes 2:23",
+      "Mateus 16:26"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 quadros só texto, TESTE",
+    "links": {
+      "reel_id": "17996554968094418",
+      "reel_link": "https://www.instagram.com/reel/DhRENkayHrP/",
+      "fb_reel_id": "1844580953514103",
+      "fb_reel_link": "https://www.facebook.com/reel/1844580953514103",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
+  },
+  {
+    "data": "2026-12-23",
+    "serie": "mito",
+    "titulo": "\"É só eu e a tela. Não faz mal a ninguém.\"",
+    "tema": "4 mentiras sobre a pornografia",
+    "versiculos": [
+      "1 Coríntios 10:13",
+      "Mateus 5:28",
+      "Provérbios 6:27",
+      "Eclesiastes 4:10"
+    ],
+    "foto": "pixabay:1850204",
+    "formato": "carrossel 6 + teaser com foto",
+    "links": {
+      "feed_id": "18164305639450681",
+      "feed_link": "https://www.instagram.com/p/DhSkRxCIPaX/",
+      "reel_id": "18033133568697263",
+      "reel_link": "https://www.instagram.com/reel/DhSkTWtMJMc/",
+      "fb_feed_id": "1356501027551861_122132436543506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132436543506150",
+      "fb_reel_id": "1455928356612152",
+      "fb_reel_link": "https://www.facebook.com/reel/1455928356612152"
+    }
+  },
+  {
+    "data": "2026-12-23",
+    "serie": "reels",
+    "titulo": "Com quem você vai sentar na ceia sem falar?",
+    "tema": "reconciliação antes do Natal",
+    "versiculos": [
+      "Provérbios 18:19",
+      "Efésios 4:32"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 quadros só texto",
+    "links": {
+      "reel_id": "18674361346059170",
+      "reel_link": "https://www.instagram.com/reel/DhTo4t1gYY6/",
+      "fb_reel_id": "1703659461136170",
+      "fb_reel_link": "https://www.facebook.com/reel/1703659461136170",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
+  },
+  {
+    "data": "2026-12-24",
+    "serie": "frase",
+    "titulo": "Deus não mandou um conselho. Mandou o Filho.",
+    "tema": "véspera de Natal: Deus deu o Filho",
+    "versiculos": [
+      "João 3:16"
+    ],
+    "foto": "pixabay:10324870",
+    "formato": "1 slide foto + teaser com foto",
+    "links": {
+      "feed_id": "18132973603884500",
+      "feed_link": "https://www.instagram.com/p/DhVI6H4lMcB/",
+      "reel_id": "18137512015764145",
+      "reel_link": "https://www.instagram.com/reel/DhVI770pSZo/",
+      "fb_feed_id": "1356501027551861_122132653587506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132653587506150",
+      "fb_reel_id": "4879962475623701",
+      "fb_reel_link": "https://www.facebook.com/reel/4879962475623701"
+    }
+  },
+  {
+    "data": "2026-12-24",
+    "serie": "reels",
+    "titulo": "Quem vai orar na sua mesa hoje?",
+    "tema": "o homem que ora na ceia de Natal",
+    "versiculos": [
+      "Lucas 2:14",
+      "Salmos 34:3"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 quadros só texto",
+    "links": {
+      "reel_id": "18007128858033395",
+      "reel_link": "https://www.instagram.com/reel/DhWNvAVhq7M/",
+      "fb_reel_id": "1888447679239497",
+      "fb_reel_link": "https://www.facebook.com/reel/1888447679239497",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
+  },
+  {
+    "data": "2026-12-25",
+    "serie": "manual",
+    "titulo": "Como cuidar de quem está sozinho neste Natal",
+    "tema": "solidão no Natal; visitar o solitário",
+    "versiculos": [
+      "Salmos 68:6",
+      "Tiago 1:27"
+    ],
+    "foto": "pixabay:844207",
+    "formato": "carrossel 6 + teaser com foto",
+    "links": {
+      "feed_id": "18125224424068696",
+      "feed_link": "https://www.instagram.com/p/DhXtzS4kdK1/",
+      "reel_id": "18125987662959868",
+      "reel_link": "https://www.instagram.com/reel/DhXt0z2Ncmz/",
+      "fb_feed_id": "1356501027551861_122132878899506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132878899506150",
+      "fb_reel_id": "2250462783015688",
+      "fb_reel_link": "https://www.facebook.com/reel/2250462783015688"
+    }
+  },
+  {
+    "data": "2026-12-25",
+    "serie": "reels",
+    "titulo": "A festa acabou. Jesus ficou na sua casa?",
+    "tema": "levar Jesus para a rotina depois do Natal",
+    "versiculos": [
+      "Lucas 2:19",
+      "Lucas 2:20"
+    ],
+    "foto": null,
+    "formato": "Reels da Noite 6 quadros só texto, TESTE",
+    "links": {
+      "reel_id": "18441653785151378",
+      "reel_link": "https://www.instagram.com/reel/DhYynmYBeX0/",
+      "fb_reel_id": "1310771217938317",
+      "fb_reel_link": "https://www.facebook.com/reel/1310771217938317",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
+  },
+  {
+    "data": "2026-12-26",
+    "serie": "cena",
+    "titulo": "Jó: o homem que perdeu tudo e não largou Deus",
+    "tema": "fé na perda, fim de ano",
+    "versiculos": [
+      "Jó 1:21",
+      "Jó 1:22",
+      "Jó 42:5"
+    ],
+    "foto": "pixabay:4419609",
+    "formato": "carrossel 5 + teaser",
+    "links": {
+      "feed_id": "18117428585163745",
+      "feed_link": "https://www.instagram.com/p/DhaSsBZEW7h/",
+      "reel_id": "18186537082428463",
+      "reel_link": "https://www.instagram.com/reel/DhaSviLhNE1/",
+      "fb_feed_id": "1356501027551861_122133088407506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122133088407506150",
+      "fb_reel_id": "1718087356510430",
+      "fb_reel_link": "https://www.facebook.com/reel/1718087356510430"
+    }
   }
- },
- {
-  "data": "2026-10-16",
-  "serie": "reels",
-  "titulo": "Perdoar não é fingir que não doeu",
-  "tema": "perdão, rancor, entregar a vingança a Deus, graça",
-  "versiculos": [
-   "Efésios 4:32",
-   "Romanos 12:19"
-  ],
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/Deki5CwHeu7/",
-   "facebook_reel": "https://www.facebook.com/reel/2246381192602687",
-   "tiktok": "não publicado (conta pública, app ainda sem auditoria)"
-  }
- },
- {
-  "data": "2026-10-17",
-  "serie": "cena",
-  "titulo": "Neemias: o homem que reconstruiu o muro",
-  "tema": "Neemias, oração antes da ação, perseverança, foco na obra",
-  "versiculos": [
-   "Neemias 1:3-4",
-   "Neemias 4:17",
-   "Neemias 6:15",
-   "Neemias 6:3"
-  ],
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DemCxluFRj8/",
-   "instagram_reel": "https://www.instagram.com/reel/DemCzSDlycH/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122106600873506150",
-   "facebook_reel": "https://www.facebook.com/reel/3732782850192706"
-  }
- },
- {
-  "date": "2026-10-17",
-  "series": "reels",
-  "title": "Seu trabalho também é culto",
-  "tema": "trabalho",
-  "versiculos": [
-   "Gênesis 2:15",
-   "Colossenses 3:23"
-  ],
-  "reel_link": "https://www.instagram.com/reel/DenHlhMjPyI/",
-  "fb_reel_link": "https://www.facebook.com/reel/957152653670041",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-18",
-  "series": "pergunta",
-  "title": "De quem é a aprovação que você mais busca?",
-  "tema": "aprovação de Deus x aplauso dos homens",
-  "versiculos": [
-   "Gálatas 1:10"
-  ],
-  "feed_link": "https://www.instagram.com/p/DeonjmkG1_z/",
-  "reel_link": "https://www.instagram.com/reel/DeonlINk7kc/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122107551003506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1864112154945957"
- },
- {
-  "date": "2026-10-18",
-  "series": "reels",
-  "title": "Domingo à noite e a ansiedade da segunda",
-  "tema": "ansiedade",
-  "versiculos": [
-   "Filipenses 4:6",
-   "1 Pedro 5:7"
-  ],
-  "reel_link": "https://www.instagram.com/reel/DepvPt2CDYF/",
-  "fb_reel_link": "https://www.facebook.com/reel/1664183035375097",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-19",
-  "series": "arquetipo",
-  "title": "Sansão: o homem forte que não governava a si mesmo",
-  "tema": "domínio próprio",
-  "personagem": "Sansão",
-  "versiculos": [
-   "Juízes 16:20",
-   "Provérbios 16:32"
-  ],
-  "feed_link": "https://www.instagram.com/p/DerMhr1EXVd/",
-  "reel_link": "https://www.instagram.com/reel/DerMjsiEeX_/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122108443611506150",
-  "fb_reel_link": "https://www.facebook.com/reel/2184745529117530"
- },
- {
-  "date": "2026-10-19",
-  "series": "reels",
-  "title": "Coragem de falar a verdade, com amor",
-  "tema": "coragem / verdade em amor",
-  "versiculos": [
-   "Efésios 4:15",
-   "Josué 1:9"
-  ],
-  "reel_link": "https://www.instagram.com/reel/DesRasOFK-G/",
-  "fb_reel_link": "https://www.facebook.com/reel/1661083089070924",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-20",
-  "series": "versiculo",
-  "title": "Os que esperam no Senhor renovam as forças",
-  "tema": "cansaço / força renovada",
-  "versiculos": [
-   "Isaías 40:31"
-  ],
-  "foto": "pixabay:4385430",
-  "feed_link": "https://www.instagram.com/p/DetxJP7IENV/",
-  "reel_link": "https://www.instagram.com/reel/DetxLRJk4N9/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122109396507506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1442781637797702"
- },
- {
-  "date": "2026-10-20",
-  "series": "reels",
-  "title": "Ferro afia ferro: o homem precisa de amigos",
-  "tema": "amizade entre homens",
-  "versiculos": [
-   "Provérbios 27:17",
-   "Hebreus 10:24"
-  ],
-  "reel_link": "https://www.instagram.com/reel/Deu2B9IFLsC/",
-  "fb_reel_link": "https://www.facebook.com/reel/1111812171827654",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-21",
-  "series": "mito",
-  "title": "Um deslize não faz diferença?",
-  "tema": "pequenas concessões / santidade",
-  "versiculos": [
-   "Tiago 1:15",
-   "Lucas 16:10",
-   "Números 32:23",
-   "1 João 1:9"
-  ],
-  "feed_link": "https://www.instagram.com/p/DewWFBUkavP/",
-  "reel_link": "https://www.instagram.com/reel/DewWHKCimsU/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122109945963506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1642378534139966"
- },
- {
-  "date": "2026-10-21",
-  "series": "reels",
-  "title": "Dívida também é escravidão",
-  "tema": "finanças / dívidas",
-  "versiculos": [
-   "Provérbios 22:7",
-   "Mateus 6:21"
-  ],
-  "reel_link": "https://www.instagram.com/reel/Dexa2quAm8l/",
-  "fb_reel_link": "https://www.facebook.com/reel/2177100449893848",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-22",
-  "series": "frase",
-  "title": "Homem de palavra não precisa de contrato",
-  "tema": "integridade / cumprir a palavra",
-  "versiculos": [
-   "Mateus 5:37"
-  ],
-  "foto": "pixabay:3556090",
-  "feed_link": "https://www.instagram.com/p/Dey7GBtnCEU/",
-  "reel_link": "https://www.instagram.com/reel/Dey7PPGDryr/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122110585281506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1610607400811935"
- },
- {
-  "date": "2026-10-22",
-  "series": "reels",
-  "title": "Você está em casa. Mas sua família sabe disso?",
-  "tema": "presença do pai / celular em casa",
-  "versiculos": [
-   "Efésios 5:15-16"
-  ],
-  "reel_link": "https://www.instagram.com/reel/Dez_pC_oLi2/",
-  "fb_reel_link": "https://www.facebook.com/reel/1116371457919995",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-23",
-  "series": "manual",
-  "title": "Culto doméstico de 10 minutos",
-  "tema": "culto doméstico / pai que lidera a fé em casa",
-  "versiculos": [
-   "Deuteronômio 6:6-7",
-   "Josué 24:15"
-  ],
-  "feed_link": "https://www.instagram.com/p/De1fu5plZ2I/",
-  "reel_link": "https://www.instagram.com/reel/De1fxQhCMlp/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122111150601506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1953157428978842"
- },
- {
-  "date": "2026-10-23",
-  "series": "reels",
-  "title": "Paciente com o chefe. Explosivo com a família?",
-  "tema": "ira em casa / ouvir antes de falar",
-  "versiculos": [
-   "Tiago 1:19-20"
-  ],
-  "reel_link": "https://www.instagram.com/reel/De2keinD59V/",
-  "fb_reel_link": "https://www.facebook.com/reel/1648325980077336",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-24",
-  "series": "cena",
-  "title": "Daniel: o homem que não mudou de hábito diante dos leões",
-  "tema": "Daniel, fidelidade no hábito de oração, coragem",
-  "versiculos": [
-   "Daniel 1:8",
-   "Daniel 6:7",
-   "Daniel 6:10",
-   "Daniel 6:22"
-  ],
-  "foto": "pixabay:4294407",
-  "feed_link": "https://www.instagram.com/p/De4EaKqlc7f/",
-  "reel_link": "https://www.instagram.com/reel/De4Ebo2AOxl/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122111642259506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1682562796641688"
- },
- {
-  "date": "2026-10-24",
-  "series": "reels",
-  "title": "O orgulho que não admite erro",
-  "tema": "orgulho / humildade / admitir erro",
-  "versiculos": [
-   "Provérbios 16:18",
-   "Tiago 4:6"
-  ],
-  "reel_link": "https://www.instagram.com/reel/De5JCYWFfuL/",
-  "fb_reel_link": "https://www.facebook.com/reel/2187231425166907",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-25",
-  "series": "pergunta",
-  "title": "Se Cristo voltasse hoje, como Ele te encontraria?",
-  "tema": "volta de Cristo / vigilância no cotidiano",
-  "versiculos": [
-   "Mateus 24:42"
-  ],
-  "feed_link": "https://www.instagram.com/p/De6pUrqFSi6/",
-  "reel_link": "https://www.instagram.com/reel/De6pWrzCWxI/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122112152301506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1135813789365524"
- },
- {
-  "date": "2026-10-25",
-  "series": "reels",
-  "title": "Quando a oração não mudou nada (ainda)",
-  "tema": "alegria em Deus na dificuldade / fé quando nada muda",
-  "versiculos": [
-   "Habacuque 3:18"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/De7tx8tAWCp/",
-  "fb_reel_link": "https://www.facebook.com/reel/2175532509981256",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-26",
-  "series": "arquetipo",
-  "title": "Davi: o homem segundo o coração de Deus que caiu e se levantou",
-  "tema": "Davi, queda por ociosidade, confronto, arrependimento verdadeiro",
-  "versiculos": [
-   "2 Samuel 11",
-   "2 Samuel 12:7",
-   "Salmo 51:10"
-  ],
-  "feed_link": "https://www.instagram.com/p/De9OTSNoN1b/",
-  "reel_link": "https://www.instagram.com/reel/De9OV3GCUbz/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122112635793506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1801829121064985"
- },
- {
-  "date": "2026-10-26",
-  "series": "reels",
-  "title": "A comparação que apodrece por dentro",
-  "tema": "comparação / inveja nas redes",
-  "versiculos": [
-   "Provérbios 14:30"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/De-S2MejVhH/",
-  "fb_reel_link": "https://www.facebook.com/reel/1509430187735445",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-27",
-  "series": "versiculo",
-  "title": "O que o SENHOR pede de ti, ó homem",
-  "tema": "justiça, misericórdia e humildade",
-  "versiculos": [
-   "Miqueias 6:8"
-  ],
-  "foto": "pixabay:6818253",
-  "feed_link": "https://www.instagram.com/p/De_zEgTEdnQ/",
-  "reel_link": "https://www.instagram.com/reel/De_zGclCM2s/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122113185633506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1891764985138844"
- },
- {
-  "date": "2026-10-27",
-  "series": "reels",
-  "title": "Prover não é só pagar as contas",
-  "tema": "homem provedor / cuidar da família além do dinheiro",
-  "versiculos": [
-   "1 Timóteo 5:8"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/DfA3ZvJjdW7/",
-  "fb_reel_link": "https://www.facebook.com/reel/1108274705391580",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-28",
-  "series": "mito",
-  "title": "Descansar é coisa de preguiçoso?",
-  "tema": "descanso / excesso de trabalho / confiança na provisão de Deus",
-  "versiculos": [
-   "Marcos 6:31",
-   "Salmo 127:2",
-   "Eclesiastes 4:6",
-   "Mateus 11:28"
-  ],
-  "feed_link": "https://www.instagram.com/p/DfCYO3_FZB8/",
-  "reel_link": "https://www.instagram.com/reel/DfCYQlNiRxR/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122113611333506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1658520189006231"
- },
- {
-  "date": "2026-10-28",
-  "series": "reels",
-  "title": "Não durma com a ofensa",
-  "tema": "ira / ofensa remoendo à noite / entregar a Deus",
-  "versiculos": [
-   "Efésios 4:26",
-   "Salmo 4:4"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/DfDcOcLFVCx/",
-  "fb_reel_link": "https://www.facebook.com/reel/2901479016877180",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-29",
-  "series": "frase",
-  "title": "Quem sabe para onde vai não se apega ao caminho",
-  "tema": "peregrino / pátria no céu / não se apegar a bens e aplauso",
-  "versiculos": [
-   "Filipenses 3:20"
-  ],
-  "foto": "pixabay:10512824",
-  "feed_link": "https://www.instagram.com/p/DfE8pqJkTVV/",
-  "reel_link": "https://www.instagram.com/reel/DfE8waSlVzi/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122114067519506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1864586927747228"
- },
- {
-  "date": "2026-10-29",
-  "series": "reels",
-  "title": "Abençoe seus filhos antes de dormir",
-  "tema": "pai que abençoa os filhos / bênção sacerdotal à noite",
-  "versiculos": [
-   "Números 6:24-26"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/DfGA7xKiRmV/",
-  "fb_reel_link": "https://www.facebook.com/reel/1061610040233926",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-30",
-  "series": "manual",
-  "title": "Como guardar a Bíblia na memória",
-  "tema": "memorização da Bíblia / Palavra contra a tentação",
-  "versiculos": [
-   "Mateus 4:4",
-   "Salmo 119:11"
-  ],
-  "feed_link": "https://www.instagram.com/p/DfHhkpAEb_p/",
-  "reel_link": "https://www.instagram.com/reel/DfHhl_wmlW1/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122114566389506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1078429601865693"
- },
- {
-  "date": "2026-10-30",
-  "series": "reels",
-  "title": "A piada da roda diz quem você é",
-  "tema": "língua / piada suja e conversa de vestiário / coragem de não rir",
-  "versiculos": [
-   "Efésios 4:29",
-   "Provérbios 18:21"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/DfIl7xJgP4a/",
-  "fb_reel_link": "https://www.facebook.com/reel/1432481185722630",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-10-31",
-  "series": "cena",
-  "title": "Gideão: o homem que se achava o menor",
-  "tema": "Gideão, medo, chamado apesar da fraqueza, glória só de Deus",
-  "versiculos": [
-   "Juízes 6:11",
-   "Juízes 6:12",
-   "Juízes 6:15",
-   "Juízes 6:16",
-   "Juízes 7:2"
-  ],
-  "foto": "pixabay:10370072",
-  "feed_link": "https://www.instagram.com/p/DfKGGc_nNaM/",
-  "reel_link": "https://www.instagram.com/reel/DfKGHqJEqSD/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122115026655506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1686945613033321"
- },
- {
-  "date": "2026-10-31",
-  "series": "reels",
-  "title": "Amanhã é domingo: quem levanta a casa?",
-  "tema": "pai que leva a família à igreja / congregar",
-  "versiculos": [
-   "Salmo 122:1",
-   "Hebreus 10:25"
-  ],
-  "formato": "curto 6 quadros 19s",
-  "reel_link": "https://www.instagram.com/reel/DfLKv1QCHhu/",
-  "fb_reel_link": "https://www.facebook.com/reel/1113953648262913",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-11-01",
-  "series": "pergunta",
-  "title": "Quando a Bíblia contraria o que você pensa, quem vence?",
-  "tema": "autoridade das Escrituras / Reforma 509 anos / bereanos",
-  "versiculos": [
-   "Atos 17:11"
-  ],
-  "feed_link": "https://www.instagram.com/p/DfMq1dsEUL6/",
-  "reel_link": "https://www.instagram.com/reel/DfMq255D3sy/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122115486099506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1651829432981201"
- },
- {
-  "date": "2026-11-01",
-  "series": "reels",
-  "title": "Crer ou confiar?",
-  "tema": "confiança em Deus / preocupações da semana",
-  "versiculos": [
-   "Provérbios 3:5"
-  ],
-  "foto": "pixabay:4660389",
-  "formato": "curto 6 quadros 19s, com foto de fundo (teste)",
-  "reel_link": "https://www.instagram.com/reel/DfNvdO6DD1y/",
-  "fb_reel_link": "https://www.facebook.com/reel/1929871678137523",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-11-02",
-  "series": "arquetipo",
-  "title": "Saul: o homem que vivia de aparência",
-  "tema": "Saul, medo da opinião dos outros, obediência pela metade, imagem x arrependimento",
-  "versiculos": [
-   "1 Samuel 10:22",
-   "1 Samuel 15:24",
-   "1 Samuel 15:30",
-   "1 Samuel 15:22"
-  ],
-  "feed_link": "https://www.instagram.com/p/DfPQB1eIett/",
-  "reel_link": "https://www.instagram.com/reel/DfPQDMkldXb/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122115909651506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1507732221183581"
- },
- {
-  "date": "2026-11-02",
-  "series": "reels",
-  "title": "Seu desânimo chega em casa com você",
-  "tema": "desânimo do pai / falar com a alma / esperar em Deus",
-  "versiculos": [
-   "Salmo 42:5"
-  ],
-  "formato": "curto 6 quadros 19s, só texto",
-  "reel_link": "https://www.instagram.com/reel/DfQUTZTjWZ_/",
-  "fb_reel_link": "https://www.facebook.com/reel/1453683860229712",
-  "tiktok": "SELF_ONLY (privado, sandbox)"
- },
- {
-  "date": "2026-11-03",
-  "series": "versiculo",
-  "title": "Renovam-se cada manhã",
-  "tema": "misericórdia renovada / recomeçar após a falha",
-  "versiculos": [
-   "Lamentações 3:22-23"
-  ],
-  "foto": "pixabay:6303992",
-  "formato": "foto + teaser com foto",
-  "feed_link": "https://www.instagram.com/p/DfR0iF-nASX/",
-  "reel_link": "https://www.instagram.com/reel/DfR0jR5EeF_/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122116410513506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1767306704353925"
- },
- {
-  "date": "2026-11-03",
-  "series": "reels",
-  "title": "O que entra no seu coração antes de dormir",
-  "tema": "guardar o coração / celular na cama",
-  "versiculos": [
-   "Provérbios 4:23"
-  ],
-  "foto": "pixabay:3985765",
-  "formato": "reels 6 quadros com foto de fundo",
-  "reel_link": "https://www.instagram.com/reel/DfS5WncAeb_/",
-  "fb_reel_link": "https://www.facebook.com/reel/1115236237815952",
-  "tiktok": "SELF_ONLY"
- },
- {
-  "date": "2026-11-04",
-  "series": "mito",
-  "title": "Se é pela graça, tanto faz como eu vivo?",
-  "tema": "salvos pela graça para boas obras",
-  "versiculos": [
-   "Romanos 6:1-2",
-   "Efésios 2:8-9",
-   "Tiago 2:17",
-   "Efésios 2:10"
-  ],
-  "foto": "pixabay:4927580 (teaser)",
-  "formato": "6 slides + teaser com foto",
-  "feed_link": "https://www.instagram.com/p/DfUZYsjG0wm/",
-  "reel_link": "https://www.instagram.com/reel/DfUZeWODdc2/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122116821627506150",
-  "fb_reel_link": "https://www.facebook.com/reel/28846289135040233"
- },
- {
-  "date": "2026-11-04",
-  "series": "reels",
-  "title": "Antes de dormir, deixe Deus revisar seu dia",
-  "tema": "exame do coração / oração antes de dormir",
-  "versiculos": [
-   "Salmo 139:23-24"
-  ],
-  "formato": "reels 6 quadros só texto",
-  "reel_link": "https://www.instagram.com/reel/DfVeEMIFOl-/",
-  "fb_reel_link": "https://www.facebook.com/reel/1111023851633609",
-  "tiktok": "SELF_ONLY"
- },
- {
-  "date": "2026-11-05",
-  "series": "frase",
-  "title": "Pare de explicar o pecado. Abandone-o.",
-  "tema": "arrependimento (frase curta imperativa)",
-  "versiculos": [
-   "Atos 3:19"
-  ],
-  "foto": "pixabay:3528324",
-  "formato": "foto + teaser com foto",
-  "feed_link": "https://www.instagram.com/p/DfW-I6RlmRz/",
-  "reel_link": "https://www.instagram.com/reel/DfW-KU4k1KY/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122117264139506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1679952930389894"
- },
- {
-  "date": "2026-11-05",
-  "series": "reels",
-  "title": "O cansaço não te dá direito de explodir em casa",
-  "tema": "pai cansado que explode com os filhos",
-  "versiculos": [
-   "Efésios 6:4"
-  ],
-  "foto": "pixabay:7546818",
-  "formato": "reels 6 quadros com foto de fundo",
-  "reel_link": "https://www.instagram.com/reel/DfYCxHQAtyl/",
-  "fb_reel_link": "https://www.facebook.com/reel/2123230918298170",
-  "tiktok": "SELF_ONLY"
- },
- {
-  "date": "2026-11-06",
-  "series": "manual",
-  "title": "Como orar quando você não sabe o que dizer",
-  "tema": "oração com o roteiro do Pai Nosso",
-  "versiculos": [
-   "Mateus 6:7",
-   "Mateus 6:9-13",
-   "Romanos 8:26"
-  ],
-  "foto": "pixabay:1867390 (teaser)",
-  "formato": "6 slides + teaser com foto",
-  "feed_link": "https://www.instagram.com/p/DfZjGWklD_y/",
-  "reel_link": "https://www.instagram.com/reel/DfZjIZQk6Z1/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122117775549506150",
-  "fb_reel_link": "https://www.facebook.com/reel/2666910140434154"
- },
- {
-  "date": "2026-11-06",
-  "series": "reels",
-  "title": "Sexta à noite: com quem você vai sentar?",
-  "tema": "companhias / a roda de sexta à noite",
-  "versiculos": [
-   "Salmo 1:1"
-  ],
-  "formato": "reels 6 quadros só texto",
-  "reel_link": "https://www.instagram.com/reel/DfanoXuFAQZ/",
-  "fb_reel_link": "https://www.facebook.com/reel/1797190061555827",
-  "tiktok": "SELF_ONLY"
- },
- {
-  "date": "2026-11-07",
-  "series": "cena",
-  "title": "Elias: o profeta que pediu para parar",
-  "tema": "esgotamento / Elias debaixo do zimbro",
-  "personagem": "Elias",
-  "versiculos": [
-   "1 Reis 18:38-39",
-   "1 Reis 19:2",
-   "1 Reis 19:4",
-   "1 Reis 19:7"
-  ],
-  "foto": "pixabay:1850865",
-  "formato": "5 slides capa com foto + teaser com foto",
-  "feed_link": "https://www.instagram.com/p/DfcJMyOlR1O/",
-  "reel_link": "https://www.instagram.com/reel/DfcJO7-lJ4-/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122118186153506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1679511737035325"
- },
- {
-  "date": "2026-11-07",
-  "series": "reels",
-  "title": "Amanhã é domingo: vá para ouvir",
-  "tema": "preparar o coração para o culto",
-  "versiculos": [
-   "Eclesiastes 5:1"
-  ],
-  "foto": "pixabay:4670590",
-  "formato": "reels 6 quadros com foto de fundo",
-  "reel_link": "https://www.instagram.com/reel/DfdMXiQApQ7/",
-  "fb_reel_link": "https://www.facebook.com/reel/2104430276848292",
-  "tiktok": "SELF_ONLY"
- },
- {
-  "date": "2026-11-08",
-  "series": "pergunta",
-  "title": "Se seus filhos copiarem a sua fé, que fé eles vão ter?",
-  "tema": "paternidade / fé que os filhos copiam",
-  "versiculos": [
-   "Salmo 78:4"
-  ],
-  "formato": "1 slide + teaser só texto",
-  "feed_link": "https://www.instagram.com/p/DfesLP8IF_i/",
-  "reel_link": "https://www.instagram.com/reel/DfesR9zEfbu/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122118546813506150",
-  "fb_reel_link": "https://www.facebook.com/reel/2758607634536010"
- },
- {
-  "date": "2026-11-08",
-  "series": "reels",
-  "title": "Antes de encarar a semana, lembre o que Deus já fez",
-  "tema": "memória da fidelidade de Deus (Ebenézer)",
-  "versiculos": [
-   "Salmo 103:2",
-   "1 Samuel 7:12"
-  ],
-  "foto": "pixabay:2806850",
-  "formato": "reels 6 quadros com foto de fundo",
-  "reel_link": "https://www.instagram.com/reel/DffxH5wGRAd/",
-  "fb_reel_link": "https://www.facebook.com/reel/1150163901024174",
-  "tiktok": "SELF_ONLY"
- },
- {
-  "data": "2026-11-09",
-  "serie": "arquetipo",
-  "titulo": "Calebe: o homem que não se aposentou da fé",
-  "tema": "perseverança na fé, coragem contra a maioria",
-  "personagem": "Calebe",
-  "versiculos": [
-   "Nm 13:30",
-   "Nm 14:24",
-   "Js 14:12",
-   "Hb 12:1"
-  ],
-  "foto": "pixabay:10201702",
-  "formato": "carrossel 7 slides + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DfhRbUvm-zN/",
-   "ig_reel": "https://www.instagram.com/reel/DfhRh2vEzGG/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122118984171506150",
-   "fb_reel": "https://www.facebook.com/reel/1452352652890995"
-  }
- },
- {
-  "data": "2026-11-09",
-  "serie": "reels",
-  "titulo": "Quanto é o suficiente para você?",
-  "tema": "contentamento / corrida por mais",
-  "versiculos": [
-   "Hebreus 13:5"
-  ],
-  "foto": "pixabay:9413772",
-  "formato": "Reels da Noite 6 cenas com foto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DfiV__FD_BR/",
-   "fb_reel": "https://www.facebook.com/reel/1633799221563545",
-   "tiktok": "privado (SELF_ONLY, sandbox)"
-  }
- },
- {
-  "data": "2026-11-10",
-  "serie": "versiculo",
-  "titulo": "Não vos conformeis com este século",
-  "tema": "renovação da mente / não se conformar ao mundo",
-  "versiculos": [
-   "Romanos 12:2"
-  ],
-  "foto": "pixabay:21279",
-  "formato": "arte única com foto + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/Dfj2FzUkbKt/",
-   "ig_reel": "https://www.instagram.com/reel/Dfj2K9ziKl4/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122119366779506150",
-   "fb_reel": "https://www.facebook.com/reel/1718699033110630"
-  }
- },
- {
-  "data": "2026-11-10",
-  "serie": "reels",
-  "titulo": "O \"amanhã eu começo\" já te custou quanto?",
-  "tema": "procrastinação / disciplina no pequeno",
-  "versiculos": [
-   "Provérbios 6:6"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/Dfk6rVpCqad/",
-   "fb_reel": "https://www.facebook.com/reel/2559966931146607",
-   "tiktok": "privado (SELF_ONLY, sandbox)"
-  }
- },
- {
-  "data": "2026-11-11",
-  "serie": "mito",
-  "titulo": "\"Não é fofoca, só estou comentando\"",
-  "tema": "fofoca / língua / maledicência",
-  "versiculos": [
-   "Provérbios 16:28",
-   "Provérbios 11:13",
-   "Tiago 1:26",
-   "Provérbios 26:20"
-  ],
-  "foto": "pixabay:8230528",
-  "formato": "carrossel 6 slides + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/Dfma3DgoDuc/",
-   "ig_reel": "https://www.instagram.com/reel/Dfma6tLFNgB/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122120016123506150",
-   "fb_reel": "https://www.facebook.com/reel/1507543244597565"
-  }
- },
- {
-  "data": "2026-11-11",
-  "serie": "reels",
-  "titulo": "Homem forte também pede ajuda",
-  "tema": "pedir ajuda / carregar fardos juntos",
-  "versiculos": [
-   "Gálatas 6:2"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DfnfhtugTwm/",
-   "fb_reel": "https://www.facebook.com/reel/1946250469873855",
-   "tiktok": "privado (SELF_ONLY, sandbox)"
-  }
- },
- {
-  "data": "2026-11-12",
-  "serie": "frase",
-  "titulo": "Ouvir não te sustenta na tempestade. Praticar, sim.",
-  "tema": "praticar a Palavra / casa sobre a rocha",
-  "versiculos": [
-   "Mateus 7:24"
-  ],
-  "foto": "pixabay:7539264",
-  "formato": "arte única com foto + teaser com foto (via jsDelivr)",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/Dfo__SqG-DO/",
-   "ig_reel": "https://www.instagram.com/reel/DfpADNJGCD4/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122120432937506150",
-   "fb_reel": "https://www.facebook.com/reel/2357801898385686"
-  }
- },
- {
-  "data": "2026-11-12",
-  "serie": "reels",
-  "titulo": "Você aceita ser corrigido?",
-  "tema": "aceitar correção / ensinabilidade",
-  "versiculos": [
-   "Provérbios 12:1"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DfqEU2dkcir/",
-   "fb_reel": "https://www.facebook.com/reel/1126225263551090",
-   "tiktok": "privado (SELF_ONLY, sandbox)"
-  }
- },
- {
-  "data": "2026-11-13",
-  "serie": "manual",
-  "titulo": "Como pedir perdão sem usar \"mas\"",
-  "tema": "pedir perdão / reconciliação / confissão",
-  "versiculos": [
-   "Mateus 5:24",
-   "Provérbios 28:13"
-  ],
-  "foto": "pixabay:515518",
-  "formato": "carrossel 6 slides + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DfrkkpCEWjA/",
-   "ig_reel": "https://www.instagram.com/reel/DfrkmNvj47E/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122120809311506150",
-   "fb_reel": "https://www.facebook.com/reel/1791126768851738"
-  }
- },
- {
-  "data": "2026-11-13",
-  "serie": "reels",
-  "titulo": "Você dá com a mão fechada?",
-  "tema": "generosidade / dar com alegria",
-  "versiculos": [
-   "2 Coríntios 9:7"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DfspDe4kufa/",
-   "fb_reel": "https://www.facebook.com/reel/1452914266808399",
-   "tiktok": "privado (SELF_ONLY, sandbox)"
-  }
- },
- {
-  "data": "2026-11-14",
-  "serie": "cena",
-  "titulo": "Josias: o rei que achou a Palavra perdida",
-  "tema": "Bíblia esquecida, humildade diante da Palavra, obediência",
-  "versiculos": [
-   "2 Reis 22:8",
-   "2 Reis 22:11",
-   "2 Reis 22:19"
-  ],
-  "foto": "pixabay:2692556",
-  "formato": "5 slides + teaser",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DfuJZiIINMd/",
-   "ig_reel": "https://www.instagram.com/reel/DfuJanGmRGJ/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122121179985506150",
-   "fb_reel": "https://www.facebook.com/reel/1525306049473395"
-  }
- },
- {
-  "data": "2026-11-14",
-  "serie": "reels",
-  "titulo": "Sábado à noite, sozinho com o celular",
-  "tema": "pureza, celular à noite, prestação de contas",
-  "versiculos": [
-   "Jó 31:1",
-   "2 Timóteo 2:22"
-  ],
-  "foto": "pixabay:8057248",
-  "formato": "Reels 6 cenas com foto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DfvOAE7APtR/",
-   "fb_reel": "https://www.facebook.com/reel/2249047552627299",
-   "tiktok": "privado (sandbox)"
-  }
- },
- {
-  "data": "2026-11-15",
-  "serie": "pergunta",
-  "titulo": "Que cisterna você está cavando?",
-  "tema": "ídolos do coração, sede que só Deus mata",
-  "versiculos": [
-   "Jeremias 2:13"
-  ],
-  "foto": "pixabay:5439235",
-  "formato": "1 slide + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DfwuMMIFqpG/",
-   "ig_reel": "https://www.instagram.com/reel/DfwuNWlj9OE/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122121556983506150",
-   "fb_reel": "https://www.facebook.com/reel/1660581645470380"
-  }
- },
- {
-  "data": "2026-11-15",
-  "serie": "reels",
-  "titulo": "Deus não precisa da sua performance",
-  "tema": "graça na fraqueza, cansaço de domingo à noite",
-  "versiculos": [
-   "2 Coríntios 12:9"
-  ],
-  "foto": "pixabay:4207514",
-  "formato": "Reels 6 cenas com foto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DfyH0yGiXGA/",
-   "fb_reel": "https://www.facebook.com/reel/1164829536118259",
-   "tiktok": "falhou (Buffer: erro sem mensagem)"
-  }
- },
- {
-  "data": "2026-11-16",
-  "serie": "arquetipo",
-  "titulo": "Jônatas: o amigo que fortalece",
-  "tema": "amizade entre homens, lealdade, fortalecer a fé do irmão",
-  "versiculos": [
-   "1 Samuel 18:1",
-   "1 Samuel 23:16",
-   "Provérbios 18:24"
-  ],
-  "foto": "pixabay:1850646",
-  "formato": "7 slides + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DfzS-WXFDn7/",
-   "ig_reel": "https://www.instagram.com/reel/DfzTAMiDp-e/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122121913125506150",
-   "fb_reel": "https://www.facebook.com/reel/1622531932423076"
-  }
- },
- {
-  "data": "2026-11-16",
-  "serie": "reels",
-  "titulo": "Antes de abrir a porta de casa",
-  "tema": "ira em casa, chegar do trabalho em paz",
-  "versiculos": [
-   "Provérbios 15:1"
-  ],
-  "foto": "pixabay:499986",
-  "formato": "Reels 6 cenas com foto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/Df0XowoAYV1/",
-   "fb_reel": "https://www.facebook.com/reel/1818084646062759",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7708891588168043828"
-  }
- },
- {
-  "data": "2026-11-17",
-  "serie": "versiculo",
-  "titulo": "Entrega o teu caminho ao SENHOR",
-  "tema": "controle, ansiedade, confiar em Deus",
-  "versiculos": [
-   "Salmo 37:5"
-  ],
-  "foto": "pixabay:1943586",
-  "formato": "1 arte + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/Df13q2LllGS/",
-   "ig_reel": "https://www.instagram.com/reel/Df13sKbk5yp/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122122265763506150",
-   "fb_reel": "https://www.facebook.com/reel/986367847393379"
-  }
- },
- {
-  "data": "2026-11-17",
-  "serie": "reels",
-  "titulo": "Quem te apresentou a Bíblia?",
-  "tema": "convidar um amigo para ler a Bíblia",
-  "versiculos": [
-   "Salmo 119:105"
-  ],
-  "foto": null,
-  "formato": "Reels 6 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/Df28VSAIGzA/",
-   "fb_reel": "https://www.facebook.com/reel/3752960451510033",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7709262342177033524"
-  }
- },
- {
-  "date": "2026-11-18",
-  "series": "mito",
-  "title": "4 mentiras sobre a vontade de Deus",
-  "tema": "vontade de Deus / sinais / desejo do coração",
-  "versiculos": [
-   "João 16:33",
-   "Tiago 1:5",
-   "1 Tessalonicenses 4:3",
-   "Jeremias 17:9"
-  ],
-  "foto": "pixabay:2597277",
-  "formato": "carrossel 6 slides + teaser",
-  "feed_link": "https://www.instagram.com/p/Df4c10noAb1/",
-  "reel_link": "https://www.instagram.com/reel/Df4c3IDjkKJ/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122122586871506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1453374116903465"
- },
- {
-  "date": "2026-11-18",
-  "series": "reels",
-  "title": "Quando puxam o seu tapete",
-  "tema": "injustiça / traição / José no Egito / não guardar rancor",
-  "versiculos": [
-   "Gênesis 50:20"
-  ],
-  "foto": null,
-  "formato": "reels 8 cenas, só texto",
-  "reel_link": "https://www.instagram.com/reel/Df5hO1EDz8B/",
-  "fb_reel_link": "https://www.facebook.com/reel/2018541295480595",
-  "tiktok": "https://tiktok.com/@forjadaalma8/video/7709633663222156564"
- },
- {
-  "date": "2026-11-19",
-  "series": "frase",
-  "title": "Seus dias têm fim. Viva como quem sabe disso.",
-  "tema": "brevidade da vida / adiar o que importa / sabedoria",
-  "versiculos": [
-   "Salmo 90:12"
-  ],
-  "foto": "pixabay:7072378",
-  "formato": "foto única + teaser",
-  "feed_link": "https://www.instagram.com/p/Df7BsFnIHi6/",
-  "reel_link": "https://www.instagram.com/reel/Df7Bt07DrFl/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122122931349506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1022787354209684"
- },
- {
-  "date": "2026-11-19",
-  "series": "reels",
-  "title": "Quando foi a última vez que você elogiou sua esposa?",
-  "tema": "casamento / honrar e elogiar a esposa",
-  "versiculos": [
-   "Provérbios 31:28-29"
-  ],
-  "foto": null,
-  "formato": "reels 8 cenas, só texto",
-  "reel_link": "https://www.instagram.com/reel/Df8GHe3E13T/",
-  "fb_reel_link": "https://www.facebook.com/reel/1132309163002039",
-  "tiktok": "https://tiktok.com/@forjadaalma8/video/7710004965967711496"
- },
- {
-  "date": "2026-11-20",
-  "series": "manual",
-  "title": "Como confrontar um irmão sem perder o irmão",
-  "tema": "correção fraterna / confrontar em amor / amizade entre homens",
-  "versiculos": [
-   "Mateus 18:15",
-   "Gálatas 6:1",
-   "Provérbios 27:6"
-  ],
-  "foto": "pixabay:2442565",
-  "formato": "carrossel 6 slides + teaser",
-  "feed_link": "https://www.instagram.com/p/Df9mIvLINdA/",
-  "reel_link": "https://www.instagram.com/reel/Df9mKLxkbDs/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122123239935506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1116415627684818"
- },
- {
-  "date": "2026-11-20",
-  "series": "reels",
-  "title": "Você trabalhou a semana toda. Para construir o quê?",
-  "tema": "liderar a casa no fim de semana / construir com Deus",
-  "versiculos": [
-   "Salmo 127:1"
-  ],
-  "foto": null,
-  "formato": "reels 8 cenas, só texto, CTA Comente TESTE",
-  "reel_link": "https://www.instagram.com/reel/Df-qzkPnORP/",
-  "fb_reel_link": "https://www.facebook.com/reel/28913668194981723",
-  "tiktok": "https://tiktok.com/@forjadaalma8/video/7710375764067159302"
- },
- {
-  "date": "2026-11-21",
-  "series": "cena",
-  "title": "Pedro: o homem que negou e foi restaurado",
-  "tema": "Pedro, queda e restauração, autoconfiança, missão depois da falha",
-  "versiculos": [
-   "Marcos 14:29",
-   "Lucas 22:62",
-   "João 21:17",
-   "João 18:18",
-   "João 21:9"
-  ],
-  "foto": "pixabay:2568404",
-  "formato": "carrossel 5 slides + teaser",
-  "feed_link": "https://www.instagram.com/p/DgAK84jINsa/",
-  "reel_link": "https://www.instagram.com/reel/DgALCr_knzS/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122123530503506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1923748605657409"
- },
- {
-  "date": "2026-11-21",
-  "series": "reels",
-  "title": "Quem lava os pés na sua casa?",
-  "tema": "liderança servidora em casa / servir a família",
-  "versiculos": [
-   "João 13:14"
-  ],
-  "foto": "pixabay:9413771",
-  "formato": "reels 8 cenas com foto",
-  "reel_link": "https://www.instagram.com/reel/DgBPms7lRbz/",
-  "fb_reel_link": "https://www.facebook.com/reel/1635137585029351",
-  "tiktok": "https://tiktok.com/@forjadaalma8/video/7710746919168937236"
- },
- {
-  "date": "2026-11-22",
-  "series": "pergunta",
-  "title": "Quem é você quando ninguém está olhando?",
-  "tema": "integridade no oculto / caráter na segunda-feira",
-  "versiculos": [
-   "Provérbios 10:9"
-  ],
-  "foto": "pixabay:8138344",
-  "formato": "1 slide hero + teaser",
-  "feed_link": "https://www.instagram.com/p/DgCvnthlVte/",
-  "reel_link": "https://www.instagram.com/reel/DgCvpzwCgpD/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122123827617506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1129771139929882"
- },
- {
-  "date": "2026-11-22",
-  "series": "reels",
-  "title": "Você quer saber o futuro ou obedecer hoje?",
-  "tema": "obedecer o que já foi revelado / não tentar prever o futuro",
-  "versiculos": [
-   "Deuteronômio 29:29"
-  ],
-  "foto": "pixabay:5126363",
-  "formato": "reels 8 cenas com foto, gancho pergunta pessoal + pedido de comentário",
-  "reel_link": "https://www.instagram.com/reel/DgD0jaDlE46/",
-  "fb_reel_link": "https://www.facebook.com/reel/1673011688200191",
-  "tiktok": "https://tiktok.com/@forjadaalma8/video/7711118328948903188"
- },
- {
-  "date": "2026-11-23",
-  "series": "arquetipo",
-  "title": "Jonas: o homem que fugia de Deus",
-  "tema": "Jonas, fuga da vontade de Deus, segunda chance, obediência de coração",
-  "versiculos": [
-   "Jonas 1:3",
-   "Jonas 2:9",
-   "Jonas 3:1",
-   "Jonas 4:4"
-  ],
-  "foto": "pixabay:4419465",
-  "formato": "carrossel 7 slides + teaser, CTA Comente TESTE",
-  "feed_link": "https://www.instagram.com/p/DgFU8zxmxDt/",
-  "reel_link": "https://www.instagram.com/reel/DgFU-Epj61z/",
-  "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122124118239506150",
-  "fb_reel_link": "https://www.facebook.com/reel/1836954077632523"
- },
- {
-  "data": "2026-11-23",
-  "serie": "reels",
-  "titulo": "Você reclamou mais do que agradeceu hoje?",
-  "tema": "gratidão x reclamação / clima que o homem traz para casa",
-  "versiculos": [
-   "Filipenses 2:14",
-   "1 Tessalonicenses 5:18"
-  ],
-  "foto": "pixabay:7789256",
-  "formato": "Reels 8 cenas com foto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DgGZcO2DIDk/",
-   "fb_reel": "https://www.facebook.com/reel/1149857074078478",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7711489621992967444"
-  }
- },
- {
-  "data": "2026-11-24",
-  "serie": "versiculo",
-  "titulo": "Não nos cansemos de fazer o bem",
-  "tema": "perseverança em fazer o bem sem reconhecimento / semear e colher",
-  "versiculos": [
-   "Gálatas 6:9"
-  ],
-  "foto": "pixabay:6492677",
-  "formato": "1 slide verse com foto + teaser",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DgH5qRWm8-a/",
-   "ig_reel": "https://www.instagram.com/reel/DgH50vhAvGM/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122124420369506150",
-   "fb_reel": "https://www.facebook.com/reel/1819271019159791"
-  }
- },
- {
-  "data": "2026-11-24",
-  "serie": "reels",
-  "titulo": "Seus colegas sabem que você é cristão?",
-  "tema": "fé no trabalho / não se envergonhar do evangelho / testemunho",
-  "versiculos": [
-   "Romanos 1:16"
-  ],
-  "foto": null,
-  "formato": "Reels 8 cenas só texto + Comente TESTE",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DgI9-Y-kSp3/",
-   "fb_reel": "https://www.facebook.com/reel/1827960635007278",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7711860113186835718"
-  }
- },
- {
-  "data": "2026-11-25",
-  "serie": "mito",
-  "titulo": "Manso não é fraco",
-  "tema": "mansidão como força sob controle / mansidão x covardia",
-  "versiculos": [
-   "Números 12:3",
-   "Mateus 11:29",
-   "Gálatas 5:22-23",
-   "Mateus 5:5"
-  ],
-  "foto": "pixabay:3449622",
-  "formato": "carrossel 6 slides + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DgKesw1kb9h/",
-   "ig_reel": "https://www.instagram.com/reel/DgKeuRqpYTm/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122124729423506150",
-   "fb_reel": "https://www.facebook.com/reel/1449325570748251"
-  }
- },
- {
-  "data": "2026-11-25",
-  "serie": "reels",
-  "titulo": "Quando foi a última vez que alguém jantou na sua casa?",
-  "tema": "hospitalidade / mesa aberta / amizade",
-  "versiculos": [
-   "Hebreus 13:2",
-   "1 Pedro 4:9"
-  ],
-  "foto": null,
-  "formato": "Reels 8 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DgLio0nSCAo/",
-   "fb_reel": "https://www.facebook.com/reel/2708309332959027",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7712230913316293908"
-  }
- },
- {
-  "data": "2026-11-26",
-  "serie": "frase",
-  "titulo": "Quem teme a Deus não precisa temer mais ninguém.",
-  "tema": "temor do Senhor / medo dos homens",
-  "versiculos": [
-   "Provérbios 9:10"
-  ],
-  "foto": "pixabay:284688",
-  "formato": "1 slide photo + teaser (publicado às 20h, atrasado)",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DgOQPJKFpQ1/",
-   "ig_reel": "https://www.instagram.com/reel/DgOQQmjJVcu/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122125169829506150",
-   "fb_reel": "https://www.facebook.com/reel/1039400195845336"
-  }
- },
- {
-  "data": "2026-11-26",
-  "serie": "reels",
-  "titulo": "Você trata o porteiro como trata o chefe?",
-  "tema": "acepção de pessoas / humildade / como tratar quem serve",
-  "versiculos": [
-   "Tiago 2:1",
-   "Filipenses 2:3"
-  ],
-  "foto": null,
-  "formato": "Reels 8 cenas só texto",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DgORKQdhcFN/",
-   "fb_reel": "https://www.facebook.com/reel/1866721677971487",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7712623904983928085"
-  }
- },
- {
-  "data": "2026-11-27",
-  "serie": "manual",
-  "titulo": "Como orar pela sua esposa",
-  "tema": "marido que intercede pela esposa / orar juntos",
-  "versiculos": [
-   "1 Tessalonicenses 5:17",
-   "Tiago 5:16"
-  ],
-  "foto": "pixabay:7541072",
-  "formato": "carrossel 6 slides + teaser com foto",
-  "links": {
-   "ig_feed": "https://www.instagram.com/p/DgPnqn_FoaS/",
-   "ig_reel": "https://www.instagram.com/reel/DgPnsgiNFNO/",
-   "fb_feed": "https://www.facebook.com/122103158103506150/posts/122125316625506150",
-   "fb_reel": "https://www.facebook.com/reel/2334520904060976"
-  }
- },
- {
-  "data": "2026-11-27",
-  "serie": "reels",
-  "titulo": "Sexta à noite: quem manda no seu copo?",
-  "tema": "bebida / embriaguez / domínio próprio na sexta à noite",
-  "versiculos": [
-   "Efésios 5:18",
-   "Provérbios 20:1"
-  ],
-  "foto": null,
-  "formato": "Reels 8 cenas só texto + Comente TESTE",
-  "links": {
-   "ig_reel": "https://www.instagram.com/reel/DgQsTcBsHvO/",
-   "fb_reel": "https://www.facebook.com/reel/1144528671767721",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7712973239533767957"
-  }
- },
- {
-  "data": "2026-11-28",
-  "serie": "cena",
-  "titulo": "Noé: o homem que obedeceu antes da chuva",
-  "tema": "Noé, obediência antes de ver, fé que protege a casa",
-  "versiculos": [
-   "Gênesis 6:9",
-   "Gênesis 6:22",
-   "Hebreus 11:7"
-  ],
-  "foto": "pixabay:4720236",
-  "formato": "carrossel 5 + teaser",
-  "links": {
-   "feed_id": "17994387447085623",
-   "feed_link": "https://www.instagram.com/p/DgSMZP6lonG/",
-   "reel_id": "18044174264837798",
-   "reel_link": "https://www.instagram.com/reel/DgSMcmaT1jP/",
-   "fb_feed_id": "1356501027551861_122125718517506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122125718517506150",
-   "fb_reel_id": "1462030776119067",
-   "fb_reel_link": "https://www.facebook.com/reel/1462030776119067"
-  }
- },
- {
-  "data": "2026-11-28",
-  "serie": "reels",
-  "titulo": "Você ora pelo seu pastor ou só critica o sermão?",
-  "tema": "orar pelo pastor / honrar quem prega / ouvir e não avaliar",
-  "versiculos": [
-   "Hebreus 13:17",
-   "Efésios 6:19"
-  ],
-  "foto": "pixabay:8615302",
-  "formato": "reels 8 cenas com foto",
-  "links": {
-   "reel_id": "18124169011981281",
-   "reel_link": "https://www.instagram.com/reel/DgTRjo4gThp/",
-   "fb_reel_id": "1116966891211170",
-   "fb_reel_link": "https://www.facebook.com/reel/1116966891211170",
-   "tiktok_publish_id": "6b0b4ebac2c05b6cf4a5ef9f",
-   "tiktok_privacy": "BUFFER_SENT",
-   "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7713345353386298645"
-  }
- },
- {
-  "data": "2026-11-29",
-  "serie": "pergunta",
-  "titulo": "Para quem você está passando o que aprendeu de Deus?",
-  "tema": "discipulado / passar a fé adiante / Paulo e Timóteo",
-  "versiculos": [
-   "2 Timóteo 2:2"
-  ],
-  "foto": "pixabay:649289",
-  "formato": "1 slide hero + teaser com foto",
-  "links": {
-   "feed_id": "17916811632480394",
-   "feed_link": "https://www.instagram.com/p/DgUxHmBltLd/",
-   "reel_id": "18098403242678673",
-   "reel_link": "https://www.instagram.com/reel/DgUxJENhIBn/",
-   "fb_feed_id": "1356501027551861_122126035389506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126035389506150",
-   "fb_reel_id": "1680898600093461",
-   "fb_reel_link": "https://www.facebook.com/reel/1680898600093461"
-  }
- },
- {
-  "data": "2026-11-29",
-  "serie": "reels",
-  "titulo": "Você já confessou. Por que ainda se condena?",
-  "tema": "culpa depois do perdão / nenhuma condenação em Cristo",
-  "versiculos": [
-   "Romanos 8:1",
-   "Salmo 103:12"
-  ],
-  "foto": "pixabay:4932146",
-  "formato": "reels 8 cenas com foto",
-  "links": {
-   "reel_id": "18288794623293804",
-   "reel_link": "https://www.instagram.com/reel/DgV154qhj9f/",
-   "fb_reel_id": "1159555317035846",
-   "fb_reel_link": "https://www.facebook.com/reel/1159555317035846",
-   "tiktok_publish_id": "6b0c9f517409e3e862b5ba58",
-   "tiktok_privacy": "BUFFER_SENT",
-   "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7713715429985783058"
-  }
- },
- {
-  "data": "2026-11-30",
-  "serie": "arquetipo",
-  "titulo": "Boaz: o homem que usou a força para proteger",
-  "tema": "Boaz, integridade no trabalho, proteger o vulnerável, generosidade, resolver às claras",
-  "versiculos": [
-   "Rute 2:1",
-   "Rute 2:4",
-   "Rute 2:15",
-   "Rute 4:9"
-  ],
-  "foto": "pixabay:10361720",
-  "formato": "carrossel 7 slides + teaser com foto",
-  "links": {
-   "feed_id": "17869594485679216",
-   "feed_link": "https://www.instagram.com/p/DgXWUU5G1Qg/",
-   "reel_id": "17960838633320061",
-   "reel_link": "https://www.instagram.com/reel/DgXXO-aM0Il/",
-   "fb_feed_id": "1356501027551861_122126318901506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126318901506150",
-   "fb_reel_id": "1458777376424211",
-   "fb_reel_link": "https://www.facebook.com/reel/1458777376424211"
-  }
- },
- {
-  "data": "2026-11-30",
-  "serie": "reels",
-  "titulo": "Quem pode te dizer que você está errado?",
-  "tema": "pedir conselho / ouvir os sábios / ensinabilidade",
-  "versiculos": [
-   "Provérbios 12:15",
-   "Provérbios 15:22"
-  ],
-  "foto": "pixabay:2619216",
-  "formato": "reels 8 cenas com foto",
-  "links": {
-   "reel_id": "17895194172455939",
-   "reel_link": "https://www.instagram.com/reel/DgYaqbCBsjO/",
-   "fb_reel_id": "1458373119187961",
-   "fb_reel_link": "https://www.facebook.com/reel/1458373119187961",
-   "tiktok_publish_id": "6b0df0c0e0b2b86c89e79c7c",
-   "tiktok_privacy": "BUFFER_SENT",
-   "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7714086410201943316"
-  }
- },
- {
-  "data": "2026-12-01",
-  "serie": "versiculo",
-  "titulo": "O homem interior se renova de dia em dia",
-  "tema": "desgaste exterior / renovação interior / não desanimar",
-  "versiculos": [
-   "2 Coríntios 4:16"
-  ],
-  "foto": "pixabay:2109202",
-  "formato": "1 slide verso com foto + teaser com foto",
-  "links": {
-   "feed_id": "17915916489665084",
-   "feed_link": "https://www.instagram.com/p/DgZ6uR0Gysh/",
-   "reel_id": "18390836596225809",
-   "reel_link": "https://www.instagram.com/reel/DgZ6wbgh_s7/",
-   "fb_feed_id": "1356501027551861_122126654511506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122126654511506150",
-   "fb_reel_id": "1151004900850993",
-   "fb_reel_link": "https://www.facebook.com/reel/1151004900850993"
-  }
- },
- {
-  "data": "2026-12-01",
-  "serie": "reels",
-  "titulo": "Que nome você vai deixar para os seus filhos?",
-  "tema": "bom nome / integridade como herança / promessas pequenas",
-  "versiculos": [
-   "Provérbios 22:1",
-   "Provérbios 20:7"
-  ],
-  "foto": null,
-  "formato": "reels 8 cenas só texto + TESTE",
-  "links": {
-   "reel_id": "18156652156556553",
-   "reel_link": "https://www.instagram.com/reel/Dga_jjTAfte/",
-   "fb_reel_id": "1494210632644952",
-   "fb_reel_link": "https://www.facebook.com/reel/1494210632644952",
-   "tiktok_publish_id": "6b0f4274667b9591ece4b123",
-   "tiktok_privacy": "BUFFER_SENT",
-   "tiktok_link": "https://tiktok.com/@forjadaalma8/video/7714457758694739252"
-  }
- },
- {
-  "data": "2026-12-02",
-  "serie": "mito",
-  "titulo": "Perdoar é esquecer?",
-  "tema": "perdão ≠ esquecer / perdão sem limite / perdão ≠ confiança imediata",
-  "versiculos": [
-   "Lucas 17:3",
-   "Colossenses 3:13",
-   "Mateus 18:22",
-   "Romanos 12:18"
-  ],
-  "foto": "pixabay:2560427",
-  "formato": "carrossel 6 slides + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DgcfyzUkRCx/",
-   "instagram_reel": "https://www.instagram.com/reel/Dgcf02OyirX/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122126982489506150",
-   "facebook_reel": "https://www.facebook.com/reel/1453783813624833"
-  }
- },
- {
-  "data": "2026-12-02",
-  "serie": "reels",
-  "titulo": "Quando foi a última vez que você ligou para seus pais?",
-  "tema": "honrar pai e mãe / pais idosos / exemplo para os filhos",
-  "versiculos": [
-   "Êxodo 20:12",
-   "Provérbios 23:22"
-  ],
-  "foto": "sem foto (texto)",
-  "formato": "Reels da Noite 8 cenas, só texto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/DgdkPveCl6I/",
-   "facebook_reel": "https://www.facebook.com/reel/2169095650382259",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7714828540352417031"
-  }
- },
- {
-  "data": "2026-12-03",
-  "serie": "frase",
-  "titulo": "O problema parece maior quando você olha mais para ele do que para Deus.",
-  "tema": "incredulidade / olhar para o tamanho de Deus / fé honesta",
-  "versiculos": [
-   "Marcos 9:24"
-  ],
-  "foto": "pixabay:10530994",
-  "formato": "1 slide com foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DgfEYgfFiP4/",
-   "instagram_reel": "https://www.instagram.com/reel/DgfEaLtx73O/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127258867506150",
-   "facebook_reel": "https://www.facebook.com/reel/1729096112125142"
-  }
- },
- {
-  "data": "2026-12-03",
-  "serie": "reels",
-  "titulo": "Quanto tempo você fica em silêncio com Deus?",
-  "tema": "silêncio diante de Deus / desacelerar / oração antes de dormir",
-  "versiculos": [
-   "Salmos 46:10"
-  ],
-  "foto": "sem foto (texto)",
-  "formato": "Reels da Noite 6 cenas, só texto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/DggJZr9CjN_/",
-   "facebook_reel": "https://www.facebook.com/reel/1138951025516533",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7715200498692803841"
-  }
- },
- {
-  "data": "2026-12-04",
-  "serie": "manual",
-  "titulo": "O que fazer quando o dinheiro apertou",
-  "tema": "desemprego / aperto financeiro / provisão de Deus / pedir ajuda",
-  "versiculos": [
-   "Filipenses 4:19",
-   "Salmos 37:25"
-  ],
-  "foto": "pixabay:2367955",
-  "formato": "carrossel 6 slides + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DghpfTMIAco/",
-   "instagram_reel": "https://www.instagram.com/reel/DghphYJNWlP/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127552411506150",
-   "facebook_reel": "https://www.facebook.com/reel/2195693824361587"
-  }
- },
- {
-  "data": "2026-12-04",
-  "serie": "reels",
-  "titulo": "Que conversa você está adiando?",
-  "tema": "omissão / coragem para conversas difíceis em casa",
-  "versiculos": [
-   "Tiago 4:17",
-   "2 Timóteo 1:7"
-  ],
-  "foto": "sem foto (texto)",
-  "formato": "Reels da Noite 7 cenas, só texto, com TESTE",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/Dgiuh91KPg6/",
-   "facebook_reel": "https://www.facebook.com/reel/4486607184935158",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7715572414540778759"
-  }
- },
- {
-  "data": "2026-12-05",
-  "serie": "cena",
-  "titulo": "José: o carpinteiro que protegeu sem fazer barulho",
-  "tema": "José, marido de Maria, justiça com misericórdia, obediência, proteger a família",
-  "versiculos": [
-   "Mateus 1:19",
-   "Mateus 1:24",
-   "Mateus 2:14"
-  ],
-  "foto": "pixabay:4431808",
-  "formato": "carrossel 5 slides + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DgkOOEyFO8-/",
-   "instagram_reel": "https://www.instagram.com/reel/DgkOQDYAt-w/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122127821127506150",
-   "facebook_reel": "https://www.facebook.com/reel/1146793864724502"
-  }
- },
- {
-  "data": "2026-12-05",
-  "serie": "reels",
-  "titulo": "Tem um filho seu longe de você?",
-  "tema": "pai e filho distante / filho pródigo / dar o primeiro passo",
-  "versiculos": [
-   "Lucas 15:20",
-   "Colossenses 3:21"
-  ],
-  "foto": "pixabay:10424010",
-  "formato": "Reels da Noite 7 cenas com foto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/DglSpfoyuW9/",
-   "facebook_reel": "https://www.facebook.com/reel/1083075844785476",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7715941860673473810"
-  }
- },
- {
-  "data": "2026-12-06",
-  "serie": "pergunta",
-  "titulo": "Qual irmão sumiu e você nem percebeu?",
-  "tema": "cuidar do irmão afastado / amor de fato / igreja",
-  "versiculos": [
-   "1 João 3:18"
-  ],
-  "foto": "pixabay:7607173",
-  "formato": "1 slide + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DgmzHt_FC7H/",
-   "instagram_reel": "https://www.instagram.com/reel/DgmzJf0T18f/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122128084269506150",
-   "facebook_reel": "https://www.facebook.com/reel/2284091789653056"
-  }
- },
- {
-  "data": "2026-12-06",
-  "serie": "reels",
-  "titulo": "Para quem você conta o que está pesando?",
-  "tema": "emoções guardadas / derramar o coração diante de Deus",
-  "versiculos": [
-   "Salmos 62:8",
-   "Salmos 34:18"
-  ],
-  "foto": "pixabay:1280694",
-  "formato": "Reels da Noite 7 cenas com foto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/Dgn3X1UzAke/",
-   "facebook_reel": "https://www.facebook.com/reel/1006899542490906",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7716312789907754248"
-  }
- },
- {
-  "data": "2026-12-07",
-  "serie": "arquetipo",
-  "titulo": "Barnabé: o homem que apostava nos outros",
-  "tema": "Barnabé, encorajamento, segunda chance, abrir portas para os mais novos",
-  "versiculos": [
-   "Atos 4:36",
-   "Atos 9:27",
-   "Atos 11:24",
-   "2 Timóteo 4:11"
-  ],
-  "foto": "pixabay:4432346",
-  "formato": "carrossel 7 slides (capa com foto) + teaser com foto, TESTE CTA",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DgpX5j7lOgn/",
-   "instagram_reel": "https://www.instagram.com/reel/DgpYCrZtOHT/",
-   "facebook_post": "https://www.facebook.com/122103158103506150/posts/122128347267506150",
-   "facebook_reel": "https://www.facebook.com/reel/1196986409666519"
-  }
- },
- {
-  "data": "2026-12-07",
-  "serie": "reels",
-  "titulo": "Qual mentira pequena você contou hoje?",
-  "tema": "mentiras pequenas / honestidade no dia a dia",
-  "versiculos": [
-   "Provérbios 12:22",
-   "Efésios 4:25"
-  ],
-  "foto": "pixabay:5985710",
-  "formato": "Reels da Noite 7 cenas com foto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/DgqdFDxhH9v/",
-   "facebook_reel": "https://www.facebook.com/reel/2259709324574045",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7716686026151841044"
-  }
- },
- {
-  "data": "2026-12-08",
-  "serie": "versiculo",
-  "titulo": "O vosso trabalho não é vão",
-  "tema": "firmeza no fim de ano / trabalho no Senhor não se perde",
-  "versiculos": [
-   "1 Coríntios 15:58"
-  ],
-  "foto": "pixabay:2535751",
-  "formato": "foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/Dgr8RWtFBdo/",
-   "instagram_reel": "https://www.instagram.com/reel/Dgr8TQLBHQc/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128688331506150",
-   "facebook_reel": "https://www.facebook.com/reel/1209176011437885"
-  }
- },
- {
-  "data": "2026-12-08",
-  "serie": "reels",
-  "titulo": "Com quem você mais andou esta semana?",
-  "tema": "companhias / amizades que moldam",
-  "versiculos": [
-   "Provérbios 13:20",
-   "1 Coríntios 15:33"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 7 quadros só texto + TESTE",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/DgtA_spuid4/",
-   "facebook_reel": "https://www.facebook.com/reel/1716757756822711",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7717055083078241588"
-  }
- },
- {
-  "data": "2026-12-09",
-  "serie": "mito",
-  "titulo": "Cristão de verdade nunca causa conflito?",
-  "tema": "paz x firmeza / seguir Cristo divide, com mansidão",
-  "versiculos": [
-   "Mateus 10:34",
-   "Atos 5:29",
-   "1 Pedro 3:16",
-   "João 15:18"
-  ],
-  "foto": "pixabay:1125155",
-  "formato": "carrossel 6 slides, capa com foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DguhIE7G103/",
-   "instagram_reel": "https://www.instagram.com/reel/DguhNR1BYKZ/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122128972773506150",
-   "facebook_reel": "https://www.facebook.com/reel/4392626540881320"
-  }
- },
- {
-  "data": "2026-12-09",
-  "serie": "reels",
-  "titulo": "Você sabe o nome do seu vizinho?",
-  "tema": "amor ao próximo / vizinho / missão no portão (Natal)",
-  "versiculos": [
-   "Lucas 10:27",
-   "Provérbios 27:10"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 7 quadros só texto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/Dgvl2-lhMVi/",
-   "facebook_reel": "https://www.facebook.com/reel/1725861732278142",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7717426302319398151"
-  }
- },
- {
-  "data": "2026-12-10",
-  "serie": "frase",
-  "titulo": "Quem abre a Bíblia para liderar a casa se coloca debaixo dela.",
-  "tema": "liderança no lar debaixo da Palavra / tremer da Palavra",
-  "versiculos": [
-   "Isaías 66:2"
-  ],
-  "foto": "pixabay:6530416",
-  "formato": "foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DgxGTjVFfkz/",
-   "instagram_reel": "https://www.instagram.com/reel/DgxGVl7u7UJ/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122129260575506150",
-   "facebook_reel": "https://www.facebook.com/reel/3300990750097038"
-  }
- },
- {
-  "data": "2026-12-10",
-  "serie": "reels",
-  "titulo": "Todo mundo faz. Isso diminui o pecado?",
-  "tema": "gravidade do pecado / normalizar o pecado / graça",
-  "versiculos": [
-   "Isaías 5:20",
-   "Romanos 6:23"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 7 quadros só texto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/DgyKnj2pgpE/",
-   "facebook_reel": "https://www.facebook.com/reel/1167726542641060",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7717797379465874708"
-  }
- },
- {
-  "data": "2026-12-11",
-  "serie": "manual",
-  "titulo": "Como revisar o seu ano com Deus",
-  "tema": "revisão do ano diante de Deus / exame e gratidão no fim de ano",
-  "versiculos": [
-   "Lamentações 3:40",
-   "2 Coríntios 13:5",
-   "Filipenses 3:13-14"
-  ],
-  "foto": "pixabay:9558473",
-  "formato": "carrossel 6 slides, capa com foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/Dgzqumnlnyy/",
-   "instagram_reel": "https://www.instagram.com/reel/Dgzqw7twHKf/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122129555331506150",
-   "facebook_reel": "https://www.facebook.com/reel/2199370523997763"
-  }
- },
- {
-  "data": "2026-12-11",
-  "serie": "reels",
-  "titulo": "Você está cuidando do corpo que Deus te deu?",
-  "tema": "corpo como santuário / mordomia da saúde",
-  "versiculos": [
-   "1 Coríntios 6:19",
-   "1 Timóteo 4:8"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 quadros só texto + TESTE",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/Dg0vaMNBAw1/",
-   "facebook_reel": "https://www.facebook.com/reel/2888508234857261",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7718168262403575041"
-  }
- },
- {
-  "data": "2026-12-12",
-  "serie": "cena",
-  "titulo": "Simeão: o homem que esperou a vida inteira",
-  "tema": "Simeão, esperar a promessa de Deus com fidelidade (Natal)",
-  "versiculos": [
-   "Lucas 2:25",
-   "Lucas 2:26",
-   "Lucas 2:30"
-  ],
-  "foto": "pixabay:844211",
-  "formato": "carrossel 5 slides, capa com foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/Dg2PdmFloCr/",
-   "instagram_reel": "https://www.instagram.com/reel/Dg2Pfh3BT9B/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122129817201506150",
-   "facebook_reel": "https://www.facebook.com/reel/1440800377811686"
-  }
- },
- {
-  "data": "2026-12-12",
-  "serie": "reels",
-  "titulo": "Que pai você teve?",
-  "tema": "ferida paterna / quebrar o ciclo / Deus Pai acolhe",
-  "versiculos": [
-   "Salmos 27:10",
-   "2 Coríntios 5:17"
-  ],
-  "foto": "pixabay:863667",
-  "formato": "Reels da Noite 7 cenas com foto",
-  "links": {
-   "instagram_reel": "https://www.instagram.com/reel/Dg3UPBMowQ1/",
-   "facebook_reel": "https://www.facebook.com/reel/1024391200127225",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7718539492327525652"
-  }
- },
- {
-  "data": "2026-12-13",
-  "serie": "pergunta",
-  "titulo": "Ainda tem lugar para Jesus no seu dezembro?",
-  "tema": "Natal / agenda lotada / abrir espaço para Jesus",
-  "versiculos": [
-   "Lucas 2:7"
-  ],
-  "foto": "pixabay:7581472",
-  "formato": "1 slide com foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/Dg40Nuglbtv/",
-   "instagram_reel": "https://www.instagram.com/reel/Dg40SCDiFlN/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130056751506150",
-   "facebook_reel": "https://www.facebook.com/reel/1482212520019611"
-  }
- },
- {
-  "data": "2026-12-13",
-  "serie": "reels",
-  "titulo": "Qual palavra sua ainda dói em alguém?",
-  "tema": "palavras que ferem em casa / pedir perdão",
-  "versiculos": [
-   "Mateus 12:36",
-   "Provérbios 15:4"
-  ],
-  "foto": "pixabay:852428",
-  "formato": "reels 7 quadros com foto",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/Dg6MENXhBfH/",
-   "facebook": "https://www.facebook.com/reel/2343966939670212",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7718953457536830721"
-  }
- },
- {
-  "data": "2026-12-14",
-  "serie": "arquetipo",
-  "titulo": "Uzias: o homem que o sucesso derrubou",
-  "tema": "orgulho no sucesso / esquecer quem ajudou / aceitar correção",
-  "versiculos": [
-   "2 Crônicas 26:5",
-   "2 Crônicas 26:15",
-   "2 Crônicas 26:16",
-   "1 Coríntios 10:12"
-  ],
-  "foto": "pixabay:4568762",
-  "formato": "carrossel 7 slides (capa com foto) + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/Dg7ZLCSFZWm/",
-   "instagram_reel": "https://www.instagram.com/reel/Dg7ZRC_qED1/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130294729506150",
-   "facebook_reel": "https://www.facebook.com/reel/1025997256635570"
-  }
- },
- {
-  "data": "2026-12-14",
-  "serie": "reels",
-  "titulo": "Você assistiria isso com Jesus do seu lado?",
-  "tema": "entretenimento / o que você assiste / pureza dos olhos",
-  "versiculos": [
-   "Salmos 101:3",
-   "1 Coríntios 10:31"
-  ],
-  "foto": "pixabay:1913637",
-  "formato": "reels 7 quadros com foto",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/Dg8dxdixgIv/",
-   "facebook": "https://www.facebook.com/reel/2596072267464882",
-   "tiktok": "https://tiktok.com/@forjadaalma8/video/7719281562629491986"
-  }
- },
- {
-  "data": "2026-12-15",
-  "serie": "versiculo",
-  "titulo": "O governo está sobre os seus ombros",
-  "tema": "Natal / peso do fim de ano / Cristo governa",
-  "versiculos": [
-   "Isaías 9:6"
-  ],
-  "foto": "pixabay:7361668",
-  "formato": "1 slide com foto + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/Dg9-MfvFDLf/",
-   "instagram_reel": "https://www.instagram.com/reel/Dg9-OGphvy2/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122130520527506150",
-   "facebook_reel": "https://www.facebook.com/reel/1930141415095889"
-  }
- },
- {
-  "data": "2026-12-15",
-  "serie": "reels",
-  "titulo": "Vai prometer de novo o que não cumpriu este ano?",
-  "tema": "promessas de ano novo / votos a Deus / obediência pequena hoje",
-  "versiculos": [
-   "Eclesiastes 5:4",
-   "Eclesiastes 5:5"
-  ],
-  "foto": null,
-  "formato": "reels 6 quadros só texto, TESTE",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/Dg_C9cEpfjC/",
-   "facebook": "https://www.facebook.com/reel/1248260020964812",
-   "tiktok": "FALHOU: Buffer 401 Access token is not valid"
-  }
- },
- {
-  "data": "2026-12-17",
-  "serie": "reels",
-  "titulo": "Quem você vai ver neste Natal que está longe de Deus?",
-  "tema": "evangelizar a família no Natal / orar por um nome",
-  "versiculos": [
-   "Lucas 19:10",
-   "Romanos 10:14"
-  ],
-  "foto": null,
-  "formato": "reels 6 quadros só texto (publicado ~20h05 BRT, atrasado)",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DhEUz2Eta71/",
-   "facebook": "https://www.facebook.com/reel/1202648218797499",
-   "tiktok": "FALHOU: Buffer 401 Access token is not valid"
-  }
- },
- {
-  "data": "2026-12-18",
-  "serie": "manual",
-  "titulo": "Como passar pela ceia de Natal sem brigar",
-  "tema": "pacificador na ceia / conflito familiar / falar com sal",
-  "versiculos": [
-   "Mateus 5:9",
-   "Colossenses 4:6",
-   "Provérbios 17:14"
-  ],
-  "foto": "pixabay:5041357",
-  "formato": "carrossel 6 slides (capa com foto) + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DhFsSO6FS8Z/",
-   "instagram_reel": "https://www.instagram.com/reel/DhFsUGRth5n/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122131266063506150",
-   "facebook_reel": "https://www.facebook.com/reel/5691297144428103"
-  }
- },
- {
-  "data": "2026-12-18",
-  "serie": "reels",
-  "titulo": "Quando foi a última vez que você chorou?",
-  "tema": "homem chora / emoções diante de Deus / lágrimas",
-  "versiculos": [
-   "João 11:35",
-   "Salmos 56:8"
-  ],
-  "foto": null,
-  "formato": "reels 6 quadros só texto, TESTE",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DhGw41kvaJb/",
-   "facebook": "https://www.facebook.com/reel/1499194629010399",
-   "tiktok": "FALHOU: Buffer 401 Access token is not valid"
-  }
- },
- {
-  "data": "2026-12-19",
-  "serie": "cena",
-  "titulo": "Moisés: o homem que tinha desculpa para tudo",
-  "tema": "Moisés, chamado, desculpas, Deus vai junto",
-  "versiculos": [
-   "Êxodo 4:10",
-   "Êxodo 4:11",
-   "Êxodo 4:12"
-  ],
-  "foto": "pixabay:4944897",
-  "formato": "carrossel 5 slides (capa com foto) + teaser com foto",
-  "links": {
-   "instagram_feed": "https://www.instagram.com/p/DhIRGD7Feo7/",
-   "instagram_reel": "https://www.instagram.com/reel/DhIRIPpP-o4/",
-   "facebook_feed": "https://www.facebook.com/122103158103506150/posts/122131550661506150",
-   "facebook_reel": "https://www.facebook.com/reel/1718136789894456"
-  }
- },
- {
-  "data": "2026-12-19",
-  "serie": "reels",
-  "titulo": "Você é o mesmo homem no sábado à noite e no domingo de manhã?",
-  "tema": "integridade / duas caras / ânimo dobre",
-  "versiculos": [
-   "Tiago 1:8",
-   "Salmos 15:1-2"
-  ],
-  "foto": "pixabay:2090588",
-  "formato": "reels 6 quadros com foto",
-  "links": {
-   "instagram": "https://www.instagram.com/reel/DhJV5wpSTvV/",
-   "facebook": "https://www.facebook.com/reel/3702238586609384",
-   "tiktok": "FALHOU: Buffer 401 Access token is not valid"
-  }
- },
- {
-  "data": "2026-12-20",
-  "serie": "pergunta",
-  "titulo": "Na sua casa, quem vai contar por que existe o Natal?",
-  "tema": "pai que lê a Bíblia para a família no Natal",
-  "versiculos": [
-   "Lucas 2:11"
-  ],
-  "foto": "pixabay:4279864",
-  "formato": "1 slide foto + teaser com foto",
-  "links": {
-   "feed_id": "18142691977729712",
-   "feed_link": "https://www.instagram.com/p/DhK12ndFaZl/",
-   "reel_id": "18130031716930282",
-   "reel_link": "https://www.instagram.com/reel/DhK18f7h8r8/",
-   "fb_feed_id": "1356501027551861_122131775523506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122131775523506150",
-   "fb_reel_id": "1085480361220497",
-   "fb_reel_link": "https://www.facebook.com/reel/1085480361220497"
-  }
- },
- {
-  "data": "2026-12-20",
-  "serie": "reels",
-  "titulo": "Você acha que precisa merecer o perdão de Deus?",
-  "tema": "o ladrão na cruz: salvação pela graça, não por mérito",
-  "versiculos": [
-   "Lucas 23:42",
-   "Lucas 23:43",
-   "Efésios 2:8"
-  ],
-  "foto": "pixabay:4777866",
-  "formato": "Reels da Noite 7 quadros com foto",
-  "links": {
-   "reel_id": "18136912621690492",
-   "reel_link": "https://www.instagram.com/reel/DhL6pctCySv/",
-   "fb_reel_id": "1645994190125668",
-   "fb_reel_link": "https://www.facebook.com/reel/1645994190125668",
-   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  }
- },
- {
-  "data": "2026-12-21",
-  "serie": "arquetipo",
-  "titulo": "Zacarias: o homem que orou e depois duvidou",
-  "tema": "orar e duvidar da resposta; Deus corrige e cumpre",
-  "versiculos": [
-   "Lucas 1:6",
-   "Lucas 1:13",
-   "Lucas 1:18",
-   "Lucas 1:20",
-   "Lucas 1:64"
-  ],
-  "foto": "pixabay:6598926",
-  "formato": "carrossel 7 + teaser com foto",
-  "links": {
-   "feed_id": "18212844196374277",
-   "feed_link": "https://www.instagram.com/p/DhNapA5lV7h/",
-   "reel_id": "18131342108297403",
-   "reel_link": "https://www.instagram.com/reel/DhNaqsBgYLs/",
-   "fb_feed_id": "1356501027551861_122132002857506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132002857506150",
-   "fb_reel_id": "2243298616544046",
-   "fb_reel_link": "https://www.facebook.com/reel/2243298616544046"
-  }
- },
- {
-  "data": "2026-12-21",
-  "serie": "reels",
-  "titulo": "Quem foi o homem que te mostrou a fé?",
-  "tema": "honrar e imitar o homem mais velho que nos mostrou a fé",
-  "versiculos": [
-   "Levítico 19:32",
-   "Hebreus 13:7"
-  ],
-  "foto": "pixabay:6152567",
-  "formato": "Reels da Noite 7 quadros com foto",
-  "links": {
-   "reel_id": "17896091697456634",
-   "reel_link": "https://www.instagram.com/reel/DhOfiNashPr/",
-   "fb_reel_id": "4251373314999058",
-   "fb_reel_link": "https://www.facebook.com/reel/4251373314999058",
-   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  }
- },
- {
-  "data": "2026-12-22",
-  "serie": "versiculo",
-  "titulo": "Ele salvará o seu povo dos pecados deles",
-  "tema": "o motivo do Natal: Jesus Salvador",
-  "versiculos": [
-   "Mateus 1:21"
-  ],
-  "foto": "pixabay:4665884",
-  "formato": "1 slide verse com foto + teaser com foto",
-  "links": {
-   "feed_id": "18042077717657973",
-   "feed_link": "https://www.instagram.com/p/DhP_U2TlDCa/",
-   "reel_id": "18080901566769549",
-   "reel_link": "https://www.instagram.com/reel/DhP_aJuMT5Z/",
-   "fb_feed_id": "1356501027551861_122132221023506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132221023506150",
-   "fb_reel_id": "1043833114755848",
-   "fb_reel_link": "https://www.facebook.com/reel/1043833114755848"
-  }
- },
- {
-  "data": "2026-12-22",
-  "serie": "reels",
-  "titulo": "Você vai chegar no Natal só com o corpo?",
-  "tema": "trabalho como ídolo; estar presente com a família no Natal",
-  "versiculos": [
-   "Eclesiastes 2:23",
-   "Mateus 16:26"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 quadros só texto, TESTE",
-  "links": {
-   "reel_id": "17996554968094418",
-   "reel_link": "https://www.instagram.com/reel/DhRENkayHrP/",
-   "fb_reel_id": "1844580953514103",
-   "fb_reel_link": "https://www.facebook.com/reel/1844580953514103",
-   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  }
- },
- {
-  "data": "2026-12-23",
-  "serie": "mito",
-  "titulo": "\"É só eu e a tela. Não faz mal a ninguém.\"",
-  "tema": "4 mentiras sobre a pornografia",
-  "versiculos": [
-   "1 Coríntios 10:13",
-   "Mateus 5:28",
-   "Provérbios 6:27",
-   "Eclesiastes 4:10"
-  ],
-  "foto": "pixabay:1850204",
-  "formato": "carrossel 6 + teaser com foto",
-  "links": {
-   "feed_id": "18164305639450681",
-   "feed_link": "https://www.instagram.com/p/DhSkRxCIPaX/",
-   "reel_id": "18033133568697263",
-   "reel_link": "https://www.instagram.com/reel/DhSkTWtMJMc/",
-   "fb_feed_id": "1356501027551861_122132436543506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132436543506150",
-   "fb_reel_id": "1455928356612152",
-   "fb_reel_link": "https://www.facebook.com/reel/1455928356612152"
-  }
- },
- {
-  "data": "2026-12-23",
-  "serie": "reels",
-  "titulo": "Com quem você vai sentar na ceia sem falar?",
-  "tema": "reconciliação antes do Natal",
-  "versiculos": [
-   "Provérbios 18:19",
-   "Efésios 4:32"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 quadros só texto",
-  "links": {
-   "reel_id": "18674361346059170",
-   "reel_link": "https://www.instagram.com/reel/DhTo4t1gYY6/",
-   "fb_reel_id": "1703659461136170",
-   "fb_reel_link": "https://www.facebook.com/reel/1703659461136170",
-   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  }
- },
- {
-  "data": "2026-12-24",
-  "serie": "frase",
-  "titulo": "Deus não mandou um conselho. Mandou o Filho.",
-  "tema": "véspera de Natal: Deus deu o Filho",
-  "versiculos": [
-   "João 3:16"
-  ],
-  "foto": "pixabay:10324870",
-  "formato": "1 slide foto + teaser com foto",
-  "links": {
-   "feed_id": "18132973603884500",
-   "feed_link": "https://www.instagram.com/p/DhVI6H4lMcB/",
-   "reel_id": "18137512015764145",
-   "reel_link": "https://www.instagram.com/reel/DhVI770pSZo/",
-   "fb_feed_id": "1356501027551861_122132653587506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132653587506150",
-   "fb_reel_id": "4879962475623701",
-   "fb_reel_link": "https://www.facebook.com/reel/4879962475623701"
-  }
- },
- {
-  "data": "2026-12-24",
-  "serie": "reels",
-  "titulo": "Quem vai orar na sua mesa hoje?",
-  "tema": "o homem que ora na ceia de Natal",
-  "versiculos": [
-   "Lucas 2:14",
-   "Salmos 34:3"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 quadros só texto",
-  "links": {
-   "reel_id": "18007128858033395",
-   "reel_link": "https://www.instagram.com/reel/DhWNvAVhq7M/",
-   "fb_reel_id": "1888447679239497",
-   "fb_reel_link": "https://www.facebook.com/reel/1888447679239497",
-   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  }
- },
- {
-  "data": "2026-12-25",
-  "serie": "manual",
-  "titulo": "Como cuidar de quem está sozinho neste Natal",
-  "tema": "solidão no Natal; visitar o solitário",
-  "versiculos": [
-   "Salmos 68:6",
-   "Tiago 1:27"
-  ],
-  "foto": "pixabay:844207",
-  "formato": "carrossel 6 + teaser com foto",
-  "links": {
-   "feed_id": "18125224424068696",
-   "feed_link": "https://www.instagram.com/p/DhXtzS4kdK1/",
-   "reel_id": "18125987662959868",
-   "reel_link": "https://www.instagram.com/reel/DhXt0z2Ncmz/",
-   "fb_feed_id": "1356501027551861_122132878899506150",
-   "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122132878899506150",
-   "fb_reel_id": "2250462783015688",
-   "fb_reel_link": "https://www.facebook.com/reel/2250462783015688"
-  }
- },
- {
-  "data": "2026-12-25",
-  "serie": "reels",
-  "titulo": "A festa acabou. Jesus ficou na sua casa?",
-  "tema": "levar Jesus para a rotina depois do Natal",
-  "versiculos": [
-   "Lucas 2:19",
-   "Lucas 2:20"
-  ],
-  "foto": null,
-  "formato": "Reels da Noite 6 quadros só texto, TESTE",
-  "links": {
-   "reel_id": "18441653785151378",
-   "reel_link": "https://www.instagram.com/reel/DhYynmYBeX0/",
-   "fb_reel_id": "1310771217938317",
-   "fb_reel_link": "https://www.facebook.com/reel/1310771217938317",
-   "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
-  }
- }
 ]
