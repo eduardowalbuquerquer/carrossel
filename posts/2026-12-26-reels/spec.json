@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "series": "reels",
+  "series_name": "Reels da Noite",
+  "title": "Quem está ficando com o seu melhor tempo?",
+  "slides": [],
+  "reel": {
+    "image": "img/foto.jpg",
+    "focus": "center 40%",
+    "scene_seconds": 3.0,
+    "last_seconds": 4.2,
+    "cover_scene": 0,
+    "frames": [
+      {"kicker": "REELS DA NOITE", "text": "Quem está ficando com o seu <em>melhor tempo</em>?"},
+      {"kicker": "SEJA HONESTO", "text": "O trabalho pega o melhor. O celular pega o resto. A família <em>pega a sobra</em>."},
+      {"kicker": "EFÉSIOS 5:15-16 · ARA", "text": "“…vede prudentemente como andais… <em>remindo o tempo</em>, porque os dias são maus.”"},
+      {"kicker": "DEUTERONÔMIO 6:7 · ARA", "text": "“…e delas falarás <em>assentado em tua casa</em>…”"},
+      {"kicker": "O LAR NÃO ESPERA", "text": "Sua casa é o primeiro lugar onde <em>a fé é vista</em>."},
+      {"kicker": "A DECISÃO", "text": "No ano novo, dê à sua família <em>o primeiro</em>, não o último."},
+      {"kicker": "FORJA DA ALMA", "text": "Homem não nasce pronto. <em>É forjado</em>.", "cta": "Siga @forjadaalma.oficial"}
+    ],
+    "caption": "Quem está ficando com o seu melhor tempo?\n\nO trabalho pega o melhor, o celular pega o resto, e a família fica com a sobra.\n\n\"…remindo o tempo, porque os dias são maus\" (Ef 5:16).\n\nNo ano novo, dê à sua casa o primeiro.\n\nEnvie para um irmão.\n\n#homemdedeus #homemcristao #familia #paicristao #forjadaalma #biblia",
+    "caption_facebook": "Faça uma conta honesta do seu dia: o trabalho fica com a sua melhor energia, o celular fica com os intervalos, e a família recebe o que sobra, quando sobra.\n\nPaulo escreve: \"Portanto, vede prudentemente como andais, não como néscios, e sim como sábios, remindo o tempo, porque os dias são maus\" (Efésios 5:15-16). E Deus mandou que a Palavra fosse ensinada em casa: \"…e delas falarás assentado em tua casa…\" (Deuteronômio 6:7). A casa é o primeiro lugar onde a fé de um homem é vista.\n\nO ano está acabando. Que tal começar o próximo dando à sua família o primeiro do seu tempo, e não o último?\n\n#homemcristao #forjadaalma #familia",
+    "caption_tiktok": "Quem fica com o seu melhor tempo? Família, trabalho e Efésios 5:16. #biblia #homemcristao #familia #forjadaalma"
+  }
+}
