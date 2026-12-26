@@ -1871,6 +1871,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7723254463271652628"
     }
    }
+  },
+  {
+   "dia": 62,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-3500-semana-parte19",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 19: salário R$ 3.500 e a sobra por semana (INSS 2026 R$ 308,60, líquido R$ 3.191): reserva R$ 300 primeiro, aluguel 1.000, contas e ônibus 500, mercado 750, sobra 641; dividida por 4 semanas = R$ 160 por semana, 'acabou, espera segunda' (notif 'Semana 1 de 4') (valores de exemplo)",
+    "nota": "Modo foco 21 dias (último dia); criado pela rotina das 12h de 26/12; --so tt,yt,ig. IG 23,3 s, TT 25,9 s, YT 24,5 s. Sem versículo. Publicado com PAGES_BASE_URL raw.githubusercontent.com/{sha} na 1ª tentativa: IG, YT e TT (Buffer) de primeira. Próxima parte: R$ 4.000 (Parte 20); modo foco acaba hoje, conferir com o Eduardo o que vale a partir de 27/12.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-26T12:00-03:00",
+    "links": {
+     "ig_id": "18488551339112831",
+     "ig_link": "https://www.instagram.com/reel/Dham03lqKqk/",
+     "yt_id": "g-pB37y-Wfc",
+     "yt_link": "https://youtube.com/shorts/g-pB37y-Wfc",
+     "tt_id": "6b2fd44e73b72b98a42842e8",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7723625304593354005"
+    }
+   }
   }
  ]
 }
