@@ -607,5 +607,16 @@
   "yt_id": "89e2snfyiiU",
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY)",
   "publicado_em": "2026-12-25 (BRT), só YouTube"
+ },
+ {
+  "pasta": "posts/a47-cookies-ferias-4-ingredientes",
+  "slot": "manha",
+  "data": "2026-12-26",
+  "nota": "Modo foco (último dia): fila da manhã vazia, roteiro criado pela rotina (lanche das férias: cookies de aveia e banana da isca, mesma receita do a31; hook cena-09, passos cena-15; 17,7 s TT / 16,8 s YT; só TT+YT). Publicado com PAGES_BASE_URL raw.githubusercontent. TikTok NÃO saiu: Buffer 401 'Access token is not valid' (DETOX_BUFFER_KEY inválida desde 22/12, 5º dia).",
+  "redes": "tt,yt",
+  "yt_link": "https://youtube.com/shorts/YpsqDqOHZE0",
+  "yt_id": "YpsqDqOHZE0",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY)",
+  "publicado_em": "2026-12-26 (BRT), só YouTube"
  }
 ]
