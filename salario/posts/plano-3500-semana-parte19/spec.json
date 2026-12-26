@@ -1,0 +1,59 @@
+{
+ "id": "plano-3500-semana-parte19",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 19)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-12-carteira-vazia.jpg",
+   "notif": {
+    "app": "Conta digital",
+    "title": "Semana 1 de 4",
+    "msg": "Para gastar: <b>R$ 160,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 160",
+   "value_label": "por semana para gastar",
+   "tone": "green",
+   "title": "Salário de R$ 3.500: <em>a semana</em>",
+   "say": "Salário de três mil e quinhentos, parte dezenove. Cento e sessenta por semana, e o dinheiro não acaba no dia dez.",
+   "show": "Salário de R$ 3.500, parte 19. R$ 160 por semana, e o dinheiro não acaba no dia 10."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "cap": "Sem INSS: R$ 3.191",
+   "items": [
+    ["Reserva", 300],
+    ["Aluguel", 1000],
+    ["Contas e ônibus", 500],
+    ["Mercado", 750],
+    ["Sobra livre", 641]
+   ],
+   "say": "Sem o INSS, ficam três mil cento e noventa e um. Reserva primeiro, trezentos. Aluguel, mil. Contas e ônibus, quinhentos. Mercado, setecentos e cinquenta. Sobram seiscentos e quarenta e um.",
+   "show": "Sem o INSS, ficam R$ 3.191. Reserva primeiro, R$ 300. Aluguel, R$ 1.000. Contas e ônibus, R$ 500. Mercado, R$ 750. Sobram R$ 641."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "Divide por 4. <em>Acabou, espera segunda.</em>",
+   "say": "Divide a sobra por quatro semanas. Acabou, espera segunda. Qual salário eu faço amanhã? Comenta.",
+   "show": "Divide a sobra por 4 semanas. Acabou, espera segunda. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 3.500: R$ 160 por semana. O plano, Parte 19 📅👇\n\nO dinheiro que sobra no começo do mês some até o dia 10? O truque é não deixar a sobra inteira solta: divida por semana.\n\nSalário de R$ 3.500. Sem o INSS (R$ 308,60 pela tabela de 2026), ficam R$ 3.191. O plano do mês:\n• Reserva (sai primeiro): R$ 300\n• Aluguel: R$ 1.000\n• Luz, água, gás e ônibus: R$ 500\n• Mercado: R$ 750\n• Sobra livre: R$ 641\n\nR$ 641 divididos por 4 semanas: R$ 160 por semana (e R$ 1 de troco). Acabou o da semana? Espera a segunda-feira.\n\nQual salário eu faço na Parte 20? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vive sem dinheiro no fim do mês.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #salario #dinheiro #orcamento",
+  "tt": "Salário de R$ 3.500: R$ 160 por semana. O plano, Parte 19 📅 Sem o INSS (R$ 308,60) ficam R$ 3.191: reserva R$ 300 primeiro, aluguel R$ 1.000, contas e ônibus R$ 500, mercado R$ 750, sobram R$ 641. Divide por 4 semanas: R$ 160 por semana. Acabou, espera segunda (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 20! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #salario #dinheiro #orcamento",
+  "yt_title": "Salário de R$ 3.500: R$ 160 por semana (Parte 19) #shorts",
+  "yt_desc": "Parte 19 da série \"Salário de R$ X: o plano\". Salário de R$ 3.500: sem o INSS (R$ 308,60 pela tabela de 2026) ficam R$ 3.191. A reserva sai primeiro, R$ 300. Aluguel R$ 1.000, luz, água, gás e ônibus R$ 500, mercado R$ 750, sobram R$ 641 livres. Dividindo por 4 semanas, são R$ 160 por semana: acabou, espera a segunda-feira. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Orçamento semanal: como o salário de R$ 3.500 dura o mês todo",
+  "pin": "Plano de um salário de R$ 3.500 num cenário de exemplo, com a sobra dividida por semana. Descubra no site como montar o seu orçamento, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Por que o dinheiro <em>acaba no dia 10?</em>",
+  "value": "R$ 160",
+  "label": "por semana",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
