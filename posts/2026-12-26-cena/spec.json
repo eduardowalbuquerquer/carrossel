@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "series": "cena",
+  "series_name": "Homens da Bíblia em 60s",
+  "title": "Jó: o homem que perdeu tudo e não largou Deus",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 40%", "tag": "HOMENS DA BÍBLIA EM 60S", "title": "Perdeu tudo em um dia. <em style=\"color:#E3B566\">Não largou Deus</em>.", "body": "Jó: o homem que adorou no meio da perda."},
+    {"layout": "text", "theme": "dark", "tag": "O DIA MAIS ESCURO", "title": "Os bens, os filhos, a saúde. Em sequência.", "quote": {"text": "…O SENHOR o deu e o SENHOR o tomou; bendito seja o nome do SENHOR!", "ref": "Jó 1:21 · ARA"}, "body": "As notícias chegaram uma atrás da outra. A primeira reação de Jó foi cair em terra e adorar."},
+    {"layout": "text", "theme": "light", "tag": "O QUE ELE NÃO FEZ", "title": "Chorou, perguntou, sofreu. Mas não acusou Deus.", "quote": {"text": "Em tudo isto Jó não pecou, nem atribuiu a Deus falta alguma.", "ref": "Jó 1:22 · ARA"}, "body": "Jó fez perguntas duras depois. Fé não é ausência de dor, é não soltar a mão de Deus no meio dela."},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA HOJE", "title": "A perda <em style=\"color:#E3B566\">pode levar você mais perto</em>.", "quote": {"text": "Eu te conhecia só de ouvir, mas agora os meus olhos te veem.", "ref": "Jó 42:5 · ARA"}, "body": "Se este ano foi de perda, não feche o ano longe de Deus. Leve a dor até Ele."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Todo sábado: um homem da Bíblia em 60 segundos.", "button": "Siga @forjadaalma.oficial", "sub": "Seu ano teve perda? Envie para um irmão que precisa ler isso."}
+  ],
+  "caption": "Jó perdeu tudo em um dia. A reação dele: \"O SENHOR o deu e o SENHOR o tomou; bendito seja o nome do SENHOR!\" (Jó 1:21).\n\nNo fim, disse: \"agora os meus olhos te veem\" (Jó 42:5).\n\nSe este ano foi de perda, não feche o ano longe de Deus.\n\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#jo #homensdabiblia #homemdedeus #homemcristao #fe #forjadaalma #biblia",
+  "caption_facebook": "Jó era um homem íntegro, com família, bens e respeito. Em um único dia, as notícias chegaram uma atrás da outra: perdeu os rebanhos, os servos e os filhos. Depois, a própria saúde.\n\nA primeira reação dele foi cair em terra e adorar: \"O SENHOR o deu e o SENHOR o tomou; bendito seja o nome do SENHOR!\" (Jó 1:21). E a Bíblia registra: \"Em tudo isto Jó não pecou, nem atribuiu a Deus falta alguma\" (Jó 1:22). Ele chorou e fez perguntas duras depois, mas não soltou a mão de Deus.\n\nNo fim da história, Jó disse: \"Eu te conhecia só de ouvir, mas agora os meus olhos te veem\" (Jó 42:5). A perda o levou mais perto de Deus.\n\nSe este ano foi de perda para você, não feche o ano longe dEle. Leve a dor até Deus.\n\n#homemcristao #forjadaalma #fe",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "HOMENS DA BÍBLIA EM 60S", "text": "Perdeu tudo em um dia. <em>E adorou</em>."},
+      {"kicker": "NO FIM ELE DISSE", "text": "“…agora <em>os meus olhos te veem</em>.”"},
+      {"kicker": "QUEM ERA ELE?", "text": "A história está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Perdeu tudo em um dia. E adorou. Quem era ele? O post completo está no perfil 👆\n\n#homensdabiblia #homemdedeus #forjadaalma #homemcristao",
+    "caption_facebook": "Perdeu tudo em um dia. E adorou. Quem era ele? A história está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
