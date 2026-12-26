@@ -2445,5 +2445,24 @@
       "fb_reel_id": "1718087356510430",
       "fb_reel_link": "https://www.facebook.com/reel/1718087356510430"
     }
+  },
+  {
+    "data": "2026-12-26",
+    "serie": "reels",
+    "titulo": "Quem está ficando com o seu melhor tempo?",
+    "tema": "tempo com a família",
+    "versiculos": [
+      "Ef 5:15-16",
+      "Dt 6:7"
+    ],
+    "foto": "pixabay:565645",
+    "formato": "reels 7 quadros",
+    "links": {
+      "reel_id": "17984619960172345",
+      "reel_link": "https://www.instagram.com/reel/DhbXWIVhxIQ/",
+      "fb_reel_id": "1761128728916760",
+      "fb_reel_link": "https://www.facebook.com/reel/1761128728916760",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
   }
 ]
