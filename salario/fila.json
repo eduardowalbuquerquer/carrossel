@@ -1891,6 +1891,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7723625304593354005"
     }
    }
+  },
+  {
+   "dia": 63,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-4000-natal-parte20",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 20: salário R$ 4.000 e a fatura de janeiro (INSS 2026 R$ 368,60, líquido R$ 3.631): reserva 300, aluguel e contas 1.650, mercado 850, presentes de Natal 1 de 3 R$ 200, sobra 631; 'a parcela entra no plano, não na sobra; em abril ela acaba' (notif 'Fatura de janeiro' R$ 200,00) (valores de exemplo)",
+    "nota": "Criado pela rotina das 12h de 27/12, 1º dia depois do modo foco: mantido o formato do foco (1 vídeo, --so tt,yt,ig) até o Eduardo dizer o que vale. IG 25,7 s, TT 27,9 s, YT 24,6 s. Sem versículo (próximo na Parte 21). Lista com 5 itens (6 itens sobrepôs o título ao @). Publicado com PAGES_BASE_URL raw na 1ª tentativa: IG, YT e TT (Buffer) de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-27T12:00-03:00",
+    "links": {
+     "ig_id": "18185176243451237",
+     "ig_link": "https://www.instagram.com/reel/DhdN8V9JpuZ/",
+     "yt_id": "MbX42vLWuc4",
+     "yt_link": "https://youtube.com/shorts/MbX42vLWuc4",
+     "tt_id": "6b312a8e4276e63d6391e9bf",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7724001631561370900"
+    }
+   }
   }
  ]
 }
