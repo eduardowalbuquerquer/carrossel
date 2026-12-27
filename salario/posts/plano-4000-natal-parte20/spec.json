@@ -1,0 +1,74 @@
+{
+ "id": "plano-4000-natal-parte20",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 20)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-01-fatura-choque.jpg",
+   "notif": {
+    "app": "Cartão de crédito",
+    "title": "Fatura de janeiro",
+    "msg": "Presentes de Natal 1 de 3: <b>R$ 200,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 631",
+   "value_label": "sobram, mesmo com o Natal parcelado",
+   "tone": "green",
+   "title": "Salário de R$ 4.000: <em>a fatura de janeiro</em>",
+   "say": "Salário de quatro mil, parte vinte. Mesmo com o Natal parcelado, sobram seiscentos e trinta e um.",
+   "show": "Salário de R$ 4.000, parte 20. Mesmo com o Natal parcelado, sobram R$ 631."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-19-riscando-lista.jpg",
+   "cap": "Sem INSS: R$ 3.631",
+   "items": [
+    [
+     "Reserva",
+     300
+    ],
+    [
+     "Aluguel e contas",
+     1650
+    ],
+    [
+     "Mercado",
+     850
+    ],
+    [
+     "Natal (1 de 3)",
+     200
+    ],
+    [
+     "Sobra livre",
+     631
+    ]
+   ],
+   "say": "Sem o INSS, três mil seiscentos e trinta e um. Reserva, trezentos. Aluguel e contas, mil seiscentos e cinquenta. Mercado, oitocentos e cinquenta. Natal, duzentos. Sobram seiscentos e trinta e um.",
+   "show": "Sem o INSS, R$ 3.631. Reserva, R$ 300. Aluguel e contas, R$ 1.650. Mercado, R$ 850. Natal, R$ 200. Sobram R$ 631."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "A parcela entra no plano. <em>Em abril, ela acaba.</em>",
+   "say": "A parcela entra no plano, não na sobra. Em abril, ela acaba. Qual salário eu faço amanhã? Comenta.",
+   "show": "A parcela entra no plano, não na sobra. Em abril, ela acaba. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 4.000 e a fatura de janeiro: ainda sobram R$ 631. O plano, Parte 20 🎄💳👇\n\nOs presentes de Natal no cartão chegam todos na fatura de janeiro. O erro é pagar a parcela com o que sobra. O certo é colocar a parcela no plano, antes da sobra.\n\nSalário de R$ 4.000. Sem o INSS (R$ 368,60 pela tabela de 2026), ficam R$ 3.631. O plano do mês:\n• Reserva (sai primeiro): R$ 300\n• Aluguel: R$ 1.100\n• Luz, água, gás e ônibus: R$ 550\n• Mercado: R$ 850\n• Presentes de Natal (1 de 3): R$ 200\n• Sobra livre: R$ 631\n\nJaneiro, fevereiro e março com a parcela. Em abril, os R$ 200 voltam para o seu bolso.\n\nQual salário eu faço na Parte 21? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem parcelou o Natal.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #salario #dinheiro #orcamento",
+  "tt": "Salário de R$ 4.000 e a fatura de janeiro: ainda sobram R$ 631. O plano, Parte 20 🎄 Sem o INSS (R$ 368,60) ficam R$ 3.631: reserva R$ 300 primeiro, aluguel R$ 1.100, contas e ônibus R$ 550, mercado R$ 850, parcela do Natal R$ 200 (1 de 3), sobram R$ 631. A parcela entra no plano, não na sobra. Em abril, os R$ 200 voltam (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 21! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #salario #dinheiro #orcamento",
+  "yt_title": "Salário de R$ 4.000 e a fatura de janeiro (Parte 20) #shorts",
+  "yt_desc": "Parte 20 da série \"Salário de R$ X: o plano\". Salário de R$ 4.000: sem o INSS (R$ 368,60 pela tabela de 2026) ficam R$ 3.631. A reserva sai primeiro, R$ 300. Aluguel R$ 1.100, luz, água, gás e ônibus R$ 550, mercado R$ 850 e a parcela dos presentes de Natal, R$ 200 (1 de 3). Sobram R$ 631 livres. A parcela entra no plano, não na sobra: em abril, os R$ 200 voltam. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Fatura de janeiro: o plano do salário de R$ 4.000 com o Natal parcelado",
+  "pin": "Plano de um salário de R$ 4.000 num cenário de exemplo, com a parcela dos presentes de Natal no orçamento. Descubra no site como montar o seu, com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "O Natal parcelado <em>cabe no salário?</em>",
+  "value": "R$ 631",
+  "label": "de sobra",
+  "cta": "Veja a conta e faça a sua →"
+ }
+}
