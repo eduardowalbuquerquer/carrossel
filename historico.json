@@ -2485,5 +2485,24 @@
       "fb_reel_id": "1163437699624795",
       "fb_reel_link": "https://www.facebook.com/reel/1163437699624795"
     }
+  },
+  {
+    "data": "2026-12-27",
+    "serie": "reels",
+    "titulo": "Você vai fazer a mesma lista de metas de novo?",
+    "tema": "ano novo: voltar para Deus antes das metas",
+    "versiculos": [
+      "Os 6:1",
+      "Jl 2:13"
+    ],
+    "foto": "pixabay:5384953",
+    "formato": "reels 7 quadros",
+    "links": {
+      "reel_id": "17984770631914460",
+      "reel_link": "https://www.instagram.com/reel/Dhd8KXchM1C/",
+      "fb_reel_id": "2284248692495984",
+      "fb_reel_link": "https://www.facebook.com/reel/2284248692495984",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
   }
 ]
