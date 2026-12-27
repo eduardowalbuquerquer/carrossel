@@ -618,5 +618,11 @@
   "yt_id": "YpsqDqOHZE0",
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY)",
   "publicado_em": "2026-12-26 (BRT), só YouTube"
+ },
+ {
+  "pasta": "posts/a48-smoothie-verao-5-ingredientes",
+  "slot": "manha",
+  "data": "2026-12-27",
+  "pilar": "receita"
  }
 ]
