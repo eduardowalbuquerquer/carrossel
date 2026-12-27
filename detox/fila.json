@@ -623,6 +623,14 @@
   "pasta": "posts/a48-smoothie-verao-5-ingredientes",
   "slot": "manha",
   "data": "2026-12-27",
-  "pilar": "receita"
+  "pilar": "receita",
+  "nota": "Fim do modo foco (26/12): ROTINA volta às 5 redes da manhã. Fila vazia, roteiro criado pela rotina (smoothie verde do ebook, mesma receita do a36, como refresco de verão; hook cena-11, passos cena-15; 18,3 s TT / 18,2 s IG / 18,9 s YT). Publicado com PAGES_BASE_URL raw. TikTok, Pinterest e Facebook NÃO saíram: Buffer 401 (DETOX_BUFFER_KEY inválida desde 22/12, 6º dia).",
+  "redes": "ig,yt",
+  "ig_link": "https://www.instagram.com/reel/DhdDLrJCAA3/",
+  "ig_id": "18135050233873450",
+  "yt_link": "https://youtube.com/shorts/xoYxatlU4CU",
+  "yt_id": "xoYxatlU4CU",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY); pin e fb idem",
+  "publicado_em": "2026-12-27 (BRT), Instagram e YouTube"
  }
 ]
