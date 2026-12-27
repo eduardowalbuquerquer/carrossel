@@ -50,6 +50,10 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-12-20 · Hernandes Dias Lopes · Deus não faz remendos, faz vaso novo (Jr 18:4; Frase de Ferro ou Versículo) · https://www.instagram.com/hernandesdiaslopes/ · 
 - 2026-12-20 · Hernandes Dias Lopes · Honrar o homem de Deus mais velho (homenagem ao sogro de 92 anos): quem foi o seu exemplo de fé? (Lv 19:32; Pergunta ou Reels de noite forte) · https://www.instagram.com/hernandesdiaslopes/ · 2026-12-21 (reels)
 - 2026-12-20 · Natanael Knabben · O meu trabalho é altar, não ídolo: quem não descansa transforma o trabalho em deus (descanso usado em 28/10; usar ângulo de idolatria) · https://www.instagram.com/reel/DhH6HVxCak4/ · 2026-12-22 (reels)
+- 2026-12-27 · Augustus Nicodemus · "Fé não salva ninguém; o que salva é a fé na pessoa certa": Mito x Verdade "basta ter fé" (Jo 14:6; At 4:12) · https://www.instagram.com/reel/DhOaQrjhBky/ · 
+- 2026-12-27 · Natanael Knabben · Menos metas, mais retorno: começar o ano voltando para Deus em vez de prometer de novo (Os 6:1; Reels de ano novo) · https://www.instagram.com/reel/DhWEJiUkxMO/ · 
+- 2026-12-27 · Natanael Knabben · Salomão pediu sabedoria e não riqueza (1 Rs 3:9): o que você pediria a Deus para 2027? (Pergunta ou Reels) · https://www.instagram.com/p/DhVa7uYjXvX/ · 
+- 2026-12-27 · Natanael Knabben · Ler Provérbios em janeiro, um capítulo por dia (31 capítulos, 31 dias): convite para o homem começar o ano na Palavra (Manual ou Pergunta) · https://www.instagram.com/reel/DhXW5eYgCwi/ · 
 
 ## Aprendizados da semana (2026-10-18)
 1. Alcance ainda muito baixo (0 a 12 views por peça). Reels rendem 3 a 5x o feed; o Reels da Noite de 17/10 (trabalho) teve 8 views e o primeiro envio. Manter 2 Reels/dia e priorizar temas práticos do dia a dia do homem (trabalho, decisões).
@@ -100,3 +104,9 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 1. Carrossel com capa de foto virou o motor do alcance: Mito 09/12 (52 views), Cena 12/12 (42, 8 envios), Manual 18/12 (39, 1 salvamento, 2 envios), Manual 11/12 (37, 13 envios) e Arquétipo 14/12 (31). Os posts de 1 slide (Versículo 15/12: 3; Pergunta 13/12: 5; Frase 10/12: 0) ficaram para trás nesta quinzena. Manter capa com foto e o Manual "salvável"; nos dias de 1 slide, caprichar na frase e no pedido de envio.
 2. Vídeo segue fraco: o melhor Reels da Noite foi o de domingo 13/12 (21 views, 2 curtidas); os demais ficaram entre 0 e 6, e os teasers das 9h entre 0 e 5. Facebook: 0 reações em todos os Reels dos 14 dias. TikTok sem envio desde 15/12 porque a chave do Buffer (FA_BUFFER_KEY) expirou.
 3. Referências (106 posts): política e atualidades de novo no topo (fora do escopo). No escopo, engajaram o ladrão na cruz e a graça (Adriano, 7,7 mil), "Comente NATAL" para receber devocional (Augustus, 15 a 23 mil), a morte para quem está em Cristo (Augustus, 8 mil) e a série "Dia X de 31" (Natanael, 3 a 4 mil por vídeo, todo dia).
+
+## Aprendizados da semana (2026-12-27)
+1. Semana de Natal (21 a 25/12) quase zerou o feed: Arquétipo, Versículo, Mito, Frase e Manual com 0 views cada nos dados de hoje (inferido: queda de feriado ou atraso das métricas; conferir de novo em 03/01). O sábado 26/12 já voltou (Cena de Jó: 17 views, 1 envio). Na quinzena, os melhores continuam sendo carrossel com capa de foto: Manual 18/12 (43 views, 3 envios) e Arquétipo 14/12 (31).
+2. Reels da Noite: só os de fim de semana passaram de 10 views (13/12: 21; domingo 20/12: 11). De segunda a sexta ficaram entre 0 e 5. Teasers das 9h entre 0 e 6. Facebook segue com 0 reações; TikTok parado desde 15/12 (chave do Buffer expirada).
+3. Referências: fora a política (fora do escopo), o que mais engajou foi ano novo com palavra-chave no comentário ("Comente PROVÉRBIOS", Natanael, até 2.361 comentários em um Reels) e "fé na pessoa certa" (Augustus, 11,8 mil). Ideia para janeiro: usar Provérbios e o retorno a Deus como fio dos Reels da Noite, mantendo o CTA "Comente TESTE".
+
