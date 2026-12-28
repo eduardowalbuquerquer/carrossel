@@ -1911,6 +1911,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7724001631561370900"
     }
    }
+  },
+  {
+   "dia": 64,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-casal-5000-divida-parte21",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 21: casal com R$ 5.000 (2 x R$ 2.500; INSS 2026 R$ 200,69 cada, líquido R$ 4.598) e uma dívida em acordo de 6 x R$ 300, abre com Eclesiastes 4:9 (ARA 'Melhor é serem dois do que um'): acordo 300, reserva 200, aluguel e contas 1.900, mercado 1.100, sobra 1.098; em 6 meses a dívida acaba (notif 'Acordo de dívida, Parcela 1 de 6 R$ 300,00') (valores de exemplo)",
+    "nota": "Criado pela rotina das 12h de 28/12 (2º dia depois do modo foco; mantido 1 vídeo, --so tt,yt,ig). IG 22,9 s, TT 26,5 s, YT 26,1 s. Versículo só com a 1ª frase de Ec 4:9 (conferida). Publicado com PAGES_BASE_URL raw na 1ª tentativa: IG, YT e TT (Buffer) de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-28T12:00-03:00",
+    "links": {
+     "ig_id": "18211333336373583",
+     "ig_link": "https://www.instagram.com/reel/DhfwqkcOfsc/",
+     "yt_id": "iDZwuhrsdjg",
+     "yt_link": "https://youtube.com/shorts/iDZwuhrsdjg",
+     "tt_id": "6b3277ce326e2938d62a735a",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7724368041068268820"
+    }
+   }
   }
  ]
 }
