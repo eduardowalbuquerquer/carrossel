@@ -2527,5 +2527,25 @@
       "fb_reel_id": "1872515870568580",
       "fb_reel_link": "https://www.facebook.com/reel/1872515870568580"
     }
+  },
+  {
+    "data": "2026-12-28",
+    "serie": "reels",
+    "titulo": "Se Deus dissesse \"pede\", o que você pediria para 2027?",
+    "tema": "pedir sabedoria para o ano novo (Salomão)",
+    "versiculos": [
+      "1 Rs 3:5",
+      "1 Rs 3:9",
+      "Pv 2:6"
+    ],
+    "foto": "pixabay:4416189",
+    "formato": "reels 7 quadros",
+    "links": {
+      "reel_id": "18126355139585663",
+      "reel_link": "https://www.instagram.com/reel/Dhgg-C_CY3c/",
+      "fb_reel_id": "998637706438568",
+      "fb_reel_link": "https://www.facebook.com/reel/998637706438568",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
   }
 ]
