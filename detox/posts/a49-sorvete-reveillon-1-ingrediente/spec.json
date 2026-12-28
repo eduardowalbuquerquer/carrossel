@@ -1,0 +1,49 @@
+{
+ "id": "a49-sorvete-reveillon-1-ingrediente",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-06-sorvete-banana.jpg",
+   "value": "1 ingrediente",
+   "value_label": "sem açúcar",
+   "tone": "warm",
+   "title": "Sobremesa da <em>virada</em>.",
+   "say": "Sobremesa para a virada do ano: sorvete com um ingrediente só, sem açúcar.",
+   "show": "Sobremesa para a virada do ano: sorvete com 1 ingrediente só, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-16-festa-prato-frutas.jpg",
+   "title": "Faça hoje",
+   "items": [
+    "<b>2 bananas</b> maduras em rodelas",
+    "Congele por <b>6 horas</b>",
+    "Bata até ficar <b>cremoso</b>"
+   ],
+   "say": "Corte duas bananas maduras em rodelas. Congele por seis horas. Na hora da festa, bata até ficar cremoso.",
+   "show": "Corte 2 bananas maduras em rodelas. Congele por 6 horas. Na hora da festa, bata até ficar cremoso."
+  },
+  {
+   "type": "cta",
+   "title": "Canela ou <em>cacau</em> por cima.",
+   "say": "Se quiser, canela ou cacau por cima."
+  }
+ ],
+ "captions": {
+  "tt": "Sobremesa para a virada do ano: sorvete de banana com 1 ingrediente e sem açúcar 🍌🎆 2 bananas maduras em rodelas, congeladas por 6 horas (dá para deixar pronto na véspera). Na hora da festa, bata no processador ou liquidificador potente, raspe as laterais e bata de novo até ficar cremoso. Canela ou cacau 100% a gosto. Comenta se você faria 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #receitasaudavel #anonovo #docesemacucar #sobremesasaudavel",
+  "ig": "Sobremesa para a virada do ano: sorvete de banana com 1 ingrediente e sem açúcar 🍌🎆 Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Sobremesa para a virada do ano: sorvete de banana com 1 ingrediente e sem açúcar 🍌🎆 2 bananas maduras em rodelas, congeladas por 6 horas; na hora da festa, bata até ficar cremoso. Conteúdo educativo.",
+  "yt_title": "Sobremesa da virada: sorvete de 1 ingrediente, sem açúcar #shorts",
+  "yt_desc": "2 bananas maduras em rodelas, congeladas por 6 horas (dá para deixar pronto na véspera). Na hora da festa, bata no processador ou liquidificador potente até ficar cremoso. Canela ou cacau 100% a gosto. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Sobremesa de Ano Novo sem açúcar: sorvete de banana com 1 ingrediente",
+  "pin": "Sorvete cremoso só com banana congelada, sem açúcar, para a virada do ano. Pegue grátis mais 4 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "A sobremesa da virada <em>com 1 ingrediente?</em>",
+  "cta": "Pegue a receita e mais 4 grátis →",
+  "kicker": "Ano Novo sem açúcar",
+  "headline": "Sorvete de Banana",
+  "accent": "1 ingrediente só"
+ }
+}
