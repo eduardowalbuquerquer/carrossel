@@ -1931,6 +1931,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7724368041068268820"
     }
    }
+  },
+  {
+   "dia": 65,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-1621-luz-parte22",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 22: salário mínimo R$ 1.621 e a conta de luz do verão (líquido R$ 1.499): reserva 75, aluguel 600, contas com R$ 40 a mais de luz 350, mercado 400, sobra 74; 'a luz mais cara entra no plano antes da conta chegar' (notif 'Conta de luz, Consumo maior no verão, A mais R$ 40,00') (valores de exemplo)",
+    "nota": "Criado pela rotina das 12h de 29/12 (3º dia depois do modo foco; mantido 1 vídeo, --so tt,yt,ig). IG 22,6 s, TT 23,8 s, YT 23,0 s. Sem versículo (versículo na Parte 24). Publicado com PAGES_BASE_URL raw na 1ª tentativa: IG, YT e TT (Buffer) de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-29T12:00-03:00",
+    "links": {
+     "ig_id": "18025781759958465",
+     "ig_link": "https://www.instagram.com/reel/DhiVHznCoIx/",
+     "yt_id": "DkD3I-Cpzrs",
+     "yt_link": "https://youtube.com/shorts/DkD3I-Cpzrs",
+     "tt_id": "6b33c8a0131484acae029199",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7724738369305070849"
+    }
+   }
   }
  ]
 }
