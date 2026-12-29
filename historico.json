@@ -2547,5 +2547,26 @@
       "fb_reel_link": "https://www.facebook.com/reel/998637706438568",
       "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
     }
+  },
+  {
+    "data": "2026-12-29",
+    "serie": "versiculo",
+    "titulo": "Deus não faz remendo. Faz vaso novo.",
+    "tema": "recomeço nas mãos do Oleiro",
+    "versiculos": [
+      "Jr 18:4"
+    ],
+    "foto": "pixabay:6722997",
+    "formato": "1 slide + teaser",
+    "links": {
+      "feed_id": "18033075221927019",
+      "feed_link": "https://www.instagram.com/p/DhiA553oF5Q/",
+      "reel_id": "18104131325677111",
+      "reel_link": "https://www.instagram.com/reel/DhiBAoJiO0h/",
+      "fb_feed_id": "1356501027551861_122133813351506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122133813351506150",
+      "fb_reel_id": "1159151326939770",
+      "fb_reel_link": "https://www.facebook.com/reel/1159151326939770"
+    }
   }
 ]
