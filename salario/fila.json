@@ -1951,6 +1951,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7724738369305070849"
     }
    }
+  },
+  {
+   "dia": 66,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-2000-reveillon-parte23",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 23: salário R$ 2.000 e o Réveillon (líquido R$ 1.844, INSS 2026): aluguel 700, contas e ônibus 350, mercado 450, Réveillon 150, sobra 194; 'a festa sai da sobra, nunca do mercado; pague à vista e janeiro começa sem fatura' (notif Pix 'Vaquinha do Réveillon' R$ 150,00) (valores de exemplo)",
+    "nota": "Criado pela rotina das 12h de 30/12 (4º dia depois do modo foco; mantido 1 vídeo, --so tt,yt,ig). IG 23,0 s, TT 25,4 s, YT 23,0 s. Sem versículo (versículo na Parte 24). Publicado com PAGES_BASE_URL raw na 1ª tentativa: IG, YT e TT (Buffer) de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-30T12:00-03:00",
+    "links": {
+     "ig_id": "17884854819633348",
+     "ig_link": "https://www.instagram.com/reel/Dhk5-R8y6fm/",
+     "yt_id": "SDRTsSu8n7E",
+     "yt_link": "https://youtube.com/shorts/SDRTsSu8n7E",
+     "tt_id": "6b351a3d1ce30ac4b7f1ee37",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7725109588667796756"
+    }
+   }
   }
  ]
 }
