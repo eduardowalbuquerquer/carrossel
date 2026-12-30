@@ -1,0 +1,51 @@
+{
+ "id": "a51-cafe-ano-novo-sem-acucar",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-20-cafe-manha-ovos.jpg",
+   "value": "4 itens",
+   "value_label": "sem açúcar",
+   "tone": "green",
+   "title": "Café do <em>dia 1º</em>.",
+   "say": "Café da manhã do Ano Novo: quatro itens, sem açúcar.",
+   "show": "Café da manhã do Ano Novo: 4 itens, sem açúcar."
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-15-geladeira-frutas.jpg",
+   "title": "Monte o prato",
+   "items": [
+    "<b>2 ovos</b> mexidos com sal e pimenta",
+    "<b>Tomate</b> em rodelas",
+    "Pão sem açúcar nos <b>3 primeiros</b> ingredientes",
+    "Café <b>sem adoçar</b>"
+   ],
+   "say": "Dois ovos mexidos com sal e pimenta. Tomate em rodelas. Pão sem açúcar nos três primeiros ingredientes. E café sem adoçar.",
+   "show": "2 ovos mexidos com sal e pimenta. Tomate em rodelas. Pão sem açúcar nos 3 primeiros ingredientes. E café sem adoçar.",
+   "source": "Anvisa, RDC 429/2020"
+  },
+  {
+   "type": "cta",
+   "title": "Comece o ano <em>no salgado</em>.",
+   "say": "Comece o ano no salgado."
+  }
+ ],
+ "captions": {
+  "tt": "Café da manhã do dia 1º com 4 itens e sem açúcar 🍳🍅 2 ovos mexidos com sal e pimenta (1 colher de chá de azeite em fogo médio), tomate em rodelas, pão que não tem açúcar entre os 3 primeiros ingredientes do rótulo e café sem adoçar. Comenta se você começaria o ano assim 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #anonovo #cafedamanha #alimentacaosaudavel #reeducacaoalimentar",
+  "ig": "Café da manhã do dia 1º com 4 itens e sem açúcar 🍳🍅 Ovos mexidos, tomate, pão sem açúcar nos 3 primeiros ingredientes e café sem adoçar. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Café da manhã do dia 1º com 4 itens e sem açúcar 🍳🍅 2 ovos mexidos com sal e pimenta, tomate em rodelas, pão sem açúcar entre os 3 primeiros ingredientes do rótulo e café sem adoçar. Conteúdo educativo.",
+  "yt_title": "Café da manhã do Ano Novo sem açúcar: 4 itens #shorts",
+  "yt_desc": "2 ovos mexidos com sal e pimenta (1 colher de chá de azeite em fogo médio), tomate em rodelas, pão que não tem açúcar entre os 3 primeiros ingredientes do rótulo e café sem adoçar. 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Café da manhã sem açúcar: o prato do dia 1º do ano",
+  "pin": "Ovos mexidos, tomate, pão sem açúcar nos 3 primeiros ingredientes e café sem adoçar. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Como <em>começar o ano</em> no salgado?",
+  "cta": "Pegue a receita e mais 5 grátis →",
+  "kicker": "Café da manhã",
+  "headline": "Café do dia 1º",
+  "accent": "4 itens"
+ }
+}
