@@ -1,0 +1,59 @@
+{
+ "id": "plano-2000-reveillon-parte23",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 23)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-10-pix-maos.jpg",
+   "notif": {
+    "app": "Pix",
+    "title": "Vaquinha do Réveillon",
+    "msg": "Valor: <b>R$ 150,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 150",
+   "value_label": "para a virada",
+   "tone": "red",
+   "title": "Salário de R$ 2.000: <em>o Réveillon</em>",
+   "say": "Salário de dois mil, parte vinte e três. O Réveillon custa cento e cinquenta. Sai da sobra, nunca do mercado.",
+   "show": "Salário de R$ 2.000, parte 23. O Réveillon custa R$ 150. Sai da sobra, nunca do mercado."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "cap": "Sem INSS: R$ 1.844",
+   "items": [
+    ["Aluguel", 700],
+    ["Contas e ônibus", 350],
+    ["Mercado", 450],
+    ["Réveillon", 150],
+    ["Sobra livre", 194]
+   ],
+   "say": "Sem o INSS, ficam mil oitocentos e quarenta e quatro. Aluguel, setecentos. Contas e ônibus, trezentos e cinquenta. Mercado, quatrocentos e cinquenta. Réveillon, cento e cinquenta. Sobram cento e noventa e quatro.",
+   "show": "Sem o INSS, ficam R$ 1.844. Aluguel, R$ 700. Contas e ônibus, R$ 350. Mercado, R$ 450. Réveillon, R$ 150. Sobram R$ 194."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "title": "A festa cabe. <em>Janeiro também.</em>",
+   "say": "A festa cabe e janeiro começa sem fatura. Qual salário eu faço amanhã? Comenta.",
+   "show": "A festa cabe e janeiro começa sem fatura. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 2.000 e o Réveillon: o plano. Parte 23 🥂👇\n\nA vaquinha da virada é R$ 150. Se ela sai do dinheiro do mercado, janeiro começa no vermelho. Se sai da sobra, a festa cabe.\n\nSalário de R$ 2.000. Sem o INSS, ficam R$ 1.844. O plano do mês:\n• Aluguel: R$ 700\n• Luz, água, gás e ônibus: R$ 350\n• Mercado: R$ 450\n• Réveillon: R$ 150\n• Sobra livre: R$ 194\n\nPague a festa no Pix, à vista. Nada de parcelar a virada no cartão para pagar em fevereiro.\n\nQual salário eu faço na Parte 24? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem vai dividir a vaquinha com você.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #reveillon #salario #dinheiro",
+  "tt": "Salário de R$ 2.000 e o Réveillon: o plano. Parte 23 🥂 A vaquinha da virada é R$ 150: sai da sobra, nunca do mercado. Sem o INSS ficam R$ 1.844: aluguel R$ 700, contas e ônibus R$ 350, mercado R$ 450, Réveillon R$ 150, sobram R$ 194. Pague à vista no Pix e janeiro começa sem fatura (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 24! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #reveillon #salario #dinheiro",
+  "yt_title": "Salário de R$ 2.000 e o Réveillon (Parte 23) #shorts",
+  "yt_desc": "Parte 23 da série \"Salário de R$ X: o plano\". A vaquinha do Réveillon é R$ 150: sai da sobra, nunca do mercado. Salário de R$ 2.000: sem o INSS (tabela de 2026) ficam R$ 1.844. Aluguel R$ 700, luz, água, gás e ônibus R$ 350, mercado R$ 450, Réveillon R$ 150, sobram R$ 194. Pague à vista e janeiro começa sem fatura. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário de R$ 2.000: como o Réveillon de R$ 150 cabe no plano",
+  "pin": "Plano de um salário de R$ 2.000 num cenário de exemplo: aluguel, contas, mercado e a vaquinha da virada. Descubra no site quanto sobra para a festa e monte o seu plano com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "A festa da virada <em>cabe no seu salário?</em>",
+  "value": "R$ 150",
+  "label": "num cenário de exemplo",
+  "cta": "Faça a sua conta →"
+ }
+}
