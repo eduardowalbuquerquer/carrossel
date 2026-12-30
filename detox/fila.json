@@ -659,5 +659,21 @@
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
   "pin_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
   "fb_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+ },
+ {
+  "pasta": "posts/a51-cafe-ano-novo-sem-acucar",
+  "slot": "manha",
+  "data": "2026-12-30",
+  "pilar": "receita",
+  "nota": "Fila vazia, roteiro criado pela rotina (café da manhã do Ano Novo: ovos mexidos do ebook + tomate + pão sem açúcar nos 3 primeiros ingredientes + café sem adoçar; hook cena-20, passos cena-15; TT 19,4 s)",
+  "redes": "ig,yt",
+  "publicado_em": "2026-12-30 (BRT), Instagram e YouTube",
+  "ig_id": "17949389790125393",
+  "ig_link": "https://www.instagram.com/reel/DhkxU73h7d0/",
+  "yt_id": "x2hrfJyuqmc",
+  "yt_link": "https://youtube.com/shorts/x2hrfJyuqmc",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+  "pin_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+  "fb_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
  }
 ]
