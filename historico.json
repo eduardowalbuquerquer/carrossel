@@ -2612,5 +2612,24 @@
       "fb_reel_id": "1642970767512390",
       "fb_reel_link": "https://www.facebook.com/reel/1642970767512390"
     }
+  },
+  {
+    "data": "2026-12-30",
+    "serie": "reels",
+    "titulo": "Se você caísse amanhã, quem você ligaria?",
+    "tema": "amizade entre irmãos, homem sozinho",
+    "versiculos": [
+      "Pv 17:17",
+      "Pv 27:17"
+    ],
+    "foto": null,
+    "formato": "reels 7 quadros, só texto",
+    "links": {
+      "reel_id": "18153086980499476",
+      "reel_link": "https://www.instagram.com/reel/DhlqjgjxMeG/",
+      "fb_reel_id": "2684845118679033",
+      "fb_reel_link": "https://www.facebook.com/reel/2684845118679033",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
   }
 ]
