@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-30",
+  "series": "mito",
+  "series_name": "Mito x Verdade",
+  "title": "\"Ano novo, vida nova.\"",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 40%", "tag": "MITO X VERDADE", "big": true, "title": "\"Ano novo, <em style=\"color:#E3B566\">vida nova</em>.\"", "body": "Será? 4 mentiras da virada do ano →"},
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 01",
+      "title": "\"Virou o ano, eu mudo.\"",
+      "left": {"label": "MITO", "text": "A data nova traz um homem novo."},
+      "right": {"label": "VERDADE", "text": "\"Dar-vos-ei coração novo e porei dentro de vós espírito novo…\" Ezequiel 36:26"},
+      "body": "O calendário troca o número. Quem troca o coração é Deus."
+    },
+    {
+      "layout": "compare",
+      "theme": "light",
+      "tag": "MENTIRA 02",
+      "title": "\"Só preciso de força de vontade.\"",
+      "left": {"label": "MITO", "text": "Se eu me esforçar bastante, eu consigo."},
+      "right": {"label": "VERDADE", "text": "\"…porque sem mim nada podeis fazer.\" João 15:5"},
+      "body": "Esforço importa, mas sem estar ligado a Cristo ele seca em fevereiro."
+    },
+    {
+      "layout": "compare",
+      "theme": "dark",
+      "tag": "MENTIRA 03",
+      "title": "\"Este ano eu mudo tudo.\"",
+      "left": {"label": "MITO", "text": "Vinte metas, todas para janeiro."},
+      "right": {"label": "VERDADE", "text": "\"O coração do homem traça o seu caminho, mas o SENHOR lhe dirige os passos.\" Provérbios 16:9"},
+      "body": "Planeje com humildade. Um passo obedecido vale mais que vinte promessas."
+    },
+    {
+      "layout": "big",
+      "theme": "light",
+      "big": "4",
+      "tag": "A MAIS PERIGOSA",
+      "title": "\"Se eu cair,<br>perdi o ano.\"",
+      "quote": {"text": "Estou plenamente certo de que aquele que começou boa obra em vós há de completá-la até ao Dia de Cristo Jesus.", "ref": "Filipenses 1:6 · ARA"},
+      "body": "Caiu? Levante, confesse e continue. Quem termina a obra é Deus, não a sua lista."
+    },
+    {
+      "layout": "cta",
+      "title": "Homem não nasce pronto.<br>É <em>forjado</em>.",
+      "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.",
+      "button": "Siga @forjadaalma.oficial",
+      "sub": "Qual dessas você já falou? Comente o número."
+    }
+  ],
+  "caption": "\"Ano novo, vida nova.\" Será?\n\n1. \"Virou o ano, eu mudo.\"\n2. \"Só preciso de força de vontade.\"\n3. \"Este ano eu mudo tudo.\"\n4. \"Se eu cair, perdi o ano.\"\n\nQual você já falou? Comente o número 👇\nEnvie para um irmão.\n\n#homemdedeus #masculinidadebiblica #homemcristao #anonovo #forjadaalma #biblia #fecrista",
+  "caption_facebook": "Todo fim de ano a frase volta: \"ano novo, vida nova\". E todo ano muita gente descobre em fevereiro que a vida continuou a mesma. A Bíblia mostra por quê.\n\nPrimeiro, quem muda o homem não é a data, é Deus: \"Dar-vos-ei coração novo e porei dentro de vós espírito novo\" (Ezequiel 36:26). Segundo, força de vontade não basta: Jesus disse \"sem mim nada podeis fazer\" (João 15:5). Terceiro, ninguém muda tudo de uma vez: \"O coração do homem traça o seu caminho, mas o SENHOR lhe dirige os passos\" (Provérbios 16:9).\n\nE a mentira mais perigosa é achar que, se falhar em janeiro, o ano está perdido. \"Aquele que começou boa obra em vós há de completá-la até ao Dia de Cristo Jesus\" (Filipenses 1:6). Para 2027, menos lista e mais dependência de Deus, um passo de cada vez.\n\n#homemcristao #forjadaalma #anonovo",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "VOCÊ JÁ OUVIU ISSO", "text": "\"Ano novo, <em>vida nova</em>.\""},
+      {"kicker": "SERÁ?", "text": "O calendário muda o número. <em>Não o coração</em>."},
+      {"kicker": "4 MENTIRAS DA VIRADA", "text": "A resposta está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "\"Ano novo, vida nova.\" Será? O calendário muda o número, não o coração. As 4 mentiras da virada estão no perfil 👆\n\n#homemdedeus #forjadaalma #anonovo #homemcristao",
+    "caption_facebook": "\"Ano novo, vida nova.\" Será? O calendário muda o número, não o coração. As 4 mentiras da virada estão no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
