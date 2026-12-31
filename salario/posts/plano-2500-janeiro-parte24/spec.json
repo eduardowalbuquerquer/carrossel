@@ -1,0 +1,69 @@
+{
+ "id": "plano-2500-janeiro-parte24",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 24)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-08-salario-caiu.jpg",
+   "notif": {
+    "app": "Conta salário",
+    "title": "Salário de janeiro caiu",
+    "msg": "Valor: <b>R$ 2.299,31</b>",
+    "when": "agora"
+   },
+   "value": "R$ 299",
+   "value_label": "sobram em janeiro",
+   "tone": "green",
+   "title": "Salário de R$ 2.500: <em>janeiro</em>",
+   "say": "Salário de dois mil e quinhentos, parte vinte e quatro. O primeiro salário do ano deixa duzentos e noventa e nove de sobra.",
+   "show": "Salário de R$ 2.500, parte 24. O primeiro salário do ano deixa R$ 299 de sobra."
+  },
+  {
+   "type": "fact",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "label": "A Bíblia ensina",
+   "value": "Saiba o que tem",
+   "tone": "warm",
+   "text": "Em resumo: procure conhecer bem o estado do seu rebanho e cuide dele.",
+   "source": "Provérbios 27:23",
+   "say": "Provérbios manda conhecer bem o estado do seu rebanho. Hoje, o rebanho é o salário."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-16-jovem-organizando.jpg",
+   "cap": "Sem INSS: R$ 2.299",
+   "items": [
+    ["Reserva", 200],
+    ["Aluguel", 800],
+    ["Contas e ônibus", 400],
+    ["Mercado", 600],
+    ["Sobra livre", 299]
+   ],
+   "say": "Sem o INSS, ficam dois mil duzentos e noventa e nove. A reserva sai primeiro, duzentos. Aluguel, oitocentos. Contas e ônibus, quatrocentos. Mercado, seiscentos. Sobram duzentos e noventa e nove.",
+   "show": "Sem o INSS, ficam R$ 2.299. A reserva sai primeiro, R$ 200. Aluguel, R$ 800. Contas e ônibus, R$ 400. Mercado, R$ 600. Sobram R$ 299."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-04-alivio-planilha.jpg",
+   "title": "Saiba para onde <em>vai cada real.</em>",
+   "say": "Anote para onde vai cada real. Qual salário eu faço amanhã? Comenta.",
+   "show": "Anote para onde vai cada real. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "Salário de R$ 2.500 em janeiro: o plano. Parte 24 🎆👇\n\n\"Procure conhecer bem o estado do seu rebanho e cuide dele\" (Provérbios 27:23, em resumo). Hoje, o rebanho é o salário: quem sabe para onde vai cada real começa o ano no azul.\n\nSalário de R$ 2.500. Sem o INSS, ficam R$ 2.299. O plano do 1º salário de 2027:\n• Reserva (sai primeiro): R$ 200\n• Aluguel: R$ 800\n• Luz, água, gás e ônibus: R$ 400\n• Mercado: R$ 600\n• Sobra livre: R$ 299\n\nAnote cada gasto da primeira semana. Em 7 dias você já sabe onde o dinheiro escapa.\n\nQual salário eu faço na Parte 25? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem quer começar 2027 organizado.\n\n(Cenário de exemplo. INSS pela tabela de 2026.)\n\n#organizacaofinanceira #financaspessoais #anonovo #salario #dinheiro",
+  "tt": "Salário de R$ 2.500 em janeiro: o plano. Parte 24 🎆 \"Procure conhecer bem o estado do seu rebanho\" (Provérbios 27:23, em resumo): hoje o rebanho é o salário. Sem o INSS ficam R$ 2.299: reserva R$ 200 primeiro, aluguel R$ 800, contas e ônibus R$ 400, mercado R$ 600, sobram R$ 299. Anote para onde vai cada real (cenário de exemplo; INSS pela tabela de 2026). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 25! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #anonovo #salario #dinheiro",
+  "yt_title": "Salário de R$ 2.500 em janeiro (Parte 24) #shorts",
+  "yt_desc": "Parte 24 da série \"Salário de R$ X: o plano\". Provérbios 27:23 (em resumo): procure conhecer bem o estado do seu rebanho e cuide dele. Hoje, o rebanho é o salário. Salário de R$ 2.500: sem o INSS (tabela de 2026) ficam R$ 2.299. Reserva R$ 200 primeiro, aluguel R$ 800, luz, água, gás e ônibus R$ 400, mercado R$ 600, sobram R$ 299. Anote para onde vai cada real. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Salário de R$ 2.500: o plano do primeiro salário do ano",
+  "pin": "Plano de um salário de R$ 2.500 num cenário de exemplo: reserva, aluguel, contas, mercado e quanto sobra em janeiro. Descubra no site para onde vai o seu dinheiro e monte o seu plano com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Quanto sobra do <em>1º salário do ano?</em>",
+  "value": "R$ 299",
+  "label": "num cenário de exemplo",
+  "cta": "Faça a sua conta →"
+ }
+}
