@@ -1971,6 +1971,26 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7725109588667796756"
     }
    }
+  },
+  {
+   "dia": 67,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-2500-janeiro-parte24",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 24: salário R$ 2.500 e o 1º salário de 2027 (INSS 2026 R$ 200,69, líquido R$ 2.299), abre com Provérbios 27:23 (paráfrase 'Em resumo': procure conhecer bem o estado do seu rebanho e cuide dele): reserva 200 primeiro, aluguel 800, contas e ônibus 400, mercado 600, sobra 299; 'anote para onde vai cada real' (notif 'Salário de janeiro caiu' R$ 2.299,31) (valores de exemplo)",
+    "nota": "Criado pela rotina das 12h de 31/12 (5º dia depois do modo foco; mantido 1 vídeo, --so tt,yt,ig). IG 25,1 s, TT 27,1 s, YT 25,9 s. Versículo em paráfrase (sites da Bíblia bloqueados na rede da sessão). Publicado com PAGES_BASE_URL raw na 1ª tentativa: IG, YT e TT (Buffer) de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2026-12-31T12:00-03:00",
+    "links": {
+     "ig_id": "18139377007770560",
+     "ig_link": "https://www.instagram.com/reel/Dhnfs0cCtwM/",
+     "yt_id": "fBSTF7FRc3E",
+     "yt_link": "https://youtube.com/shorts/fBSTF7FRc3E",
+     "tt_id": "6b366dbb2d966fc1e33d1af0",
+     "tt_status": "BUFFER_SENT",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7725482849490537748"
+    }
+   }
   }
  ]
 }
