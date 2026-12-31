@@ -2652,5 +2652,24 @@
       "fb_reel_id": "1953349766046870",
       "fb_reel_link": "https://www.facebook.com/reel/1953349766046870"
     }
+  },
+  {
+    "data": "2026-12-31",
+    "serie": "reels",
+    "titulo": "Qual vai ser a primeira coisa que você faz em 2027?",
+    "tema": "orar com a casa na virada do ano",
+    "versiculos": [
+      "Js 24:15",
+      "Pv 3:6"
+    ],
+    "foto": null,
+    "formato": "reels 7 quadros, só texto",
+    "links": {
+      "reel_id": "17998902048080692",
+      "reel_link": "https://www.instagram.com/reel/DhoPZhuxzuT/",
+      "fb_reel_id": "1748805756758926",
+      "fb_reel_link": "https://www.facebook.com/reel/1748805756758926",
+      "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+    }
   }
 ]
