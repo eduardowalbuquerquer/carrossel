@@ -675,5 +675,19 @@
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
   "pin_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
   "fb_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
+ },
+ {
+  "pasta": "posts/a52-mousse-reveillon-4-ingredientes",
+  "slot": "manha",
+  "data": "2026-12-31",
+  "pilar": "receita",
+  "nota": "Fila vazia, roteiro criado pela rotina (mousse de chocolate com abacate da isca, mesma receita do a30, como sobremesa da virada; hook cena-08, passos cena-16; TT 19,3 s / IG 19,4 s / YT 18,5 s). Publicado com PAGES_BASE_URL raw. TikTok, Pinterest e Facebook NÃO saíram: Buffer 401 (DETOX_BUFFER_KEY inválida desde 22/12, 10º dia).",
+  "redes": "ig,yt",
+  "ig_id": "18115145875929098",
+  "ig_link": "https://www.instagram.com/reel/DhnWZx8IhOg/",
+  "yt_id": "bGeDI_kCJps",
+  "yt_link": "https://youtube.com/shorts/bGeDI_kCJps",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY); pin e fb idem",
+  "publicado_em": "2026-12-31 (BRT), Instagram e YouTube"
  }
 ]
