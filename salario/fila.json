@@ -1991,6 +1991,23 @@
      "tt_link": "https://tiktok.com/@salrio.organizado/video/7725482849490537748"
     }
    }
+  },
+  {
+   "dia": 68,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-3000-fatura-parte25",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 25: salário R$ 3.000 e a fatura do Natal (INSS 2026 R$ 248,60, líquido R$ 2.751): fatura de dezembro 400 primeiro, aluguel 900, contas e ônibus 450, mercado 650, sobra 351; 'pague a fatura inteira e fuja do rotativo' (notif 'Fatura de dezembro fechou' R$ 400,00) (valores de exemplo)",
+    "nota": "Criado pela rotina das 12h de 01/01/2027 (mantido 1 vídeo, --so tt,yt,ig). IG 23,0 s, TT 25,0 s, YT 24,4 s. Sem versículo (versículo na Parte 27). Publicado com raw/{sha} de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2027-01-01",
+    "links": {
+     "ig_link": "https://www.instagram.com/reel/DhqDqtVPolN/",
+     "yt_link": "https://youtube.com/shorts/OyDkPFnVl_8",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7725851958493695250"
+    },
+    "tt_status": "BUFFER_SENT"
+   }
   }
  ]
 }
