@@ -689,5 +689,12 @@
   "yt_link": "https://youtube.com/shorts/bGeDI_kCJps",
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY); pin e fb idem",
   "publicado_em": "2026-12-31 (BRT), Instagram e YouTube"
+ },
+ {
+  "pasta": "posts/a53-mingau-janeiro-5-ingredientes",
+  "slot": "manha",
+  "data": "2027-01-01",
+  "pilar": "receita",
+  "nota": "Fila vazia, roteiro criado pela rotina (mingau de aveia do ebook dia 3, mesma receita do a35, como 1º café de janeiro; hook cena-12, passos cena-15)."
  }
 ]
