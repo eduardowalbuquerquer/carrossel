@@ -53,7 +53,7 @@ Formato: data · fonte · ideia em 1 linha (com palavras nossas) · link de onde
 - 2026-12-27 · Augustus Nicodemus · "Fé não salva ninguém; o que salva é a fé na pessoa certa": Mito x Verdade "basta ter fé" (Jo 14:6; At 4:12) · https://www.instagram.com/reel/DhOaQrjhBky/ · 2026-12-29 (reels)
 - 2026-12-27 · Natanael Knabben · Menos metas, mais retorno: começar o ano voltando para Deus em vez de prometer de novo (Os 6:1; Reels de ano novo) · https://www.instagram.com/reel/DhWEJiUkxMO/ · 2026-12-27 (reels)
 - 2026-12-27 · Natanael Knabben · Salomão pediu sabedoria e não riqueza (1 Rs 3:9): o que você pediria a Deus para 2027? (Pergunta ou Reels) · https://www.instagram.com/p/DhVa7uYjXvX/ · 2026-12-28 (reels)
-- 2026-12-27 · Natanael Knabben · Ler Provérbios em janeiro, um capítulo por dia (31 capítulos, 31 dias): convite para o homem começar o ano na Palavra (Manual ou Pergunta) · https://www.instagram.com/reel/DhXW5eYgCwi/ · 
+- 2026-12-27 · Natanael Knabben · Ler Provérbios em janeiro, um capítulo por dia (31 capítulos, 31 dias): convite para o homem começar o ano na Palavra (Manual ou Pergunta) · https://www.instagram.com/reel/DhXW5eYgCwi/ · 2027-01-01 (manual)
 
 ## Aprendizados da semana (2026-10-18)
 1. Alcance ainda muito baixo (0 a 12 views por peça). Reels rendem 3 a 5x o feed; o Reels da Noite de 17/10 (trabalho) teve 8 views e o primeiro envio. Manter 2 Reels/dia e priorizar temas práticos do dia a dia do homem (trabalho, decisões).
