@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-01",
+  "series": "manual",
+  "series_name": "Manual do Homem",
+  "title": "Como ler Provérbios em janeiro",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "65% 50%", "tag": "MANUAL DO HOMEM", "big": true, "title": "31 capítulos. 31 dias. <em style=\"color:#E3B566\">Comece hoje</em>.", "body": "Como ler Provérbios em janeiro, em 4 passos. Salve →"},
+    {"layout": "text", "theme": "dark", "tag": "POR QUE PROVÉRBIOS", "title": "O livro da sabedoria <em style=\"color:#E3B566\">para a vida prática</em>.",
+      "quote": {"text": "O temor do SENHOR é o princípio do saber, mas os loucos desprezam a sabedoria e o ensino.", "ref": "Provérbios 1:7 · ARA"},
+      "body": "Trabalho, dinheiro, palavras, amizades, casamento, filhos. Provérbios fala de tudo isso."},
+    {"layout": "list", "theme": "light", "tag": "OS 4 PASSOS", "title": "Um capítulo por dia", "items": [
+      {"num": "01", "title": "Leia o capítulo do dia", "desc": "Dia 1, capítulo 1. Dia 31, capítulo 31. Sem atraso acumulado."},
+      {"num": "02", "title": "Sublinhe um versículo", "desc": "Só um. O que mais te incomodou ou animou."},
+      {"num": "03", "title": "Escolha uma atitude", "desc": "Algo concreto para fazer ainda hoje."},
+      {"num": "04", "title": "Conte para alguém", "desc": "Mande o versículo para a esposa ou um irmão."}
+    ]},
+    {"layout": "text", "theme": "dark", "tag": "LER NÃO BASTA", "title": "Sabedoria <em style=\"color:#E3B566\">é praticada</em>.",
+      "quote": {"text": "Tornai-vos, pois, praticantes da palavra e não somente ouvintes, enganando-vos a vós mesmos.", "ref": "Tiago 1:22 · ARA"},
+      "body": "Dez minutos por dia. O resultado aparece nas suas decisões, não na sua estante."},
+    {"layout": "text", "theme": "light", "tag": "SE VOCÊ PERDER UM DIA", "title": "Pule para o capítulo de hoje. <em style=\"color:#C8892C\">Não desista</em>.",
+      "body": "O plano acompanha o calendário. Perdeu o dia 5? No dia 6, leia o 6. Fevereiro você pode voltar e ler o que ficou para trás."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Toda semana: arquétipos, mitos e o manual prático do homem de Deus.", "button": "Siga @forjadaalma.oficial", "sub": "Comente TESTE e descubra qual homem da Bíblia você é hoje."}
+  ],
+  "caption": "Provérbios tem 31 capítulos. Janeiro tem 31 dias.\n\n1. Leia o capítulo do dia\n2. Sublinhe um versículo\n3. Escolha uma atitude\n4. Conte para alguém\n\n\"O temor do SENHOR é o princípio do saber\" (Pv 1:7).\n\nComente TESTE e receba no direct o teste grátis \"Qual homem da Bíblia você é hoje?\".\nSalve e envie para um irmão.\n\n#homemdedeus #homemcristao #anonovo #proverbios #forjadaalma #biblia #leiturabiblica",
+  "caption_facebook": "Feliz 2027! Se você quer começar o ano na Palavra e não sabe por onde, aqui vai um plano simples: Provérbios tem 31 capítulos e janeiro tem 31 dias. Um capítulo por dia, acompanhando o calendário.\n\nProvérbios é o livro da sabedoria para a vida prática: trabalho, dinheiro, palavras, amizades, casamento e filhos. E começa assim: \"O temor do SENHOR é o princípio do saber, mas os loucos desprezam a sabedoria e o ensino\" (Provérbios 1:7).\n\nQuatro passos: leia o capítulo do dia, sublinhe um versículo, escolha uma atitude concreta para hoje e conte para alguém. E lembre: \"Tornai-vos, pois, praticantes da palavra e não somente ouvintes\" (Tiago 1:22). Se perder um dia, pule para o capítulo de hoje e siga.\n\nTeste grátis \"Qual homem da Bíblia você é hoje?\": link no perfil do Instagram @forjadaalma.oficial.\n\n#homemcristao #forjadaalma #proverbios",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "MANUAL DO HOMEM", "text": "31 capítulos. <em>31 dias</em>."},
+      {"kicker": "O PLANO DE JANEIRO", "text": "Dez minutos <em>por dia</em>."},
+      {"kicker": "O MANUAL COMPLETO", "text": "Está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "31 capítulos, 31 dias, dez minutos por dia. O plano de janeiro está no perfil 👆\n\n#homemdedeus #forjadaalma #anonovo #proverbios",
+    "caption_facebook": "31 capítulos, 31 dias, dez minutos por dia. O plano de janeiro está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
