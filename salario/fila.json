@@ -2008,6 +2008,23 @@
     },
     "tt_status": "BUFFER_SENT"
    }
+  },
+  {
+   "dia": 69,
+   "formato": "v3",
+   "v1": {
+    "pasta": "plano-3500-reserva-parte26",
+    "tema": "Série 'Salário de R$ X: o plano', Parte 26: R$ 3.500 líquido e a reserva de 2027: reserva 350 primeiro, aluguel 1.100, contas e ônibus 500, mercado 900, sobra 650; R$ 350/mês = R$ 4.200 em 1 ano; 'agende a reserva para o dia do salário' (notif 'Transferência agendada, Reserva de janeiro' R$ 350,00) (valores de exemplo, líquidos: tabela do INSS 2027 ainda não publicada)",
+    "nota": "Criado pela rotina das 12h de 02/01/2027 (mantido 1 vídeo, --so tt,yt,ig). Valor líquido para não usar INSS 2026 em 2027. Sem versículo (versículo na Parte 27). IG 22,3 s, TT 18,1 s, YT 20,7 s. Publicado com raw/{sha} de primeira.",
+    "renderizado": "v3",
+    "publicado_em": "2027-01-02",
+    "links": {
+     "ig_link": "https://www.instagram.com/reel/DhsonNbtckY/",
+     "yt_link": "https://youtube.com/shorts/nRUTEwQspTw",
+     "tt_link": "https://tiktok.com/@salrio.organizado/video/7726223360161631495"
+    },
+    "tt_status": "BUFFER_SENT"
+   }
   }
  ]
 }
