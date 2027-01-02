@@ -2,5 +2,8 @@
   "ig_id": "18194959186417449",
   "ig_link": "https://www.instagram.com/reel/DhsfnnuPmzM/",
   "yt_id": "n6VEb_mPfjY",
-  "yt_link": "https://youtube.com/shorts/n6VEb_mPfjY"
+  "yt_link": "https://youtube.com/shorts/n6VEb_mPfjY",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+  "pin_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}",
+  "fb_erro": "Erro HTTP 401 em https://api.buffer.com: {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
 }

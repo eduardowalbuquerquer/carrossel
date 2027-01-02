@@ -703,5 +703,19 @@
   "redes": "ig,yt",
   "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY); pin e fb idem",
   "publicado_em": "2027-01-01 (BRT), Instagram e YouTube"
+ },
+ {
+  "pasta": "posts/a54-biscoito-integral-rotulo",
+  "slot": "manha",
+  "data": "2027-01-02",
+  "pilar": "rotulo",
+  "nota": "Fila vazia, roteiro criado pela rotina (biscoito integral: 3 primeiros ingredientes, Guia Alimentar 2014 + lupa Anvisa RDC 429/2020; hook cena-03, passos cena-05).",
+  "ig_id": "18194959186417449",
+  "ig_link": "https://www.instagram.com/reel/DhsfnnuPmzM/",
+  "yt_id": "n6VEb_mPfjY",
+  "yt_link": "https://youtube.com/shorts/n6VEb_mPfjY",
+  "redes": "ig,yt",
+  "tt_erro": "Erro HTTP 401 em https://api.buffer.com: Access token is not valid (DETOX_BUFFER_KEY); pin e fb idem",
+  "publicado_em": "2027-01-02 (BRT), Instagram e YouTube"
  }
 ]
