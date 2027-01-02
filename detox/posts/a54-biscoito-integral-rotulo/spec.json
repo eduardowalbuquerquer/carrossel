@@ -1,0 +1,51 @@
+{
+ "id": "a54-biscoito-integral-rotulo",
+ "formato": "v3",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-03-biscoito-rotulo.jpg",
+   "value": "Integral",
+   "value_label": "não quer dizer sem açúcar",
+   "tone": "red",
+   "title": "Vire o pacote <em>do biscoito</em>",
+   "say": "Biscoito integral não quer dizer sem açúcar. Vire o pacote.",
+   "show": "Biscoito integral não quer dizer sem açúcar. Vire o pacote.",
+   "source": "Guia Alimentar para a População Brasileira, 2014"
+  },
+  {
+   "type": "steps",
+   "bg": "cenas/cena-05-carrinho-saudavel.jpg",
+   "title": "O teste rápido",
+   "items": [
+    "Leia os <b>3 primeiros</b> ingredientes",
+    "Açúcar, <b>xarope ou maltodextrina</b>?",
+    "Veja a lupa <b>alto em açúcar adicionado</b>"
+   ],
+   "say": "Leia os três primeiros ingredientes. Procure açúcar, xarope ou maltodextrina. Veja se tem a lupa de alto em açúcar adicionado.",
+   "show": "Leia os 3 primeiros ingredientes. Procure açúcar, xarope ou maltodextrina. Veja se tem a lupa de alto em açúcar adicionado.",
+   "source": "Anvisa, RDC 429/2020"
+  },
+  {
+   "type": "cta",
+   "title": "A frente vende, <em>o verso conta</em>.",
+   "say": "A frente vende, o verso conta."
+  }
+ ],
+ "captions": {
+  "tt": "Biscoito integral não quer dizer sem açúcar 🍪🔎 Vire o pacote e faça o teste rápido: 1) Leia os 3 primeiros ingredientes, porque a lista começa pelo que tem mais (Guia Alimentar para a População Brasileira, 2014). 2) Procure açúcar, xarope de glicose, maltodextrina ou açúcar invertido. 3) Veja se tem a lupa \"alto em açúcar adicionado\" na frente (Anvisa, RDC 429/2020). A frente vende, o verso conta. Comenta se você já olhava o verso 👇 ➕ Segue para a próxima! 📸 Tira print do final: receitas grátis em detoxdeacucar.netlify.app/receitas (digite no navegador) Conteúdo educativo, não substitui nutricionista. #semacucar #rotulo #biscoitointegral #alimentacaosaudavel #reeducacaoalimentar",
+  "ig": "Biscoito integral não quer dizer sem açúcar 🍪🔎 Leia os 3 primeiros ingredientes e procure a lupa da Anvisa. Comenta RECEITA que eu te mando 5 doces sem açúcar no direct 🍓 Conteúdo educativo.",
+  "fb": "Biscoito integral não quer dizer sem açúcar 🍪🔎 Leia os 3 primeiros ingredientes, procure açúcar, xarope ou maltodextrina e veja se tem a lupa \"alto em açúcar adicionado\" (Anvisa, RDC 429/2020). Conteúdo educativo.",
+  "yt_title": "Biscoito integral tem açúcar? O teste do verso #shorts",
+  "yt_desc": "Integral não quer dizer sem açúcar. Leia os 3 primeiros ingredientes, porque a lista começa pelo que tem mais (Guia Alimentar para a População Brasileira, 2014). Procure açúcar, xarope de glicose, maltodextrina ou açúcar invertido, e a lupa \"alto em açúcar adicionado\" (Anvisa, RDC 429/2020). 5 receitas doces sem açúcar, grátis: https://detoxdeacucar.netlify.app/receitas/?utm_source=youtube Conteúdo educativo, não substitui nutricionista.",
+  "pin_title": "Biscoito integral: como ver o açúcar no rótulo",
+  "pin": "Integral não quer dizer sem açúcar. Leia os 3 primeiros ingredientes e procure a lupa da Anvisa. Pegue grátis 5 receitas doces sem açúcar."
+ },
+ "pin_card": {
+  "title": "Seu biscoito <em>passa no teste?</em>",
+  "cta": "Veja e pegue as receitas grátis →",
+  "kicker": "Açúcar escondido",
+  "headline": "Biscoito integral",
+  "accent": "3 primeiros"
+ }
+}
