@@ -2713,5 +2713,28 @@
       "fb_reel_link": "https://www.facebook.com/reel/1188589530700474",
       "tiktok_erro": "Erro no Buffer: 401 {\"errors\":[{\"message\":\"Access token is not valid\",\"extensions\":{\"code\":\"UNAUTHENTICATED\"}}]}"
     }
+  },
+  {
+    "data": "2027-01-02",
+    "serie": "cena",
+    "titulo": "Abraão: o homem que saiu sem saber para onde ia",
+    "tema": "obedecer sem ver o caminho, recomeço",
+    "versiculos": [
+      "Gn 12:1",
+      "Hb 11:8",
+      "Gn 15:6"
+    ],
+    "foto": "pixabay:8199764",
+    "formato": "carrossel 5 + teaser",
+    "links": {
+      "feed_id": "18000732633097574",
+      "feed_link": "https://www.instagram.com/p/DhsUMbsFUEX/",
+      "reel_id": "17951392521390457",
+      "reel_link": "https://www.instagram.com/reel/DhsUOtch4Md/",
+      "fb_feed_id": "1356501027551861_122134840833506150",
+      "fb_feed_link": "https://www.facebook.com/122103158103506150/posts/122134840833506150",
+      "fb_reel_id": "2831503870584640",
+      "fb_reel_link": "https://www.facebook.com/reel/2831503870584640"
+    }
   }
 ]
