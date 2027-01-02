@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-02",
+  "series": "cena",
+  "series_name": "Homens da Bíblia em 60s",
+  "title": "Abraão: o homem que saiu sem saber para onde ia",
+  "slides": [
+    {"layout": "photo", "image": "img/foto.jpg", "focus": "center 50%", "tag": "HOMENS DA BÍBLIA EM 60S", "title": "Saiu de casa <em style=\"color:#E3B566\">sem saber para onde ia</em>.", "body": "Abraão: o homem que começou de novo aos 75 anos."},
+    {"layout": "text", "theme": "dark", "tag": "O CHAMADO", "title": "Deixe tudo. Eu mostro o caminho depois.", "quote": {"text": "Ora, disse o SENHOR a Abrão: Sai da tua terra, da tua parentela e da casa de teu pai e vai para a terra que te mostrarei…", "ref": "Gênesis 12:1 · ARA"}, "body": "Deus não deu mapa. Deu uma ordem e uma promessa."},
+    {"layout": "text", "theme": "light", "tag": "A RESPOSTA", "title": "Aos 75 anos, ele foi.", "quote": {"text": "Pela fé, Abraão, quando chamado, obedeceu… e partiu sem saber aonde ia.", "ref": "Hebreus 11:8 · ARA"}, "body": "Não esperou entender tudo para obedecer. Não achou que era velho demais para recomeçar."},
+    {"layout": "text", "theme": "dark", "tag": "A LIÇÃO PARA 2027", "title": "Você não precisa ver o caminho. <em style=\"color:#E3B566\">Precisa confiar em quem chama</em>.", "quote": {"text": "Ele creu no SENHOR, e isso lhe foi imputado para justiça.", "ref": "Gênesis 15:6 · ARA"}, "body": "Neste ano, dê o primeiro passo que Deus já mostrou. O resto Ele mostra no caminho."},
+    {"layout": "cta", "title": "Homem não nasce pronto.<br>É <em>forjado</em>.", "body": "Todo sábado: um homem da Bíblia em 60 segundos.", "button": "Siga @forjadaalma.oficial", "sub": "Qual passo Deus já te mostrou para 2027? Envie para um irmão."}
+  ],
+  "caption": "Abraão tinha 75 anos quando Deus disse: \"Sai da tua terra… e vai para a terra que te mostrarei\" (Gn 12:1).\n\nEle \"partiu sem saber aonde ia\" (Hb 11:8).\n\nVocê não precisa ver o caminho inteiro. Precisa confiar em quem chama.\n\nEnvie para um irmão.\n\nSiga @forjadaalma.oficial\n\n#abraao #homensdabiblia #homemdedeus #homemcristao #fe #forjadaalma #biblia #anonovo",
+  "caption_facebook": "Abraão tinha setenta e cinco anos, casa, família e uma vida estabelecida em Harã quando Deus falou: \"Sai da tua terra, da tua parentela e da casa de teu pai e vai para a terra que te mostrarei\" (Gênesis 12:1). Sem mapa, sem prazo, sem endereço. Só uma ordem e uma promessa.\n\nE ele foi. Hebreus resume: \"Pela fé, Abraão, quando chamado, obedeceu, a fim de ir para um lugar que devia receber por herança; e partiu sem saber aonde ia\" (Hebreus 11:8). Não esperou entender tudo para obedecer, e não se achou velho demais para recomeçar.\n\nAnos depois, Deus o levou para fora, mandou olhar as estrelas e repetiu a promessa. \"Ele creu no SENHOR, e isso lhe foi imputado para justiça\" (Gênesis 15:6).\n\nNeste começo de 2027, qual passo Deus já te mostrou? Dê esse passo. O resto Ele mostra no caminho.\n\n#homemcristao #forjadaalma #fe",
+  "reel": {
+    "image": "img/foto.jpg",
+    "frames": [
+      {"kicker": "HOMENS DA BÍBLIA EM 60S", "text": "Aos 75 anos, saiu de casa <em>sem saber para onde ia</em>."},
+      {"kicker": "DEUS NÃO DEU MAPA", "text": "Deu <em>uma promessa</em>."},
+      {"kicker": "QUEM ERA ELE?", "text": "A história está no post de hoje.", "cta": "Toque no perfil →"}
+    ],
+    "caption": "Aos 75 anos, saiu de casa sem saber para onde ia. Quem era ele? O post completo está no perfil 👆\n\n#homensdabiblia #homemdedeus #forjadaalma #homemcristao",
+    "caption_facebook": "Aos 75 anos, saiu de casa sem saber para onde ia. Quem era ele? A história está no post da Página.\n\n#homemcristao #forjadaalma"
+  }
+}
