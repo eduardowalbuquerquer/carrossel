@@ -1,0 +1,59 @@
+{
+ "id": "plano-3500-reserva-parte26",
+ "formato": "v3",
+ "pilar": "salarios-reais",
+ "serie": "Salário de R$ X: o plano (Parte 26)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "cenas/cena-13-pote-economia.jpg",
+   "notif": {
+    "app": "Transferência agendada",
+    "title": "Reserva de janeiro",
+    "msg": "Valor: <b>R$ 350,00</b>",
+    "when": "agora"
+   },
+   "value": "R$ 4.200",
+   "value_label": "de reserva em 1 ano",
+   "tone": "green",
+   "title": "R$ 3.500 no bolso: <em>a reserva</em>",
+   "say": "Três mil e quinhentos no bolso, parte vinte e seis. Guardando trezentos e cinquenta por mês, são quatro mil e duzentos em um ano.",
+   "show": "R$ 3.500 no bolso, parte 26. Guardando R$ 350 por mês, são R$ 4.200 em um ano."
+  },
+  {
+   "type": "list",
+   "bg": "cenas/cena-11-aposentado-caderno.jpg",
+   "cap": "Líquido: R$ 3.500",
+   "items": [
+    ["Reserva", 350],
+    ["Aluguel", 1100],
+    ["Contas e ônibus", 500],
+    ["Mercado", 900],
+    ["Sobra livre", 650]
+   ],
+   "say": "A reserva sai primeiro, trezentos e cinquenta. Aluguel, mil e cem. Contas e ônibus, quinhentos. Mercado, novecentos. Ainda sobram seiscentos e cinquenta.",
+   "show": "A reserva sai primeiro, R$ 350. Aluguel, R$ 1.100. Contas e ônibus, R$ 500. Mercado, R$ 900. Ainda sobram R$ 650."
+  },
+  {
+   "type": "cta",
+   "bg": "cenas/cena-20-familia-mesa.jpg",
+   "title": "Guarde <em>antes</em> de gastar.",
+   "say": "Agende a reserva para o dia do salário. Qual salário eu faço amanhã? Comenta.",
+   "show": "Agende a reserva para o dia do salário. Qual salário eu faço amanhã? Comenta."
+  }
+ ],
+ "captions": {
+  "ig": "R$ 3.500 no bolso e a reserva de 2027: o plano. Parte 26 🐷👇\n\nGuardar R$ 350 por mês dá R$ 4.200 em um ano. O segredo é guardar primeiro, no dia em que o salário cai.\n\nSalário líquido de R$ 3.500:\n• Reserva (sai primeiro): R$ 350\n• Aluguel: R$ 1.100\n• Luz, água, gás e ônibus: R$ 500\n• Mercado: R$ 900\n• Sobra livre: R$ 650\n\nAgende a transferência da reserva para o dia do pagamento. O que não fica na conta não vira gasto.\n\nQual salário eu faço na Parte 27? Comenta PLANILHA que eu te mando a mini-planilha grátis no direct 📩 E manda para quem prometeu guardar dinheiro em 2027.\n\n(Cenário de exemplo, valores líquidos.)\n\n#organizacaofinanceira #financaspessoais #reservadeemergencia #salario #dinheiro",
+  "tt": "R$ 3.500 no bolso e a reserva de 2027: o plano. Parte 26 🐷 Reserva R$ 350 primeiro, aluguel R$ 1.100, contas e ônibus R$ 500, mercado R$ 900, sobram R$ 650. R$ 350 por mês = R$ 4.200 em um ano. Agende a reserva para o dia do salário (cenário de exemplo, valores líquidos). Qual salário eu faço amanhã? Comenta 👇 ➕ Segue para a parte 27! 📸 Planilha grátis: salarioorganizado.netlify.app/mini (digite no navegador) #financaspessoais #organizacaofinanceira #reservadeemergencia #salario #dinheiro",
+  "yt_title": "R$ 3.500 no bolso: R$ 4.200 de reserva em 1 ano (Parte 26) #shorts",
+  "yt_desc": "Parte 26 da série \"Salário de R$ X: o plano\". Salário líquido de R$ 3.500: a reserva sai primeiro, R$ 350. Aluguel R$ 1.100, luz, água, gás e ônibus R$ 500, mercado R$ 900, sobram R$ 650. Guardando R$ 350 por mês, são R$ 4.200 em um ano. Agende a reserva para o dia do salário. Cenário de exemplo.\n\nQual salário eu faço amanhã? Comenta!\n\nA mini-planilha grátis está no link do perfil: https://salarioorganizado.netlify.app/mini/?utm_source=youtube&utm_medium=shorts\n\n#financaspessoais #organizacaofinanceira #salario",
+  "pin_title": "Reserva de emergência: R$ 4.200 em 1 ano com salário de R$ 3.500",
+  "pin": "Plano de um salário líquido de R$ 3.500 num cenário de exemplo: reserva primeiro, aluguel, contas, mercado e quanto sobra. Descubra no site como montar a sua reserva com a planilha grátis."
+ },
+ "pin_card": {
+  "title": "Como juntar <em>R$ 4.200 em 1 ano?</em>",
+  "value": "R$ 350",
+  "label": "por mês",
+  "cta": "Faça a sua conta →"
+ }
+}
